@@ -1,0 +1,72 @@
+STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:03 UTC | 1m4s | page loads 1
+DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
+BROWSER Safari 27.2
+GPU WebGL2 on | Apple GPU
+SUMMARY fps avg 58.7 min 35 | spikes>50ms 4 (worst 565ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 8 | orientation changes 1
+AUTO level 1 | this page started at 2 (saved on this device) | last check 60 fps, work 2.8 ms | a better level after 4 more good checks
+ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 3 on DEFEND, 0 on FOLLOW
+WAR size tablet x1.8 | caps foot 54 veh 11 | most units 107 in view 0 (full 0, cheap 0) | gone death 133
+NESTS 2 standing of 3 | mode mixed | enemy bases standing 3 | front fighting the army, 61 of ours on the field (9 vehicles), reserves 944/1000, war size tablet x1.8 | your units 3 (3 inf): orders DEFEND, FOLLOW on | 0 on ATTACK, 3 on DEFEND, 0 on FOLLOW
+NEST 0 at 148,127 (town) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 0 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 3 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
+NEST 1 at 74,132 (open) DESTROYED | hits: you 0, bought 0, front 0, other 177 (900 hp)
+NEST 2 at 151,181 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 1 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 3 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
+SOUND TAKEN AWAY 1 times in view, last 1 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after
+0.2 7760 ms, seen by its own change or a frame | tap button #t-continue "CONTINUEMAP 4 |" (touch at 768,648 of 1366x924, held 48 ms, 1551 ms after the one before): running at none, gone at pointerdown 0 ms after the press | next task 2 ms, next frame 9 ms | our calls: none in 2 s | focus yes, blur none, focus back none | output ? -> 48000 Hz, delay 3+6 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: strip cpu busy 92, 38.5, 1, 6, 0 | atlas canvas busy 61, 2, 1.1, 7, 0 | atlas cpu busy 19, 2.5, 1.8, 7, 0 | whole canvas new 16, 3.4, 2.1, 4, 0 | strip cpu new cold 16, 7.4, 1.3, 8, 0 | strip cpu new 11, 5.4, 1, 2, 0 | whole img new 3, 3, 3, 8, 0 | piece raw new 90, 50.6, 0.1, 1, 0 | atlas raw busy 331, 6.9, 0, 1, 0 | strip raw busy 137, 55, 0, 1, 0 | redraw canvas idle 57, 1.5, 0.1, 1, 0 | atlas cpu new 1, 0.1, 4, 4, 0 | strip raw new 45, 20.6, 0.1, 1, 0 | atlas cpu idle 3, 0.4, 0.7, 1, 0
+ROWS every 5 s, 13: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+5 54/35 1:565 AUTO2 CLOSE 2 ready:94 1226/0~1,86MB n/a interrupted js 2.7/0.3/2.2/0.2 see 0z+0
+10 57/50 2:196,64 AUTO2 FARTHEST 1 ready:94 1385/0,66MB n/a running js 3.3/0.7/2.4/0.1 see 0z+4
+15 60/60 0 AUTO2 FARTHEST 1 ready:94 1485/0,69MB n/a running js 4.2/1.2/2.6/0.2 see 0z+4
+20 58/52 0 AUTO2 FARTHEST 1 ready:94 1506/0,69MB n/a running js 3.6/1.2/2.2/0.1 see 0z+4
+25 59/58 0 AUTO2 FARTHEST 1 ready:94 1526/0,75MB n/a running js 3.5/1.1/2.1/0.1 see 0z+4
+30 60/60 0 AUTO2 FAR 1 ready:94 1552/0,61MB n/a running js 3.6/1.1/2.1/0.1 see 0z+3
+35 60/59 0 AUTO2 CLOSE 2 ready:94 1585/0,67MB n/a running js 3.4/1.1/2.1/0.1 see 0z+0
+40 59/57 0 AUTO2 CLOSE 2 ready:94 1593/0,66MB n/a running js 2.9/1.1/1.6/0 see 0z+0
+45 60/59 0 AUTO1 CLOSE 2 ready:94 1633/0,78MB n/a running js 3.2/1/1.9/0.1 see 0z+0
+50 60/59 0 AUTO1 CLOSE 2 ready:94 1701/0,76MB n/a running js 3.2/0.9/1.9/0.2 see 0z+3
+55 60/60 0 AUTO1 CLOSE 2 ready:94 1738/0,90MB n/a running js 3/0.9/1.7/0.2 see 0z+0
+60 60/60 0 AUTO1 CLOSE 2 ready:94 1755/0,80MB n/a running js 2.7/0.9/1.6/0.1 see 0z+0
+64 42/55 1:98 AUTO1 CLOSE 2 ready:94 1759/0,78MB n/a interrupted js 3/1/1.7/0.1 see 0z+0 HIDDEN
+SLOW FRAMES worst 4 of 4
+5.4 565ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 0 [0 / 0 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 563
+7.9 196ms CLOSE | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 195
+61.1 98ms CLOSE | js 8 = sim 1 war 2 civ 0 fx 0 ground 1 draw 0 [0 / 0 / 0] hud 1 up 3 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.5 MB / 1 [strip 0.50MB/1 3.0ms 1024x128]; first drawn 0 0 MB, warmed 1) | out 90
+10.1 64ms FAR | js 57 = sim 1 war 0 civ 0 fx 0 ground 18 draw 34 [0 / 0 / 20] hud 1 up 2 gl 1 other 0 (trim 0; cut 0 resize 3; flush 0 pump 0; 0.4 MB / 15 [hold:atlas 0.38MB/15 2.0ms 192x192]; first drawn 3 0.4 MB, warmed 0) | out 7
+EVENTS 36
+0 page recording started
+0 tap button #t-continue "CONTINUEMAP 4 |"
+0 page game started, map 4 carried on
+1.7 tap button #menu-close "?"
+1.8 auto started at AUTO2: the level saved on this device the last time it played
+2.2 tap HUD: menu
+2.4 tap div #menu
+3.6 tap button #m-maps "CAMPAIGN MAPS"
+4.7 tap button "1?BEACHHEAD"
+7.9 audio a tap's sound (pointerdown) took 186 ms (context interrupted -> none, page visible)
+7.9 tap button #b-go "GO"
+7.9 audio state suspended -> running (page visible)
+8 audio context rebuilt
+8 audio interrupted -> running
+8 music made music starts, context running
+8.5 audio rebuilt (interrupted and not given back, on pointerdown; context was interrupted 11.8 s, page visible): new 186 ms in the tap, mix 20 ms, music 0 ms, close 1 ms, each in its own frame; now running
+9.8 tap screen: ground (x2)
+10 music load farm_calm.m4a (farm)
+10.4 zoom CLOSE -> FARTHEST
+11.1 music decoded farm_calm.m4a in 1093 ms, 16.7 MB
+11.1 music load farm_fight.m4a (farm)
+12.2 music decoded farm_fight.m4a in 1125 ms, 21.4 MB
+12.3 music recorded farm starts: 2 tracks, context running
+16.9 tap screen: ground (x3)
+28.5 tap HUD: zoom (x2)
+30.4 zoom FARTHEST -> FAR
+31 tap HUD: zoom (x2)
+35.4 zoom FAR -> CLOSE
+42.1 auto AUTO2 -> AUTO1: 30 s at 60 fps, work 2.9 ms: trying a level better
+45.4 detail AUTO2 -> AUTO1
+60.9 tap screen: stick
+63.1 audio state running -> interrupted (page visible)
+63.1 audio running -> interrupted
+63.7 orient landscape -> portrait 1366x1024 (screen portrait-primary)
+64 audio hidden: muted, not suspended (the system interrupts it)
+64 page hidden
+END
