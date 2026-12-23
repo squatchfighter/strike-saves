@@ -1,4 +1,4 @@
-STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:07 UTC | 4m52s | page loads 1
+STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:07 UTC | 4m53s | page loads 1
 DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.2
 GPU WebGL2 on | Apple GPU
@@ -16,7 +16,7 @@ SOUND TAKEN AWAY 4 times in view, last 4 | audio session ambient (was auto) | ou
 112.5 1627 ms, seen by click | tap button "+" (touch at 541,565 of 1366x1024, held 48 ms, 684 ms after the one before): running at pointerdown, pointerup, touchend, gone at click 155 ms after the press | next task 1464 ms, next frame 1465 ms | our calls: source 756 ms before; decode 386 ms before (5 in 2 s) | focus yes, blur none, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 163.7 45999 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 0 ms, next frame 34083 ms | our calls: source 128 ms before (8 in 2 s) | focus yes, blur 918 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 950, 20.6, 1, 33, 4 | strip cpu busy 522, 216.4, 1.8, 15, 36 | whole canvas new 107, 69.5, 3.8, 10, 0 | atlasup canvas busy 85, 8, 3.7, 12, 1 | strip cpu new cold 56, 23.3, 2.2, 15, 4 | redraw canvas busy 7, 3.8, 11.1, 38, 2 | strip cpu new 59, 27, 1.2, 4, 0 | strip raw busy 1725, 628.4, 0, 1, 0 | atlas cpu busy 70, 7.8, 0.8, 7, 0 | whole img new 25, 13.6, 1.5, 8, 0 | piece raw new 311, 174.9, 0.1, 1, 0 | strip raw new 430, 181, 0, 1, 0 | atlas canvas idle 7, 0.2, 2, 4, 0 | atlas raw busy 607, 11.9, 0, 1, 0
-ROWS every 5 s, 53: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 54: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 54/35 1:565 AUTO2 CLOSE 2 ready:94 1226/0~1,86MB n/a interrupted js 2.7/0.3/2.2/0.2 see 0z+0
 10 57/50 2:196,64 AUTO2 FARTHEST 1 ready:94 1385/0,66MB n/a running js 3.3/0.7/2.4/0.1 see 0z+4
 15 60/60 0 AUTO2 FARTHEST 1 ready:94 1485/0,69MB n/a running js 4.2/1.2/2.6/0.2 see 0z+4
@@ -70,6 +70,7 @@ ROWS every 5 s, 53: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 283 60/59 0 AUTO0 FARTHEST 1 ready:94 4418/0,83MB n/a running js 5.2/1.7/3.1/0.2 see 0z+1
 288 60/60 0 AUTO0 FARTHEST 1 ready:94 4459/0,65MB n/a running js 4.4/1.6/2.5/0.1 see 0z+3
 292 41/60 0 AUTO0 FARTHEST 1 ready:94 4470/0,65MB n/a interrupted js 4.8/1.7/2.8/0 see 0z+3 HIDDEN
+293 0/0 0 AUTO0 FARTHEST 1 ready:94 4470/0,65MB n/a interrupted js 0/0/0/0 see 0z+3 HIDDEN
 SLOW FRAMES worst 10 of 22
 114 1586ms CLOSE | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1585
 5.4 565ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 0 [0 / 0 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 563
