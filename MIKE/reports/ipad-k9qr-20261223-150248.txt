@@ -1,4 +1,4 @@
-STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:11 UTC | 8m16s | page loads 1
+STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:11 UTC | 8m18s | page loads 1
 DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.2
 GPU WebGL2 on | Apple GPU
@@ -18,7 +18,7 @@ SOUND TAKEN AWAY 6 times in view, last 6 | audio session ambient (was auto) | ou
 290.7 73795 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 1 ms, next frame 62773 ms | our calls: source 201 ms before (10 in 2 s) | focus yes, blur 1234 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 433.7 40665 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 1 ms, next frame 29453 ms | our calls: source 778 ms before (7 in 2 s) | focus yes, blur 805 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: whole canvas new 293, 222.8, 5.2, 40, 7 | strip cpu busy 822, 332.7, 1.7, 15, 45 | atlas canvas busy 1344, 31.7, 0.9, 33, 5 | atlasup canvas busy 134, 10.9, 3.5, 12, 2 | redraw canvas busy 43, 17.6, 7.6, 38, 2 | strip cpu new cold 80, 32.9, 2.3, 15, 6 | strip raw busy 3067, 1069, 0, 1, 0 | strip cpu new 84, 37.4, 1.2, 14, 1 | atlas cpu busy 106, 11, 0.8, 7, 0 | whole img new 32, 15.9, 1.4, 8, 0 | atlas raw busy 1515, 24.8, 0, 1, 0 | piece raw new 322, 181.1, 0.1, 1, 0 | strip raw new 813, 329.6, 0, 1, 0 | redraw canvas idle 403, 13.6, 0.1, 3, 0
-ROWS every 5 s, 83: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 84: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 54/35 1:565 AUTO2 CLOSE 2 ready:94 1226/0~1,86MB n/a interrupted js 2.7/0.3/2.2/0.2 see 0z+0
 10 57/50 2:196,64 AUTO2 FARTHEST 1 ready:94 1385/0,66MB n/a running js 3.3/0.7/2.4/0.1 see 0z+4
 15 60/60 0 AUTO2 FARTHEST 1 ready:94 1485/0,69MB n/a running js 4.2/1.2/2.6/0.2 see 0z+4
@@ -102,6 +102,7 @@ ROWS every 5 s, 83: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 488 60/60 0 AUTO0 VCLOSE/IN 4 ready:94 6849/0,71MB n/a running js 3.7/1.6/1.6/0.4 see 0z+0
 493 60/60 0 AUTO0 VCLOSE/IN 4 ready:94 6865/0,71MB n/a running js 3.1/1.4/1.4/0.1 see 0z+6
 496 45/60 0 AUTO0 VCLOSE/IN 4 ready:94 6867/0,71MB n/a interrupted js 3.1/1.4/1.5/0 see 0z+6 HIDDEN
+498 0/0 0 AUTO0 VCLOSE/IN 4 ready:94 6867/0,71MB n/a interrupted js 0/0/0/0 see 0z+6 HIDDEN
 SLOW FRAMES worst 10 of 39
 114 1586ms CLOSE | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1585
 5.4 565ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 0 [0 / 0 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 563
