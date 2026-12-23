@@ -1,18 +1,17 @@
-STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:22 UTC | 19m47s | page loads 1
+STRIKE PLAY REPORT 1 | build 989306535f (v1.23) | game began 2026-12-23 15:02 UTC | to 2026-12-23 15:25 UTC | 22m57s | page loads 1
 DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.2
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 58.5 min 11 | spikes>50ms 63 (worst 1586ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 75 | orientation changes 2
-AUTO level 0 | this page started at 2 (saved on this device) | last check 59 fps, work 4.6 ms | full detail
-ORDERS ATTACK | FOLLOW on | 0 on ATTACK, 0 on DEFEND, 9 on FOLLOW
-WAR size tablet x1.8 | caps foot 54 veh 11 | most units 130 in view 85 (full 32, cheap 83) | gone death 1113, death:seen 20, promote 170, demote 52
-NESTS 2 standing of 4 | mode mixed | enemy bases standing 2 | front fighting the army, 65 of ours on the field (11 vehicles), reserves 677/1000, war size tablet x1.8 | your units 9 (1 tank, 1 commando, 6 inf, 1 sniper): orders ATTACK, FOLLOW on | 0 on ATTACK, 0 on DEFEND, 9 on FOLLOW
+SUMMARY fps avg 57.5 min 11 | spikes>50ms 102 (worst 1586ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 81 | orientation changes 2
+AUTO level 2 | this page started at 2 (saved on this device) | last check 60 fps, work 5.4 ms | a better level after 5 more good checks
+ORDERS ATTACK | FOLLOW on | 0 on ATTACK, 0 on DEFEND, 7 on FOLLOW
+WAR size tablet x1.8 | caps foot 54 veh 11 | most units 130 in view 85 (full 44, cheap 83) | gone death 1364, death:seen 28, promote 177, demote 52, enlist 2, enlist:seen 2
+NESTS 2 standing of 4 | mode mixed | enemy bases standing 1 | front fighting the army, 65 of ours on the field (11 vehicles), reserves 629/1000, war size tablet x1.8 | your units 7 (1 tank, 1 commando, 3 inf, 1 sniper, 1 rocket): orders ATTACK, FOLLOW on | 0 on ATTACK, 0 on DEFEND, 7 on FOLLOW
 NEST 0 at 148,127 (town) DESTROYED | hits: you 0, bought 16 (281 hp), front 0, other 17 (619 hp)
 NEST 1 at 74,132 (open) DESTROYED | hits: you 0, bought 0, front 0, other 177 (900 hp)
-NEST 2 at 151,181 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 184 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 9 on FOLLOW); front still fighting the army (2 bases stand)
-NEST 3 at 117,177 (fallen base 0) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 71 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 9 on FOLLOW); front still fighting the army (2 bases stand)
-SOUND TAKEN AWAY 8 times in view, last 8 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after
-0.2 7760 ms, seen by its own change or a frame | tap button #t-continue "CONTINUEMAP 4 |" (touch at 768,648 of 1366x924, held 48 ms, 1551 ms after the one before): running at none, gone at pointerdown 0 ms after the press | next task 2 ms, next frame 9 ms | our calls: none in 2 s | focus yes, blur none, focus back none | output ? -> 48000 Hz, delay 3+6 ms
+NEST 2 at 151,181 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 79 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 7 on FOLLOW); front still fighting the army (1 bases stand)
+NEST 3 at 117,177 (fallen base 0) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 39 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 7 on FOLLOW); front still fighting the army (1 bases stand)
+SOUND TAKEN AWAY 9 times in view, last 8 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after
 63.1 40814 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 0 ms, next frame 29092 ms | our calls: source 109 ms before (10 in 2 s); decode 33 ms before (7 in 2 s) | focus yes, blur 886 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 112.5 1627 ms, seen by click | tap button "+" (touch at 541,565 of 1366x1024, held 48 ms, 684 ms after the one before): running at pointerdown, pointerup, touchend, gone at click 155 ms after the press | next task 1464 ms, next frame 1465 ms | our calls: source 756 ms before; decode 386 ms before (5 in 2 s) | focus yes, blur none, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 163.7 45999 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 0 ms, next frame 34083 ms | our calls: source 128 ms before (8 in 2 s) | focus yes, blur 918 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
@@ -20,8 +19,9 @@ SOUND TAKEN AWAY 8 times in view, last 8 | audio session ambient (was auto) | ou
 433.7 40665 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 1 ms, next frame 29453 ms | our calls: source 778 ms before (7 in 2 s) | focus yes, blur 805 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 495.3 308275 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 1 ms, next frame 296879 ms | our calls: source 656 ms before (5 in 2 s) | focus yes, blur 746 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 927.7 52821 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 1 ms, next frame 39226 ms | our calls: source 82 ms before (4 in 2 s) | focus yes, blur 643 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: whole canvas new 482, 374.8, 4.9, 40, 12 | atlas canvas busy 1917, 54.1, 0.9, 33, 5 | strip cpu busy 956, 388.6, 1.7, 15, 54 | atlasup canvas busy 154, 12, 3.6, 14, 3 | redraw canvas busy 73, 42.1, 7, 38, 2 | strip cpu new cold 92, 38, 2.3, 15, 7 | strip raw busy 3423, 1191.1, 0, 1, 0 | strip cpu new 96, 42.7, 1.1, 14, 1 | atlas cpu busy 157, 13.9, 0.6, 7, 0 | whole img new 34, 17.4, 1.4, 8, 0 | redraw canvas idle 488, 16.6, 0.1, 3, 0 | strip raw new 913, 370, 0, 1, 0 | atlas raw busy 1515, 24.8, 0, 1, 0 | piece raw new 322, 181.1, 0.1, 1, 0
-ROWS every 5 s, 137: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+1020.7 167059 ms, seen by its own change or a frame, page hidden meanwhile | tap screen: ground (touch at 721,1018 of 1366x1024, held ?, 30825 ms after the one before): running at pointerdown, pointercancel, gone at its own change or a frame | next task 0 ms, next frame 29632 ms | our calls: none in 2 s | focus yes, blur none, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: whole canvas new 745, 588.2, 4.7, 40, 15 | strip cpu busy 1166, 472.4, 2, 20, 82 | atlas canvas busy 3061, 77.3, 0.7, 33, 8 | atlasup canvas busy 170, 14, 3.7, 14, 4 | redraw canvas busy 75, 44, 7, 38, 2 | strip cpu new cold 119, 48.3, 2.6, 15, 10 | strip raw busy 4415, 1575.6, 0, 1, 0 | strip cpu new 107, 46.9, 1.3, 18, 2 | atlas cpu busy 168, 14.5, 0.6, 7, 0 | whole img new 38, 20.7, 1.5, 8, 0 | atlas raw busy 2389, 53.7, 0, 1, 0 | strip raw new 1142, 469.9, 0, 1, 0 | redraw canvas idle 543, 18.6, 0.1, 3, 0 | piece raw new 322, 181.1, 0.1, 1, 0
+ROWS every 5 s, 175: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 54/35 1:565 AUTO2 CLOSE 2 ready:94 1226/0~1,86MB n/a interrupted js 2.7/0.3/2.2/0.2 see 0z+0
 10 57/50 2:196,64 AUTO2 FARTHEST 1 ready:94 1385/0,66MB n/a running js 3.3/0.7/2.4/0.1 see 0z+4
 15 60/60 0 AUTO2 FARTHEST 1 ready:94 1485/0,69MB n/a running js 4.2/1.2/2.6/0.2 see 0z+4
@@ -159,7 +159,45 @@ ROWS every 5 s, 137: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(
 1177 0/0 0 AUTO0 CLOSEIN/IN 4 ready:94 8431/0~1,35MB n/a interrupted js 0/0/0/0 see 0z+8 HIDDEN
 1182 58/53 1:93 AUTO0 CLOSEIN/IN 4 ready:94 8449/0~1,33MB n/a interrupted js 4.8/2.5/2.2/0.1 see 0z+8
 1187 59/60 1:71 AUTO0 CLOSEIN/IN 4 ready:94 8493/0~19,32MB n/a interrupted js 4.1/2/1.9/0.2 see 0z+9
-SLOW FRAMES worst 10 of 55
+1192 58/51 1:138 AUTO0 CLOSEIN/IN 4 ready:94 8525/0~1,32MB n/a running js 4.2/1.9/1.9/0.1 see 0z+7
+1197 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 8527/0~2,32MB n/a running js 3.9/2/1.8/0.1 see 0z+5
+1202 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 8542/0~1,32MB n/a running js 4/1.9/1.8/0.2 see 0z+4
+1207 59/60 0 AUTO0 CLOSEIN/IN 4 ready:94 8562/0~1,32MB n/a running js 4.2/1.9/1.7/0.4 see 0z+8
+1212 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 8567/0~1,32MB n/a running js 3.8/1.9/1.7/0 see 0z+6
+1217 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 8571/0~1,30MB n/a running js 3.7/1.9/1.6/0.1 see 0z+5
+1222 55/42 1:59 AUTO0 FAR 1 ready:94 8967/0,49MB n/a running js 6.9/2.4/3.7/0.6 see 0z+8
+1227 60/59 0 AUTO0 CLOSEIN/IN 4 ready:94 9011/0,47MB n/a running js 4.4/2.2/1.9/0.1 see 0z+7
+1232 60/58 0 AUTO0 CLOSEIN/IN 4 ready:94 9063/0~3,48MB n/a running js 4.1/2.1/1.7/0.2 see 0z+7
+1237 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9089/0,48MB n/a running js 4.2/2.2/1.7/0.1 see 0z+5
+1242 60/59 0 AUTO0 CLOSEIN/IN 4 ready:94 9128/0,48MB n/a running js 4.2/2.2/1.6/0.2 see 0z+5
+1247 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9138/0,48MB n/a running js 4.1/2.2/1.8/0 see 0z+5
+1252 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9145/0~1,35MB n/a running js 4.3/2.2/1.9/0.1 see 0z+4
+1257 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9184/0,33MB n/a running js 4.1/2.1/1.7/0.2 see 0z+7
+1262 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9229/0,36MB n/a running js 4.2/2.2/1.6/0.3 see 0z+9
+1267 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9271/0,38MB n/a running js 4.4/2.2/1.8/0.3 see 0z+6
+1272 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9293/0,37MB n/a running js 4.1/2.2/1.7/0.1 see 0z+3
+1277 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9303/0,37MB n/a running js 4.1/2.1/1.7/0.1 see 0z+5
+1282 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9314/0,37MB n/a running js 3.8/2/1.7/0 see 0z+5
+1287 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9322/0,37MB n/a running js 3.8/2/1.6/0 see 0z+5
+1292 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9349/0,32MB n/a running js 4.1/2.1/1.8/0.1 see 0z+5
+1297 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9357/0,32MB n/a running js 4/2.1/1.6/0.2 see 0z+5
+1302 59/58 1:55 AUTO0 CLOSEIN/IN 4 ready:94 9399/0,30MB n/a running js 3.9/2.1/1.5/0.2 see 0z+5
+1307 60/60 0 AUTO0 CLOSEIN/IN 4 ready:94 9410/0,31MB n/a running js 4/2.2/1.6/0 see 0z+3
+1312 51/43 1:53 AUTO0 FAR 1 ready:94 9716/0~2,49MB n/a running js 6.6/2.4/2.3/1.8 see 0z+6
+1317 47/36 1:52 AUTO0 FAR 1 ready:94 9811/0,81MB n/a running js 7/2.7/3.8/0.3 see 0z+4
+1322 52/39 0 AUTO0 FAR 1 ready:94 9895/0~4,31MB n/a running js 6.5/2.4/3.7/0.1 see 0z+6
+1327 43/39 0 AUTO0 FAR 1 ready:94 10119/0,71MB n/a running js 7.6/2.6/4.4/0.2 see 5z+5
+1332 49/48 1:53 AUTO0 FAR 1 ready:94 10311/0~4,43MB n/a running js 8.4/2.5/4/1.5 see 2z+4
+1337 38/32 4:51,55,63,70 AUTO0 CLOSE 2 ready:94 10409/0~19,28MB n/a running js 9.6/3.2/4.5/1.6 see 0z+4
+1342 47/38 1:117 AUTO1 CLOSE 2 ready:94 10755/0~3,89MB n/a running js 8.7/2.9/5/0.6 see 0z+4
+1347 38/33 5:84,51,54,53,68 AUTO1 CLOSE 2 ready:94 10884/0~10,79MB n/a running js 9.9/3/3.9/2.7 see 0z+7
+1352 28/26 9:56,53,51,51,57,56,51,52,74 AUTO1 CLOSE 2 ready:94 11030/0~2,90MB n/a running js 10.8/3.9/5.3/1.4 see 0z+7
+1357 27/24 13:67,54,52,52,55,56,57,52,53,52,57,54,65 AUTO2 CLOSE 2 ready:94 11123/0~1,91MB n/a running js 8.3/3.2/4.5/0.2 see 0z+7
+1362 58/52 0 AUTO2 CLOSE 2 ready:94 11336/0,72MB n/a running js 6.5/2.4/3.8/0.1 see 0z+7
+1367 58/56 0 AUTO2 CLOSE 2 ready:94 11454/0~1,86MB n/a running js 5.6/2.4/2.8/0.1 see 0z+6
+1372 56/44 0 AUTO2 CLOSE 2 ready:94 11505/0,81MB n/a running js 5.5/2.5/2.7/0.1 see 0z+7
+1377 56/48 1:71 AUTO2 CLOSE 2 ready:94 11517/0,61MB n/a running js 3.7/0.8/2.6/0 see 0z+7
+SLOW FRAMES worst 10 of 94
 114 1586ms CLOSE | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1585
 5.4 565ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 0 [0 / 0 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 563
 364.2 232ms FAR | js 6 = sim 1 war 0 civ 1 fx 0 ground 1 draw 2 [0 / 1 / 1] hud 0 up 0 gl 1 other 0 (trim 0; cut 0 resize 0; flush 1 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 226
@@ -170,7 +208,7 @@ SLOW FRAMES worst 10 of 55
 7.9 196ms CLOSE | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 195
 255 149ms CLOSE | js 132 = sim 1 war 0 civ 1 fx 0 ground 1 draw 90 [0 / 0 / 88] hud 0 up 38 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 1.6 MB / 1 [redraw 1.63MB/1 38.0ms 512x832]; first drawn 2 1.7 MB, warmed 0) | out 17
 362.2 148ms CLOSE | js 130 = sim 1 war 1 civ 0 fx 0 ground 1 draw 87 [0 / 0 / 86] hud 0 up 40 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 1.6 MB / 1 [whole 1.63MB/1 40.0ms 512x832]; first drawn 1 1.6 MB, warmed 0) | out 18
-EVENTS 209
+EVENTS 235
 0 page recording started
 0 tap button #t-continue "CONTINUEMAP 4 |"
 0 page game started, map 4 carried on
@@ -380,4 +418,30 @@ EVENTS 209
 1061.1 page hidden
 1177.1 back back #7: 60 fps from 0 s; 55 fps js 6.2 up 0.0 | 58 fps js 4.6 up 0.0 | 60 fps js 4.6 up 1.3 | 60 fps js 3.9 up 0.2; remade 0, GL lost 0, AUTO 0->0
 1177.1 page shown
+1187.4 audio a tap's sound (keydown) took 131 ms (context interrupted -> none, page visible)
+1187.4 audio interrupted -> none
+1187.4 audio state suspended -> running (page visible)
+1187.5 music made music starts, context running
+1187.6 music recorded farm starts: 2 tracks, context running
+1187.7 audio context rebuilt
+1187.7 audio none -> running
+1188 audio rebuilt (interrupted and not given back, on keydown; context was interrupted 166.6 s, page visible): new 131 ms in the tap, mix 24 ms, music 0 ms, close 0 ms, each in its own frame; now running
+1207.1 back back #8: 60 fps from 1 s; 54 fps js 6.5 up 0.0 | 57 fps js 4.7 up 0.0 | 61 fps js 4.8 up 1.7 | 60 fps js 4.0 up 1.6; remade 0, GL lost 0, AUTO 0->0
+1218.1 sound ui toggle played
+1222 zoom CLOSEIN/IN -> FAR
+1223 sound ui toggle played
+1227 zoom FAR -> CLOSEIN/IN
+1309.8 sound ui toggle played
+1312.1 zoom CLOSEIN/IN -> FAR
+1336.1 sound ui toggle played (x2)
+1337.1 zoom FAR -> CLOSE
+1338 auto AUTO0 -> AUTO1: 2 of 3 checks under 45 fps, the last 38 fps, work 9.8 ms
+1342.1 detail AUTO0 -> AUTO1
+1353.1 auto AUTO1 -> AUTO2: 2 of 3 checks under 45 fps, the last 27 fps, work 10.6 ms
+1357.1 detail AUTO1 -> AUTO2
+1373.8 tap HUD: menu
+1373.8 sound ui ui_open played
+1374.8 tap button #m-opts "OPTIONS"
+1374.9 sound ui tap played
+1376.5 tap button #o-diagcopy "COPY REPORT"
 END
