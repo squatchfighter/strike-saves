@@ -1,0 +1,38 @@
+STRIKE PLAY REPORT 1 | build 8c1f405361 (v1.35) | game began 2026-12-24 07:37 UTC | to 2026-12-24 07:38 UTC | 20s | page loads 1
+DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
+BROWSER Safari 27.2 | home screen app
+GPU WebGL2 on | Apple GPU
+SUMMARY fps avg 58.5 min 52 | spikes>50ms 3 (worst 138ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 0 | orientation changes 2
+AUTO level 1 | this page started at 1 (saved on this device) | last check 60 fps, work 5.4 ms | a better level after 4 more good checks
+ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 11 on DEFEND, 10 on FOLLOW
+WAR size phone x1 | caps foot 12 veh 3 | most units 28 in view 0 (full 0, cheap 0) | gone death 18
+NESTS 0 standing of 3 | mode mixed | enemy bases standing 2 | front fighting the army, 15 of ours on the field (3 vehicles), reserves 946/1000, war size phone x1 | your units 21 (13 inf, 7 tank, 1 sniper): orders DEFEND, FOLLOW on | 0 on ATTACK, 11 on DEFEND, 10 on FOLLOW
+NEST 0 at 148,127 (town) DESTROYED | hits: you 0, bought 0, front 0, other 0
+NEST 1 at 74,132 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
+NEST 2 at 151,181 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
+SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 25, 0.4, 1.4, 4, 0 | strip cpu busy 14, 8.3, 0.8, 1, 0 | atlas raw busy 225, 8.8, 0, 1, 0 | strip cpu new cold 9, 4.4, 0.8, 2, 0 | whole img new 5, 1.4, 1.2, 2, 0 | whole canvas new 6, 2.4, 0.8, 3, 0 | strip raw busy 33, 17, 0.2, 1, 0 | piece cpu new cold 7, 1.8, 0.4, 1, 0 | piece cpu new 5, 1, 0.4, 1, 0 | strip raw new 28, 19.3, 0.1, 1, 0 | atlas cpu busy 9, 0.2, 0.2, 1, 0 | strip cpu new 3, 1.1, 0.7, 1, 0 | whole raw new 1, 1, 1, 1, 0 | linear canvas new 2, 0.2, 0, 0, 0
+ROWS every 5 s, 4: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+5 57/52 2:138,106 AUTO1 CLOSE 2 ready:91 274/0,45MB n/a running js 6.3/2.8/3.2/0.1 see 0z+4
+10 60/60 0 AUTO1 CLOSE 2 ready:91 345/0,54MB n/a running js 4.9/2/2.6/0.1 see 0z+2
+15 60/60 0 AUTO1 CLOSE 2 ready:91 441/0,49MB n/a running js 5.5/1.8/3.2/0.3 see 0z+1
+20 59/57 1:75 AUTO1 CLOSE 2 ready:91 452/0,49MB n/a running js 2.7/0.9/1.6/0 see 0z+3
+SLOW FRAMES worst 2 of 2
+2.5 106ms CLOSE | js 7 = sim 4 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.7 MB / 1 [strip 0.75MB/1 0.0ms 0x0]; first drawn 0 0 MB, warmed 1) | out 99
+18 75ms CLOSE | js 4 = sim 1 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 1 / 0] hud 1 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 71
+EVENTS 14
+0 page recording started
+0 tap button #t-continue "CONTINUEMAP 1 |"
+0 page game started, map 1 carried on
+0 auto started at AUTO1: the level saved on this device the last time it played
+0 music title stops, for farm
+0 music streamed farm starts (<audio>): 2 tracks, context running
+1.4 orient landscape -> portrait 844x390 (screen landscape-primary)
+1.8 size laid out for 390x797 once it stood still
+4.8 orient portrait -> landscape 844x390 (screen portrait-primary)
+5 size laid out for 844x390 once it stood still
+5.7 tap screen: stick (x3)
+18 tap HUD: base
+19.5 tap button "VEHICLES"
+19.9 tap button "INFANTRY"
+END
