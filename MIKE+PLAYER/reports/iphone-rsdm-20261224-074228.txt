@@ -1,14 +1,14 @@
-STRIKE PLAY REPORT 1 | build 8c1f405361 (v1.35) | game began 2026-12-24 07:42 UTC | to 2026-12-24 07:45 UTC | 3m5s | page loads 1
+STRIKE PLAY REPORT 1 | build 8c1f405361 (v1.35) | game began 2026-12-24 07:42 UTC | to 2026-12-24 07:48 UTC | 6m26s | page loads 1
 DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.2 | home screen app
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 59.3 min 1 | spikes>50ms 11 (worst 744ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 0 | orientation changes 0
-AUTO level 0 | this page started at 1 (saved on this device) | last check 60 fps, work 3.1 ms, zoomed out | full detail
+SUMMARY fps avg 59.6 min 1 | spikes>50ms 12 (worst 744ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 0 | orientation changes 0
+AUTO level 0 | this page started at 1 (saved on this device) | last check 60 fps, work 3.0 ms, zoomed out | full detail
 ORDERS ATTACK | FOLLOW off | 0 on ATTACK, 0 on DEFEND, 0 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 28 in view 29 (full 12, cheap 29) | gone death 46, promote 63, enlist 2, death:seen 4, enlist:seen 1, demote 12
+WAR size phone x1 | caps foot 12 veh 3 | most units 30 in view 29 (full 12, cheap 29) | gone death 122, promote 120, enlist 3, death:seen 10, enlist:seen 2, demote 20
 SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 404, 15.4, 0.7, 10, 0 | redraw canvas busy 33, 6.4, 1.5, 4, 0 | atlasup canvas busy 10, 0.7, 4.7, 8, 0 | strip cpu busy 23, 16.4, 1.1, 3, 0 | whole canvas new 27, 13.2, 0.8, 4, 0 | atlas raw busy 605, 10.4, 0, 1, 0 | strip cpu new cold 10, 9.1, 1.2, 3, 0 | strip cpu new 7, 6.9, 1.4, 3, 0 | whole img new 8, 0.7, 1.3, 6, 0 | piece cpu new cold 16, 2.9, 0.5, 1, 0 | redraw canvas idle 167, 2.6, 0, 1, 0 | atlas cpu busy 28, 0.9, 0.2, 1, 0 | atlas canvas new 6, 0.4, 0.3, 1, 0 | piece cpu new 5, 1.1, 0.4, 1, 0
-ROWS every 5 s, 37: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 2303, 63.4, 0.3, 10, 0 | atlasup canvas busy 85, 7.3, 2.7, 8, 0 | redraw canvas busy 82, 18.1, 1.6, 4, 0 | whole canvas new 77, 43, 0.6, 4, 0 | strip cpu busy 42, 28.4, 0.9, 3, 0 | redraw canvas idle 679, 10.6, 0.1, 1, 0 | atlas raw busy 1285, 17.1, 0, 1, 0 | piece cpu new cold 50, 9.7, 0.4, 1, 0 | whole img new 15, 2.2, 1.3, 6, 0 | strip cpu new cold 17, 12.4, 1, 3, 0 | strip cpu new 10, 8.7, 1.1, 3, 0 | atlas canvas new 18, 2.1, 0.6, 2, 0 | atlas cpu busy 43, 1.3, 0.2, 1, 0 | piece cpu new 17, 3.6, 0.4, 1, 0
+ROWS every 5 s, 77: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 43/1 3:131,58,96 AUTO0 CLOSE 2 ready:93 2819/0,46MB n/a running js 3.8/2/1.6/0 see 0z+8
 10 48/22 3:744,210,79 AUTO0 CLOSE 2 ready:93 2920/0,48MB n/a running js 1.6/0/1.4/0 see 0z+0
 15 60/60 0 AUTO0 CLOSE 2 ready:93 2920/0,44MB n/a running js 2.3/0/2.2/0 see 0z+0
@@ -46,18 +46,58 @@ ROWS every 5 s, 37: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 175 60/60 0 AUTO0 FAR 1 ready:94 4247/0,20MB n/a running js 3/0.9/2/0 see 0z+0
 180 60/60 0 AUTO0 FAR 1 ready:94 4249/0,19MB n/a running js 3/0.9/2/0 see 0z+0
 185 58/54 1:109 AUTO0 FAR 1 ready:94 4256/0,19MB n/a running js 0.8/0.1/0.5/0.1 see 0z+3
-SLOW FRAMES worst 10 of 10
+190 60/60 0 AUTO0 FAR 1 ready:94 4260/0,19MB n/a running js 1.5/0.4/0.9/0 see 0z+8
+195 60/60 0 AUTO0 FAR 1 ready:94 4276/0,19MB n/a running js 3.2/1/2/0 see 0z+5
+200 60/60 0 AUTO0 FAR 1 ready:94 4301/0,10MB n/a running js 3.2/1.1/2/0 see 0z+7
+205 60/60 0 AUTO0 FAR 1 ready:94 4376/0,10MB n/a running js 3/1/1.9/0 see 0z+0
+210 60/60 0 AUTO0 FAR 1 ready:94 4626/0,19MB n/a running js 3.6/0.9/2.5/0.1 see 0z+0
+215 60/60 0 AUTO0 FAR 1 ready:94 4999/0,19MB n/a running js 4.3/1/3/0.1 see 0z+4
+220 60/60 0 AUTO0 FAR 1 ready:94 5193/0,21MB n/a running js 4.1/1.2/2.6/0.1 see 0z+5
+225 60/60 0 AUTO0 FAR 1 ready:94 5318/0,21MB n/a running js 3.8/1.2/2.4/0.1 see 0z+4
+230 60/60 0 AUTO0 FAR 1 ready:94 5420/0,21MB n/a running js 3.5/1/2.4/0 see 0z+5
+235 60/60 0 AUTO0 FAR 1 ready:94 5449/0,20MB n/a running js 3.4/1.1/2.2/0 see 0z+2
+240 60/60 0 AUTO0 FAR 1 ready:94 5470/0,18MB n/a running js 3.4/1.1/2.2/0 see 0z+1
+245 60/60 0 AUTO0 FAR 1 ready:94 5556/0,21MB n/a running js 4/1.2/2.7/0.1 see 0z+10
+250 60/60 0 AUTO0 FAR 1 ready:94 5601/0,21MB n/a running js 4/1.1/2.7/0 see 0z+8
+255 60/60 0 AUTO0 FAR 1 ready:94 5637/0,21MB n/a running js 4.2/1.1/2.9/0 see 0z+15
+260 60/60 0 AUTO0 FAR 1 ready:94 5677/0,20MB n/a running js 4.1/1.1/2.8/0 see 0z+16
+265 60/60 0 AUTO0 FAR 1 ready:94 5778/0,19MB n/a running js 4.1/1.1/2.8/0.1 see 0z+1
+270 60/60 0 AUTO0 FAR 1 ready:94 5902/0,19MB n/a running js 3.3/1/2.1/0 see 0z+0
+275 59/56 1:104 AUTO0 FAR 1 ready:94 5936/0,19MB n/a running js 3/1/1.9/0 see 0z+1
+280 60/60 0 AUTO0 FAR 1 ready:94 5975/0,20MB n/a running js 3.7/1.1/2.3/0.2 see 0z+1
+285 60/60 0 AUTO0 FAR 1 ready:94 6018/0,20MB n/a running js 3.5/1/2.2/0.2 see 0z+2
+290 60/60 0 AUTO0 FAR 1 ready:94 6065/0,20MB n/a running js 3.5/1/2.2/0.2 see 0z+0
+295 60/60 0 AUTO0 FAR 1 ready:94 6119/0,18MB n/a running js 3.3/0.9/2.1/0.2 see 0z+0
+300 60/60 0 AUTO0 FAR 1 ready:94 6284/0,18MB n/a running js 3.2/0.9/2.1/0.1 see 0z+4
+305 60/60 0 AUTO0 FAR 1 ready:94 6291/0,18MB n/a running js 3/0.9/2/0 see 0z+3
+310 60/59 0 AUTO0 FAR 1 ready:94 6299/0,18MB n/a running js 1.2/0.2/0.8/0 see 0z+5
+315 60/60 0 AUTO0 FAR 1 ready:94 6312/0,19MB n/a running js 2.2/0.7/1.4/0 see 0z+7
+320 60/60 0 AUTO0 FAR 1 ready:94 6406/0,19MB n/a running js 3.4/1/2.2/0 see 0z+0
+326 60/60 0 AUTO0 FAR 1 ready:94 6461/0,19MB n/a running js 3.7/1.2/2.3/0 see 0z+13
+331 60/60 0 AUTO0 FAR 1 ready:94 6493/0,20MB n/a running js 3.8/1.2/2.4/0.1 see 0z+11
+336 60/60 0 AUTO0 FAR 1 ready:94 6553/0,20MB n/a running js 4/1.2/2.5/0.1 see 0z+13
+341 60/60 0 AUTO0 FAR 1 ready:94 6663/0,20MB n/a running js 4/1.1/2.5/0.3 see 0z+4
+346 60/60 0 AUTO0 FAR 1 ready:94 6683/0,20MB n/a running js 3.1/1/1.9/0 see 0z+5
+351 60/60 0 AUTO0 FAR 1 ready:94 6713/0,19MB n/a running js 3.2/1.1/2/0.1 see 0z+6
+356 60/60 0 AUTO0 FAR 1 ready:94 6786/0,11MB n/a running js 3.6/1.1/2.1/0.3 see 0z+7
+361 60/60 0 AUTO0 FAR 1 ready:94 6843/0,11MB n/a running js 3.7/1/2.5/0.1 see 0z+18
+366 60/60 0 AUTO0 FAR 1 ready:94 7173/0,20MB n/a running js 4.1/1/2.9/0.2 see 0z+1
+371 60/60 0 AUTO0 FAR 1 ready:94 7404/0,21MB n/a running js 3.6/0.9/2.5/0.1 see 0z+0
+376 60/60 0 AUTO0 FAR 1 ready:94 7590/0,20MB n/a running js 3/0.8/2/0 see 0z+1
+381 60/60 0 AUTO0 FAR 1 ready:94 7607/0,20MB n/a running js 2.9/0.9/1.9/0 see 0z+2
+386 60/59 0 AUTO0 FAR 1 ready:94 7611/0,20MB n/a running js 1.2/0.2/0.8/0 see 0z+3
+SLOW FRAMES worst 10 of 11
 7.2 744ms CLOSE | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 744
 8.2 210ms CLOSE | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 210
 180.7 109ms FAR | js 2 = sim 0 war 0 civ 0 fx 1 ground 0 draw 1 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 107
+271.4 104ms FAR | js 3 = sim 1 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 101
 96 100ms FAR | js 4 = sim 0 war 0 civ 1 fx 0 ground 1 draw 2 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 96
 2.9 96ms CLOSE | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 96
 34.6 94ms CLOSE | js 77 = sim 17 war 13 civ 2 fx 1 ground 1 draw 26 [0 / 1 / 2] hud 12 up 0 gl 0 other 5 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 17
 8.4 79ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 0 [0 / 0 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 77
 34 70ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 1 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 68
 76.6 63ms FAR | js 8 = sim 2 war 0 civ 0 fx 0 ground 2 draw 3 [0 / 1 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 55
-2.6 58ms CLOSE | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 58
-EVENTS 137
+EVENTS 289
 0 page recording started
 0 tap button #t-continue "CONTINUEMAP 12 |"
 0 page game started, map 12
@@ -195,4 +235,156 @@ EVENTS 137
 184.4 sound ui buy played
 185.1 tap button "+"
 185.2 sound ui tap played
+186.5 tap button "AVENGER 450"
+186.5 base place avenger
+186.5 sound ui buy played
+186.9 tap button "+"
+186.9 sound ui tap played
+188.3 tap button #menu-close "?"
+188.4 sound ui ui_close played
+189.1 tap screen: stick (x8)
+214.7 tap HUD: button A
+215.3 tap screen: stick (x11)
+221.3 tap HUD: button B
+221.6 tap screen: stick
+221.7 tap HUD: button B (x2)
+222 tap screen: stick
+222.2 tap HUD: button B (x4)
+222.9 tap screen: stick (x3)
+224.8 tap HUD: button B
+225.2 tap HUD: button C (x3)
+225.7 tap screen: stick
+226.7 tap HUD: button C
+227.2 tap screen: stick
+229.3 tap HUD: button B (x6)
+230.3 tap screen: stick
+231.3 tap HUD: button B (x2)
+231.7 tap screen: stick
+232.1 tap HUD: button B
+232.4 tap screen: stick
+232.8 tap HUD: button C
+234.4 tap screen: stick
+234.9 tap HUD: button A
+235.4 tap screen: stick (x8)
+243.1 tap HUD: button B (x4)
+243.8 tap screen: stick
+243.8 tap HUD: button B (x3)
+244.4 tap screen: stick
+244.6 tap HUD: button B (x4)
+245.2 tap screen: stick
+245.5 tap HUD: button B (x2)
+246 tap screen: stick (x2)
+247.1 tap HUD: button B
+247.4 tap HUD: button C (x5)
+248.8 tap HUD: button B (x4)
+249.4 tap screen: stick
+249.6 tap HUD: button A
+251.1 tap HUD: button B (x4)
+251.8 tap screen: stick
+252.1 tap HUD: button B (x7)
+253.6 tap screen: stick
+253.6 tap HUD: button B (x3)
+254.1 tap screen: stick
+254.2 tap HUD: button B (x2)
+254.4 tap screen: stick
+254.7 tap HUD: button B (x7)
+256.1 tap HUD: button C (x2)
+257 tap HUD: button B
+257.1 tap screen: stick
+257.2 tap HUD: button B (x4)
+258 tap screen: stick
+258.1 tap HUD: button B (x3)
+258.6 tap screen: stick
+258.8 tap HUD: button B (x2)
+259.3 tap screen: stick
+259.3 tap HUD: button B
+259.6 tap HUD: button A
+259.8 tap screen: stick
+260.5 tap HUD: button B (x3)
+261.2 tap screen: stick
+261.3 tap HUD: button B (x5)
+262.4 tap HUD: button C (x2)
+262.9 tap HUD: button B (x2)
+268.7 probe at home 2 
+271.1 tap screen: stick (x3)
+275.8 tap HUD: button A
+276.2 tap screen: stick (x9)
+287.5 tap HUD: button A
+288 tap screen: stick (x3)
+289.6 tap HUD: button B (x2)
+290.6 tap screen: stick (x9)
+306.6 tap HUD: base
+306.6 sound ui ui_open played
+307.7 tap button "OUTER WIRE 300"
+307.7 sound ui buy played
+308.1 tap button "CONCRETE WALLS 600"
+308.1 sound ui buy played
+309.8 tap button "SENTRY 250"
+309.8 base place sentry1
+309.8 sound ui buy played
+311.5 tap button "+"
+311.5 sound ui tap played
+312.3 tap button #menu-close "?"
+312.4 sound ui ui_close played
+312.9 tap screen: stick (x3)
+322 tap HUD: button A
+322.1 tap screen: stick (x4)
+324 tap HUD: button B
+324.1 tap screen: stick
+324.1 tap HUD: button B
+324.4 tap HUD: button C (x6)
+325.4 tap screen: stick (x2)
+326 tap HUD: button C (x4)
+326.8 tap screen: stick
+326.8 tap HUD: button C (x2)
+327.2 tap screen: stick
+327.4 tap HUD: button B
+327.5 tap screen: stick (x4)
+328.9 tap HUD: button B
+329.9 tap HUD: button A
+330.3 tap screen: stick (x7)
+335.5 tap HUD: button B (x5)
+336.3 tap screen: stick
+336.4 tap HUD: button B (x12)
+339.1 tap HUD: button C (x2)
+339.3 tap screen: stick
+339.4 tap HUD: button C (x12)
+341.7 tap screen: stick
+341.8 tap HUD: button C (x3)
+342.4 tap screen: stick
+342.5 tap HUD: button C (x2)
+342.9 tap screen: stick
+342.9 tap HUD: button C (x3)
+343.5 tap screen: stick
+343.6 tap HUD: button C (x2)
+344 tap screen: stick
+344 tap HUD: button C (x5)
+345 tap screen: stick
+345.1 tap HUD: button C (x3)
+345.7 tap HUD: button B (x10)
+347.9 tap screen: stick (x3)
+350.3 tap HUD: button B (x2)
+350.6 tap screen: stick
+350.8 tap HUD: button B (x5)
+351.9 tap HUD: button C (x2)
+352.5 tap HUD: button B (x3)
+353.1 tap screen: stick
+353.1 tap HUD: button B
+353.3 tap HUD: button C (x6)
+354.3 tap screen: stick
+354.5 tap HUD: button C
+354.8 tap screen: stick
+354.8 tap HUD: button B (x4)
+355.4 tap screen: stick
+355.7 tap HUD: button B
+355.7 tap screen: stick
+355.9 tap HUD: button B (x3)
+357.5 tap screen: stick (x3)
+359.8 tap HUD: button B (x17)
+367.7 tap screen: stick (x2)
+381.7 tap HUD: base
+381.8 sound ui ui_open played
+383.8 tap button "NASAMS 700"
+383.9 base place nasams
+383.9 sound ui buy played
 END
