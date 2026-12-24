@@ -1,0 +1,42 @@
+STRIKE PLAY REPORT 1 | build 391c0c06da (v1.36) | game began 2026-12-24 08:22 UTC | to 2026-12-24 08:22 UTC | 20s | page loads 1
+DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
+BROWSER Safari 27.2
+GPU WebGL2 on | Apple GPU
+SUMMARY fps avg 58.8 min 56 | spikes>50ms 2 (worst 74ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 5 | orientation changes 1
+AUTO level 3 | this page started at 3 (saved on this device) | last check 59 fps, work 4.9 ms, zoomed out | a better level after 5 more good checks
+ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 0 on DEFEND, 4 on FOLLOW
+WAR size tablet x1.8 | caps foot 54 veh 11 | most units 51 in view 0 (full 0, cheap 0) | gone death 23
+NESTS 1 standing of 3 | mode mixed | enemy bases standing 3 | front fighting the army, 15 of ours on the field (4 vehicles), reserves 664/1000, war size tablet x1.8 | your units 4 (1 rocket, 3 inf): orders DEFEND, FOLLOW on | 0 on ATTACK, 0 on DEFEND, 4 on FOLLOW
+NEST 0 at 197,65 (open) hp 728/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 110 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 4 on FOLLOW); front still fighting the army (3 bases stand)
+NEST 1 at 125,223 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
+NEST 2 at 137,49 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
+SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: strip cpu busy 54, 22.8, 0.8, 5, 0 | strip cpu new cold 7, 2.6, 1.6, 8, 0 | strip cpu idle 4, 1.6, 2.5, 8, 0 | atlas cpu busy 6, 0.6, 1.5, 5, 0 | strip cpu new 1, 0.4, 7, 7, 0 | atlas canvas busy 13, 0.3, 0.4, 1, 0 | atlas raw busy 57, 0.5, 0.1, 2, 0 | whole canvas new 2, 1, 2.5, 5, 0 | whole img new 2, 0.1, 0.5, 1, 0 | linear canvas new 1, 0, 1, 1, 0 | redraw canvas idle 10, 0.4, 0, 0, 0 | linear canvas busy 10, 0.4, 0, 0, 0
+ROWS every 5 s, 5: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+5 59/56 2:74,51 AUTO3 FARTHEST 1 ready:94 259/0,28MB n/a running js 5.5/2.3/2.6/0.4 see 0z+0
+10 59/58 0 AUTO3 FARTHEST 1 ready:94 294/0,28MB n/a running js 4.4/1.5/2.6/0.1 see 0z+0
+12 41/60 0 AUTO3 FARTHEST 1 ready:94 294/0,28MB n/a interrupted js 2.3/0/2.1/0 see 0z+0 HIDDEN
+15 0/0 0 AUTO3 FARTHEST 1 ready:94 294/0,28MB n/a interrupted js 0/0/0/0 see 0z+0 HIDDEN
+20 0/0 0 AUTO3 FARTHEST 1 ready:94 294/0,28MB n/a interrupted js 0/0/0/0 see 0z+0 HIDDEN
+SLOW FRAMES worst 1 of 1
+1.8 51ms FAR | js 43 = sim 2 war 0 civ 0 fx 0 ground 27 draw 6 [3 / 3 / 0] hud 1 up 7 gl 0 other 0 (trim 0; cut 26 resize 0; flush 0 pump 0; 0.4 MB / 1 [hold:strip 0.39MB/1 7.0ms 2560x40]; first drawn 0 0 MB, warmed 1) | out 8
+EVENTS 18
+0 page recording started
+0 tap button #t-continue "CONTINUEMAP 2 |"
+0 page game started, map 2 carried on
+0 auto started at AUTO3: the level saved on this device the last time it played
+0.1 audio state suspended -> running (page visible)
+0.1 audio suspended -> running
+1.7 tap screen: ground (x2)
+2.1 music load island_calm.m4a (island)
+2.4 music decoded island_calm.m4a in 307 ms, 17.8 MB
+2.4 music load island_fight.m4a (island)
+3.3 music decoded island_fight.m4a in 919 ms, 21.4 MB
+3.3 music recorded island starts: 2 tracks, context running
+9 tap screen: ground
+11.4 audio state running -> interrupted (page visible)
+11.4 audio running -> interrupted
+11.8 orient landscape -> portrait 1366x1024 (screen portrait-primary)
+12.1 audio hidden: muted, not suspended (the system interrupts it)
+12.1 page hidden
+END
