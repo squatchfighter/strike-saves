@@ -1,8 +1,8 @@
-STRIKE PLAY REPORT 1 | build 8c1f405361 (v1.35) | game began 2026-12-24 07:57 UTC | to 2026-12-24 08:22 UTC | 25m0s | page loads 1
+STRIKE PLAY REPORT 1 | build 8c1f405361 (v1.35) | game began 2026-12-24 07:57 UTC | to 2026-12-24 08:22 UTC | 25m1s | page loads 1
 DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.2
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 57.2 min 5 | spikes>50ms 225 (worst 1378ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 110 | orientation changes 16
+SUMMARY fps avg 57.2 min 5 | spikes>50ms 225 (worst 1378ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 113 | orientation changes 16
 AUTO level 3 | this page started at 2 (saved on this device) | last check 33 fps, work 11.3 ms, zoomed out | too slow for a better level
 ORDERS ATTACK | FOLLOW on | 0 on ATTACK, 0 on DEFEND, 4 on FOLLOW
 WAR size tablet x1.8 | caps foot 54 veh 11 | most units 130 in view 102 (full 47, cheap 102) | gone death 1162, promote 244, enlist 6, enlist:seen 6, death:seen 37, demote 88
@@ -20,7 +20,7 @@ SOUND TAKEN AWAY 12 times in view, last 8 | audio session ambient (was auto) | o
 1424.5 1397 ms, seen by click | tap button "REINFORCE 300" (touch at 952,659 of 1366x1024, held 56 ms, 651 ms after the one before): running at pointerdown, pointerup, touchend, gone at click 132 ms after the press | next task 1233 ms, next frame 1236 ms | our calls: source 685 ms before (3 in 2 s) | focus yes, blur none, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 1443.1 1350 ms, seen by click | tap button #menu-close "?" (touch at 1186,333 of 1366x1024, held 66 ms, 750 ms after the one before): running at pointerdown, pointerup, touchend, gone at click 100 ms after the press | next task 1327 ms, next frame 1346 ms | our calls: source 786 ms before | focus yes, blur none, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: strip cpu busy 2065, 897.4, 1.8, 28, 94 | whole canvas new 787, 580.5, 4, 168, 6 | atlas canvas busy 3590, 120.5, 0.8, 35, 7 | redraw canvas busy 212, 121.9, 5.5, 10, 0 | strip cpu new cold 217, 96, 2.4, 16, 13 | atlasup canvas busy 118, 10, 4, 13, 1 | strip raw busy 5896, 2347.7, 0, 1, 0 | strip cpu new 214, 100, 1.1, 8, 0 | atlas cpu busy 320, 33.7, 0.6, 7, 0 | strip cpu idle 47, 21.1, 2.2, 15, 4 | whole img new 55, 26.6, 1.5, 6, 0 | atlas raw busy 3693, 93.2, 0, 1, 0 | piece raw new 1131, 636.2, 0.1, 1, 0 | atlasup cpu busy 58, 8.2, 1.2, 4, 0
-ROWS every 5 s, 250: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 251: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 59/57 1:109 AUTO2 CLOSE 2 ready:94 265/0~1,82MB n/a interrupted js 5.9/2.3/3.2/0.3 see 0z+0
 10 58/60 0 AUTO2 CLOSE 2 ready:94 365/0,73MB n/a none js 4/1.7/2.1/0.2 see 0z+0
 15 60/59 2:220,52 AUTO2 CLOSE 2 ready:94 430/0,79MB n/a running js 4.3/1.8/2.2/0.1 see 0z+0
@@ -271,6 +271,7 @@ ROWS every 5 s, 250: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(
 1490 36/30 15:51,54,52,56,53,60,51,52,51,62,55,51,51,57,54 AUTO2 FARTHEST 1 ready:94 15747/0~4,54MB n/a running js 8.9/3.5/4.5/0.7 see 17z+31
 1495 38/31 17:52,57,51,52,55,51,81,58,51,59,58,58,52,52,54,51,63 AUTO3 FARTHEST 1 ready:94 15901/0,45MB n/a running js 10.1/3.6/5.5/0.9 see 48z+34
 1500 55/46 2:65,56 AUTO3 FARTHEST 1 ready:94 16002/0,45MB n/a running js 5.1/1.5/3.3/0.2 see 0z+5
+1501 19/19 0 AUTO3 FARTHEST 1 ready:94 16002/0,45MB n/a interrupted js 2.9/0/2.7/0.1 see 0z+5 HIDDEN
 SLOW FRAMES worst 10 of 211
 1444.4 1378ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1376
 1425.7 1333ms CLOSE | js 2 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 1 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1331
@@ -283,10 +284,6 @@ SLOW FRAMES worst 10 of 211
 475.1 322ms CLOSE | js 23 = sim 6 war 1 civ 0 fx 0 ground 1 draw 2 [0 / 0 / 1] hud 0 up 13 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.5 MB / 2 [strip 0.50MB/1 12.0ms 1536x85; atlas 0.03MB/1 1.0ms 96x80]; first drawn 1 0 MB, warmed 1) | out 299
 317.8 306ms CLOSE | js 6 = sim 3 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 300
 EVENTS 400
-204.7 sound ui tap played
-206.2 tap button "NASAMS 700"
-206.3 base place nasams
-206.3 sound ui buy played
 207.2 tap button "R"
 207.3 sound ui tap played
 208.1 tap button "ROCKETS 120"
@@ -683,4 +680,8 @@ EVENTS 400
 1494 tap HUD: button C
 1495.1 detail AUTO2 -> AUTO3
 1498.3 tap screen: stick
+1500.5 audio state running -> interrupted (page visible)
+1500.5 audio running -> interrupted
+1501.2 audio hidden: muted, not suspended (the system interrupts it)
+1501.2 page hidden
 END
