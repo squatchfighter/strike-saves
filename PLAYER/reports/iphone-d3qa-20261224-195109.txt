@@ -1,21 +1,10 @@
-STRIKE PLAY REPORT 1 | build 40f361208b (v1.44.01) | game began 2026-12-24 19:51 UTC | to 2026-12-24 19:55 UTC | 4m19s | page loads 1
-DEVICE iPhone iOS 18.7 | screen 402x874 @3x | window 874x402 | touch 5 | cores 4 | mem ? | mobile
+STRIKE PLAY REPORT 1 | build f5aea0e3ed (v1.45.02) | game began 2026-12-24 19:51 UTC | to 2026-12-24 20:28 UTC | 37m0s | page loads 2
+DEVICE iPhone iOS 18.7 | screen 402x874 @3x | window 402x812 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.3.1 | home screen app
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 57.4 min 4 | spikes>50ms 67 (worst 369ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 5 | orientation changes 2
-AUTO level 1 | this page started at 0 | last check 60 fps, work 6.8 ms, zoomed out | a better level after 1 more good checks
-ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 0 on DEFEND, 0 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 30 in view 25 (full 12, cheap 25) | gone death 194, death:seen 5, promote 59, demote 12
-NESTS 4 standing of 6 | mode mixed | enemy bases standing 2 | front fighting the army, 14 of ours on the field (3 vehicles), reserves 608/1000, war size phone x1 | your units 0
-NEST 0 at 95,176 (town) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 105 | aiming at it now: bought 0, front 0 | WHY NOT: you have no units; front still fighting the army (2 bases stand)
-NEST 1 at 195,88 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
-NEST 2 at 85,58 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 66 | aiming at it now: bought 0, front 0 | WHY NOT: you have no units; front still fighting the army (2 bases stand)
-NEST 3 at 83,152 (fallen base 4) hp 494/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 21 | aiming at it now: bought 0, front 0 | WHY NOT: you have no units; front still fighting the army (2 bases stand)
-NEST 4 at 113,146 (fallen base 1) DESTROYED | hits: you 0, bought 0, front 0, other 0
-NEST 5 at 159,118 (fallen base 3) hp 858/900 | hits: you 0, bought 0, front 0, other 1 (42 hp) | last minute -42 hp, last hit 34s ago | zombies near 7 | aiming at it now: bought 0, front 0 | WHY NOT: you have no units; front still fighting the army (2 bases stand)
-SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+12 ms: t length, seen by | tap | page | our calls | focus | output before -> after
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 2179, 58.3, 0.3, 16, 1 | redraw canvas busy 1491, 70.2, 0.1, 9, 0 | atlasup canvas busy 47, 3.8, 2.7, 11, 0 | strip cpu busy 87, 52, 0.8, 8, 0 | whole canvas new 61, 23.2, 1, 5, 0 | atlas canvas new 1069, 14.5, 0, 2, 0 | strip cpu new cold 55, 35.2, 0.7, 5, 0 | atlas raw busy 3159, 67.1, 0, 1, 0 | whole img new 32, 6.8, 0.9, 12, 1 | linear canvas busy 2048, 87.3, 0, 1, 0 | redraw canvas idle 580, 26.9, 0, 1, 0 | atlas cpu busy 100, 3.2, 0.2, 5, 0 | strip cpu new 22, 18.3, 1, 5, 0 | atlas raw new 603, 8.4, 0, 1, 0
-ROWS every 5 s, 52: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+SUMMARY fps avg 56.9 min 4 | spikes>50ms 72 (worst 2732ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 13 | orientation changes 5
+SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output ?: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
+ROWS every 5 s, 381: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 60/59 1:82 AUTO0 CLOSE 2 ready:92 880/0,46MB n/a running js 2.1/0.9/0.9/0.2 see 39z+3
 10 60/60 0 AUTO0 CLOSE 2 ready:92 895/0,46MB n/a running js 0.9/0.3/0.4/0.1 see 39z+3
 15 60/60 0 AUTO0 CLOSE 2 ready:92 899/0,46MB n/a running js 0.3/0.1/0.2/0 see 39z+3
@@ -68,7 +57,336 @@ ROWS every 5 s, 52: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 250 60/60 0 AUTO1 FAR 1 ready:94 10086/0,24MB n/a running js 7.9/3.6/3.9/0.2 see 7z+2
 255 60/59 0 AUTO1 FAR 1 ready:94 10212/0,24MB n/a running js 6.7/3.1/3.4/0.1 see 7z+12
 259 59/60 0 AUTO1 FAR 1 ready:94 10223/0,24MB n/a running js 2.1/0.7/1.1/0 see 8z+9
-SLOW FRAMES worst 10 of 66
+260 60/60 1:95 AUTO1 FAR 1 ready:94 10224/0,24MB n/a running js 0.5/0/0.3/0 see 8z+12
+263 57/58 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a running js 0.7/0/0.3/0 see 8z+12 HIDDEN
+265 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+271 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+277 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+283 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+289 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+295 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+301 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+307 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+313 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+319 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+325 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+331 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+337 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+343 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+349 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+355 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+361 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+367 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+373 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+379 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+385 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+391 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+397 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+403 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+409 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+415 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+421 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+427 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+433 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+439 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+445 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+451 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+457 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+463 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+469 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+475 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+481 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+487 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+493 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+499 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+505 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+511 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+517 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+523 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+529 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+535 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+541 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+547 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+553 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+559 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+565 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+571 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+577 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+583 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+589 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+595 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+601 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+607 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+613 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+619 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+625 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+631 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+637 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+643 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+649 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+655 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+661 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+667 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+673 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+679 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+685 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+691 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+697 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+703 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+709 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+715 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+721 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+727 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+733 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+739 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+745 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+751 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+757 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+763 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+769 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+775 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+781 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+787 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+793 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+799 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+805 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+811 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+817 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+823 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+829 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+835 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+841 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+847 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+853 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+859 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+865 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+871 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+877 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+883 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+889 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+895 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+901 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+907 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+913 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+919 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+925 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+931 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+937 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+943 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+949 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+955 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+961 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+967 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+973 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+979 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+985 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+991 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+997 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1003 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1009 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1015 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1021 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1027 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1033 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1039 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1045 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1051 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1057 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1063 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1069 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1075 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1081 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1087 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1093 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1099 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1105 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1111 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1117 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1123 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1129 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1135 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1141 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1147 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1153 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1159 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1165 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1171 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1177 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1183 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1189 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1195 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1201 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1207 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1213 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1219 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1225 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1231 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1237 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1243 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1249 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1255 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1261 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1267 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1273 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1279 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1285 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1291 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1297 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1303 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1309 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1315 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1321 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1327 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1333 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1339 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1345 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1351 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1357 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1363 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1369 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1375 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1381 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1387 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1393 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1399 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1405 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1411 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1417 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1423 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1429 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1435 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1441 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1447 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1453 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1459 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1465 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1471 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1477 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1483 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1489 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1495 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1501 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1507 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1513 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1519 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1525 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1531 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1537 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1543 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1549 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1555 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1561 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1567 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1573 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1579 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1585 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1591 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1597 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1603 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1609 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1615 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1621 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1627 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1633 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1639 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1645 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1651 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1657 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1663 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1669 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1675 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1681 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1687 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1693 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1699 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1705 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1711 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1717 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1723 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1729 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1735 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1741 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1747 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1753 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1759 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1765 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1771 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1777 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1783 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1789 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1795 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1801 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1807 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1813 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1819 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1825 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1831 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1837 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1843 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1849 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1855 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1861 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1867 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1873 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1879 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1885 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1891 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1897 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1903 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1909 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1915 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1921 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1927 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1933 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1939 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1945 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1951 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1957 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1963 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1969 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1975 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1981 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1987 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1993 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+1999 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2005 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2011 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2017 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2023 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2029 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2035 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2041 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2047 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2053 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2059 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2065 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2071 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2077 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2083 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2089 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2095 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2101 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2107 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2113 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2119 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2125 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2131 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2137 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2143 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2149 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2155 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2161 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2167 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2173 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2179 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2185 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2191 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2197 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2203 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2209 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2215 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+2220 0/0 0 AUTO1 FAR 1 ready:94 10224/0,24MB n/a interrupted js 0/0/0/0 see 8z+12 HIDDEN
+SLOW FRAMES worst 10 of 70
 222.4 369ms FAR | js 355 = sim 4 war 0 civ 2 fx 0 ground 221 draw 123 [0 / 28 / 67] hud 0 up 4 gl 1 other 0 (trim 0; cut 0 resize 0; flush 0 pump 1; 1 MB / 45 [atlas 0.56MB/44 4.0ms 128x192; strip 0.46MB/1 0.0ms 1536x78]; first drawn 29 0.6 MB, warmed 1) | out 14
 224.2 328ms FAR | js 313 = sim 6 war 0 civ 0 fx 0 ground 274 draw 28 [0 / 0 / 13] hud 1 up 4 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.5 MB / 36 [atlas 0.48MB/36 4.0ms 152x80]; first drawn 26 0.5 MB, warmed 0) | out 15
 226.3 327ms FAR | js 310 = sim 3 war 0 civ 0 fx 0 ground 177 draw 2 [0 / 0 / 1] hud 1 up 3 gl 124 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.2 MB / 24 [atlas 0.25MB/24 2.0ms 0x0]; first drawn 15 0.1 MB, warmed 2) | out 17
@@ -79,7 +397,7 @@ SLOW FRAMES worst 10 of 66
 228.5 282ms FAR | js 265 = sim 2 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 0 up 3 gl 258 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.3 MB / 24 [atlas 0.25MB/23 1.0ms 0x0; atlasup 0.02MB/1 2.0ms 64x96]; first drawn 2 0.2 MB, warmed 2) | out 17
 221.9 270ms FAR | js 256 = sim 5 war 0 civ 0 fx 0 ground 220 draw 30 [0 / 1 / 29] hud 0 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.3 MB / 31 [atlas 0.35MB/31 0.0ms 92x48]; first drawn 21 0.3 MB, warmed 0) | out 14
 221.5 268ms FAR | js 254 = sim 5 war 0 civ 0 fx 0 ground 207 draw 40 [0 / 1 / 26] hud 1 up 1 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.4 MB / 33 [atlas 0.36MB/31 1.0ms 92x48; redraw 0.04MB/1 0.0ms 96x96; linear 0.04MB/1 0.0ms 96x96]; first drawn 20 0.4 MB, warmed 1) | out 14
-EVENTS 139
+EVENTS 151
 0 page recording started
 0 audio context rebuilt
 0 tap button #t-continue "CONTINUEMAP 7 |"
@@ -219,4 +537,16 @@ EVENTS 139
 257.1 tap button #m-opts "OPTIONS"
 257.2 sound ui tap played
 258.9 tap button #o-diagcopy "COPY REPORT"
+259.6 orient landscape -> portrait 874x402 (screen landscape-primary)
+259.9 size laid out for 402x812 once it stood still
+262.6 audio hidden: muted, not suspended (the system interrupts it)
+262.6 page hidden
+263.1 audio state running -> interrupted (page hidden, not in focus)
+263.1 audio running -> interrupted
+1783.1 page update 3691cc41a8: fetching
+1786.4 page update 3691cc41a8: ready (3 s)
+2219.8 page closed
+2219.8 audio hidden: muted, not suspended (the system interrupts it)
+2219.8 page hidden
+46792.1 page reload #2, previous page closed normally at 2220 s
 END
