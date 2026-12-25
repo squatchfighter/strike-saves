@@ -1,15 +1,15 @@
-STRIKE PLAY REPORT 1 | build 20f75f11a2 (v1.48.00) | game began 2026-12-25 09:54 UTC | to 2026-12-25 09:58 UTC | 3m40s | page loads 1
+STRIKE PLAY REPORT 1 | build 20f75f11a2 (v1.48.00) | game began 2026-12-25 09:54 UTC | to 2026-12-25 09:58 UTC | 3m50s | page loads 1
 DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.2 | home screen app
 GPU WebGL2 on | Apple GPU
 SUMMARY fps avg 58.4 min 28 | spikes>50ms 37 (worst 345ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 3 | orientation changes 2
 AUTO level 0 | this page started at 4 (saved on this device) | last check 57 fps, work 11.5 ms, zoomed out | full detail
-ORDERS DEFEND | FOLLOW on | 19 on ATTACK, 3 on DEFEND, 9 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 42 in view 15 (full 8, cheap 15) | gone death 68, promote 41, demote 25
+ORDERS DEFEND | FOLLOW on | 18 on ATTACK, 3 on DEFEND, 9 on FOLLOW
+WAR size phone x1 | caps foot 12 veh 3 | most units 42 in view 15 (full 8, cheap 15) | gone death 71, promote 41, demote 25
 PICTURE PAGES since the page loaded: rows taken 104 (3208 pictures), pages thrown out 0 (0 copied), 29 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 1310, 21.3, 0.3, 9, 0 | redraw canvas busy 2219, 64.5, 0.1, 5, 0 | atlasup canvas busy 75, 7.1, 2.5, 12, 1 | atlas raw busy 3189, 44.4, 0, 1, 0 | whole canvas new 62, 22.3, 1, 13, 1 | whole img new 56, 14.8, 1, 5, 0 | strip cpu busy 44, 29.2, 1.1, 4, 0 | linear canvas busy 2282, 46.6, 0, 1, 0 | strip cpu new cold 21, 11, 0.9, 2, 0 | strip cpu new 10, 8.6, 1.3, 4, 0 | atlas cpu busy 32, 0.9, 0.3, 2, 0 | piece cpu new cold 15, 3.1, 0.5, 1, 0 | piece cpu new 9, 1.9, 0.8, 3, 0 | strip cpu idle 5, 2.9, 1.4, 2, 0
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 1310, 21.3, 0.3, 9, 0 | redraw canvas busy 2281, 66.7, 0.1, 5, 0 | atlasup canvas busy 75, 7.1, 2.5, 12, 1 | atlas raw busy 3202, 44.5, 0, 1, 0 | whole canvas new 64, 23.4, 1, 13, 1 | whole img new 56, 14.8, 1, 5, 0 | strip cpu busy 44, 29.2, 1.1, 4, 0 | linear canvas busy 2347, 48.9, 0, 1, 0 | strip cpu new cold 21, 11, 0.9, 2, 0 | strip cpu new 10, 8.6, 1.3, 4, 0 | atlas cpu busy 32, 0.9, 0.3, 2, 0 | piece cpu new cold 16, 3.4, 0.6, 1, 0 | piece cpu new 9, 1.9, 0.8, 3, 0 | strip cpu idle 5, 2.9, 1.4, 2, 0
 SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
-ROWS every 5 s, 44: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 46: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 45/29 12:307,94,51,56,52,53,91,114,92,69,69,63 AUTO4 CLOSE 1 ready:94 304/0,10MB n/a running js 11.5/5/5.6/0.4 see 0z+0
 10 59/57 1:69 AUTO4 CLOSE 1 ready:94 307/0,10MB n/a running js 0.3/0/0.2/0 see 0z+0
 15 60/60 0 AUTO4 CLOSE 1 ready:94 312/0,10MB n/a running js 0.3/0/0.1/0 see 0z+0
@@ -54,6 +54,8 @@ ROWS every 5 s, 44: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 210 59/58 0 AUTO0 FAR 1 ready:94 6519/0,17MB n/a running js 10/3.4/5.9/0.5 see 0z+17
 215 56/56 0 AUTO0 FAR 1 ready:94 6836/0,17MB n/a running js 11.5/4.2/6.5/0.6 see 0z+11
 220 47/35 4:64,69,53,55 AUTO0 FAR 1 ready:94 7249/0,17MB n/a running js 15.6/5.5/9.3/0.6 see 0z+6
+225 60/59 0 AUTO0 FAR 1 ready:94 7254/0,17MB n/a running js 1.4/0.3/0.8/0 see 0z+6
+231 59/59 0 AUTO0 FAR 1 ready:94 7332/0,17MB n/a running js 2.6/0.9/1.5/0 see 0z+6
 SLOW FRAMES worst 10 of 36
 43.6 345ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 345
 43.7 177ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 177
@@ -65,7 +67,7 @@ SLOW FRAMES worst 10 of 36
 0.2 94ms CLOSE | js 80 = sim 20 war 0 civ 2 fx 2 ground 17 draw 17 [0 / 16 / 1] hud 0 up 7 gl 0 other 15 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.9 MB / 16 [whole 0.50MB/1 3.0ms 624x208; strip 0.25MB/1 1.0ms 256x256; atlas 0.17MB/14 3.0ms 90x52]; first drawn 5 0.9 MB, warmed 0) | out 14
 3.5 92ms CLOSE | js 9 = sim 0 war 0 civ 0 fx 0 ground 2 draw 4 [0 / 1 / 2] hud 2 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 83
 2.4 91ms CLOSE | js 11 = sim 6 war 0 civ 0 fx 0 ground 2 draw 2 [0 / 1 / 1] hud 0 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 80
-EVENTS 185
+EVENTS 199
 0 page recording started
 0 tap button #t-continue "CONTINUEMAP 13 |"
 0 page game started, map 13 carried on
@@ -251,4 +253,18 @@ EVENTS 185
 219.3 tap screen: stick
 220.2 tap HUD: base
 220.3 sound ui ui_open played
+221 tap button "VEHICLES"
+221.1 sound ui tap played
+223.5 tap div #menu-body
+224.7 tap button #menu-close "?"
+224.7 sound ui ui_close played
+225.6 tap screen: stick
+227.7 tap HUD: base
+227.7 sound ui ui_open played
+228.3 tap button "AIR"
+228.4 sound ui tap played
+229.2 tap button "MH-60 DAP900"
+229.3 sound ui buy played
+229.7 tap button "DEFENSES"
+229.8 sound ui tap played
 END
