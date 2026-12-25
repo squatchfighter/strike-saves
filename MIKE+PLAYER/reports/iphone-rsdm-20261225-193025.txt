@@ -1,15 +1,15 @@
-JOINT FIRES PLAY REPORT 1 | build 1fd17d6394 (v1.49.08) | game began 2026-12-25 19:30 UTC | to 2026-12-25 19:35 UTC | 5m21s | page loads 1
+JOINT FIRES PLAY REPORT 1 | build 1fd17d6394 (v1.49.08) | game began 2026-12-25 19:30 UTC | to 2026-12-25 19:36 UTC | 6m16s | page loads 1
 DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.2 | home screen app
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 29.8 min 1 | spikes>50ms 50 (worst 318ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 2 | orientation changes 0
-AUTO level 0 | this page started at 0 | last check 30 fps, work 9.1 ms, zoomed out, a device cap | full detail
-ORDERS DEFEND | FOLLOW on | 3 on ATTACK, 0 on DEFEND, 7 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 47 in view 21 (full 12, cheap 21) | gone death 102, promote 76, far 1, demote 41, enlist 8, enlist:seen 7
-PICTURE PAGES since the page loaded: rows taken 67 (1150 pictures), pages thrown out 0 (0 copied), 18 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 887, 10.3, 0.5, 6, 0 | redraw raw busy 3141, 74.9, 0, 1, 0 | redraw cpu busy 64, 24.2, 1.6, 3, 0 | linear raw busy 3420, 80.8, 0, 1, 0 | whole canvas new 47, 16.4, 1.6, 13, 2 | atlas cpu busy 383, 5.5, 0.2, 1, 0 | atlasup cpu busy 79, 5.2, 0.8, 2, 0 | strip cpu busy 29, 16, 1.4, 4, 0 | whole img new 26, 5.7, 1.1, 4, 0 | strip cpu new cold 20, 8.8, 1.3, 5, 0 | atlas raw busy 1002, 13.4, 0, 1, 0 | whole cpu new 5, 1.8, 4, 14, 1 | redraw raw idle 282, 6, 0.1, 1, 0 | strip raw busy 76, 46.6, 0.1, 1, 0
+SUMMARY fps avg 29.8 min 1 | spikes>50ms 56 (worst 318ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 2 | orientation changes 0
+AUTO level 0 | this page started at 0 | last check 30 fps, work 10.2 ms, zoomed out | full detail
+ORDERS DEFEND | FOLLOW on | 2 on ATTACK, 0 on DEFEND, 7 on FOLLOW
+WAR size phone x1 | caps foot 12 veh 3 | most units 47 in view 21 (full 12, cheap 21) | gone death 141, promote 76, far 1, demote 41, enlist 8, enlist:seen 7
+PICTURE PAGES since the page loaded: rows taken 68 (1194 pictures), pages thrown out 0 (0 copied), 18 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 913, 10.7, 0.5, 6, 0 | redraw raw busy 3830, 99.1, 0, 1, 0 | linear raw busy 4147, 106.4, 0, 1, 0 | redraw cpu busy 64, 24.2, 1.6, 3, 0 | whole canvas new 47, 16.4, 1.6, 13, 2 | atlas cpu busy 384, 5.5, 0.2, 1, 0 | atlasup cpu busy 79, 5.2, 0.8, 2, 0 | strip cpu busy 29, 16, 1.4, 4, 0 | whole img new 28, 6.6, 1.3, 4, 0 | strip cpu new cold 20, 8.8, 1.3, 5, 0 | atlas raw busy 1002, 13.4, 0, 1, 0 | whole cpu new 5, 1.8, 4, 14, 1 | redraw raw idle 322, 7.5, 0.1, 1, 0 | piece cpu new cold 19, 3.6, 0.8, 3, 0
 SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
-ROWS every 5 s, 64: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 75: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 18/1 5:318,218,132,60,56 AUTO0 CLOSE 2 ready:92 738/0,43MB n/a running js 4.8/1.6/2.4/0.4 see 0z+0 alive 395 dead 0 shots 0 slow 132 js 9 ground2,draw3,hud2,gl1 out 123 every 896ms/27f
 10 30/28 2:101,63 AUTO0 FAR 1 ready:92 1152/0,10MB n/a running js 11.5/3.7/7/0.4 see 0z+4 alive 395 dead 0 shots 0 slow 101 js 8 sim2,ground1,draw3,hud1 out 93 every 257ms/8f
 15 30/30 0 AUTO0 FAR 1 ready:92 1447/0,10MB n/a running js 8.7/3/5.2/0.2 see 0z+0 alive 395 dead 0 shots 0
@@ -74,7 +74,18 @@ ROWS every 5 s, 64: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 311 30/30 1:64 AUTO0 FAR 1 ready:94 6626/0,17MB n/a running js 8.9/3.9/4.6/0.1 see 0z+3 alive 402 dead 25 shots 0 slow 64 js 9 sim2,fx1,ground2,draw3,fog4 out 55 sky rain77,wet100
 316 30/30 0 AUTO0 FAR 1 ready:94 6738/0,17MB n/a running js 7.6/3.2/4/0.1 see 0z+2 alive 401 dead 26 shots 0 sky rain77,wet100
 321 30/30 0 AUTO0 FAR 1 ready:94 6739/0,17MB n/a running js 0.7/0.1/0.4/0 see 0z+2 alive 401 dead 26 shots 0 sky rain77,wet100
-SLOW FRAMES worst 10 of 49
+326 30/30 0 AUTO0 FAR 1 ready:94 6782/0,17MB n/a running js 6.7/3/3.3/0.1 see 0z+8 alive 402 dead 21 shots 0 sky rain77,wet100
+331 30/30 1:56 AUTO0 FAR 1 ready:94 6815/0,17MB n/a running js 4.8/1.9/2.5/0.1 see 0z+7 alive 401 dead 21 shots 0 slow 56 js 9 sim2,war1,ground1,draw3,hud1,fog6 out 47 sky rain77,wet100
+336 30/30 0 AUTO0 FAR 1 ready:94 6823/0,17MB n/a running js 3.9/0.9/2.7/0 see 0z+8 alive 404 dead 21 shots 0 sky rain77,wet100
+341 30/30 0 AUTO0 FAR 1 ready:94 6823/0,17MB n/a running js 6.1/0/5.8/0 see 0z+8 alive 404 dead 21 shots 0 sky rain77,wet100
+346 30/30 0 AUTO0 FAR 1 ready:94 6825/0,17MB n/a running js 6.3/0.4/5.6/0 see 0z+8 alive 404 dead 21 shots 0 sky rain77,wet100
+351 30/30 0 AUTO0 FAR 1 ready:94 6859/0,17MB n/a running js 4.8/2.1/2.5/0 see 0z+8 alive 404 dead 21 shots 0 sky rain77,wet100
+356 30/30 0 AUTO0 FAR 1 ready:94 6957/0,16MB n/a running js 9.6/4.3/4.8/0.1 see 0z+9 alive 405 dead 21 shots 1 sky rain77,wet100
+361 30/29 1:56 AUTO0 FAR 1 ready:94 7073/0,12MB n/a running js 11.4/5.2/5.5/0.2 see 0z+7 alive 402 dead 21 shots 2 slow 56 js 10 sim4,ground1,draw4,hud1 out 46 sky rain77,wet100
+366 30/29 1:74 AUTO0 FAR 1 ready:94 7213/0,12MB n/a running js 10.1/4.6/4.9/0.2 see 0z+5 alive 406 dead 23 shots 0 slow 74 js 9 sim3,ground1,draw3,hud1,fog5 out 65 sky rain77,wet100
+371 30/30 0 AUTO0 FAR 1 ready:94 7379/0,13MB n/a running js 10.4/4.6/5.2/0.2 see 0z+5 alive 404 dead 25 shots 0 sky rain77,wet100 wrecks 1 painted w1
+376 29/30 3:52,111,65 AUTO0 FAR 1 ready:94 7512/0,13MB n/a running js 9.8/4/5.4/0.1 see 0z+3 alive 404 dead 25 shots 0 slow 65 js 5 ground1,draw3,hud1 out 60 every 1750ms/51f sky rain77,wet100
+SLOW FRAMES worst 10 of 55
 2 218ms CLOSE | js 7 = sim 0 war 0 civ 0 fx 0 ground 1 draw 3 [0 / 1 / 1] hud 2 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 211
 142.9 197ms FAR | js 10 = sim 2 war 1 civ 1 fx 0 ground 1 draw 3 [0 / 1 / 1] hud 2 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 2; first drawn 1 0 MB, warmed 1) | out 187
 143.5 160ms FAR | js 9 = sim 3 war 0 civ 0 fx 0 ground 1 draw 3 [1 / 1 / 1] hud 2 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 151
@@ -85,7 +96,7 @@ SLOW FRAMES worst 10 of 49
 142.6 124ms FAR | js 11 = sim 3 war 0 civ 1 fx 0 ground 2 draw 3 [0 / 1 / 1] hud 2 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 113
 207.6 122ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 122
 82.6 120ms FAR | js 5 = sim 2 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 2; first drawn 1 0 MB, warmed 1) | out 115
-EVENTS 175
+EVENTS 219
 0 page recording started
 0 tap button #t-continue "CONTINUEMAP 14 |"
 0 page game started, map 14
@@ -261,4 +272,48 @@ EVENTS 175
 317.9 tap button "VEHICLES"
 318 sound ui tap played
 320.7 tap button "AIR"
+320.7 sound ui tap played
+321.8 tap button #menu-close "?"
+321.9 sound ui ui_close played
+322.7 tap HUD: action LAND
+325 tap HUD: action BOARD KIOWA (x2)
+328.2 tap HUD: base
+328.2 sound ui ui_open played
+329.9 tap button "MH-60 DAP900"
+329.9 sound ui buy played
+330.4 tap div #menu
+331.1 tap button "VEHICLES"
+331.2 sound ui tap played
+331.7 tap button "HAVE 2TAKES 5M1"
+331.8 sound ui buy played
+332 tap button "HAVE 3TAKES 5M1"
+332.1 sound ui buy played
+332.3 tap button "HAVE 4TAKES 5M1"
+332.3 sound ui buy played
+333.3 tap button #menu-close "?"
+333.4 sound ui ui_close played
+334.7 tap HUD: map
+334.7 sound ui ui_open played
+336.5 tap screen: map (x11)
+345.4 sound ui ui_close played
+346.7 tap HUD: base
+346.7 sound ui ui_open played
+347.8 tap button "HAVE 5TAKES 5M1"
+348.2 tap button "INFANTRY"
+348.3 sound ui tap played
+349 tap button #menu-close "?"
+349.1 sound ui ui_close played
+349.7 tap screen: stick (x3)
+351.3 tap HUD: action LAND
+351.6 tap screen: stick (x2)
+354.8 tap HUD: button C
+357.9 tap HUD: action BOARD MH-60 DAP
+359.1 tap screen: stick (x3)
+367.3 tap HUD: button A
+368.2 tap HUD: button B (x4)
+368.9 tap screen: stick
+369 tap HUD: button B (x7)
+370.6 tap screen: stick
+375.5 tap HUD: base
+375.6 sound ui ui_open played
 END
