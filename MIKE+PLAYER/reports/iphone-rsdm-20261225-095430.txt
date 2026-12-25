@@ -1,15 +1,10 @@
-STRIKE PLAY REPORT 1 | build 20f75f11a2 (v1.48.00) | game began 2026-12-25 09:54 UTC | to 2026-12-25 10:09 UTC | 14m42s | page loads 1
-DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
+JOINT FIRES PLAY REPORT 1 | build 1fd17d6394 (v1.49.08) | game began 2026-12-25 09:54 UTC | to 2026-12-25 10:09 UTC | 14m51s | page loads 2
+DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 390x797 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.2 | home screen app
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 57.5 min 25 | spikes>50ms 352 (worst 345ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 3 | orientation changes 2
-AUTO level 0 | this page started at 4 (saved on this device) | last check 49 fps, work 14.2 ms, zoomed out | full detail
-ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 10 on DEFEND, 8 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 42 in view 35 (full 12, cheap 35) | gone death 279, promote 318, demote 37, death:seen 8
-PICTURE PAGES since the page loaded: rows taken 322 (9852 pictures), pages thrown out 0 (0 copied), 92 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 5393, 90.8, 0.4, 15, 2 | redraw canvas busy 12083, 454.8, 0.1, 20, 13 | atlasup canvas busy 186, 18.7, 3.2, 12, 1 | linear canvas busy 12562, 413.2, 0, 1, 0 | whole canvas new 197, 82.8, 1.1, 24, 3 | strip cpu busy 105, 66.7, 1.3, 6, 0 | whole img new 104, 22.1, 1.2, 5, 0 | atlas raw busy 5617, 70.7, 0, 1, 0 | redraw canvas idle 694, 25.7, 0.1, 5, 0 | strip cpu new cold 44, 24.8, 1.2, 3, 0 | piece cpu new cold 62, 16.1, 0.8, 5, 0 | atlas cpu busy 101, 3, 0.5, 4, 0 | strip cpu new 16, 12, 1.5, 6, 0 | piece cpu new 32, 6.6, 0.8, 3, 0
-SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
-ROWS every 5 s, 176: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+SUMMARY fps avg 57 min 0 | spikes>50ms 382 (worst 4344ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 11 | orientation changes 2
+SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output ?: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
+ROWS every 5 s, 180: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 45/29 12:307,94,51,56,52,53,91,114,92,69,69,63 AUTO4 CLOSE 1 ready:94 304/0,10MB n/a running js 11.5/5/5.6/0.4 see 0z+0
 10 59/57 1:69 AUTO4 CLOSE 1 ready:94 307/0,10MB n/a running js 0.3/0/0.2/0 see 0z+0
 15 60/60 0 AUTO4 CLOSE 1 ready:94 312/0,10MB n/a running js 0.3/0/0.1/0 see 0z+0
@@ -186,45 +181,22 @@ ROWS every 5 s, 176: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(
 872 49/48 19:57,54,51,52,57,59,59,55,59,57,60,54,67,63,57,57,59,64,66 AUTO0 FAR 1 ready:94 24529/0,21MB n/a running js 14.1/4.6/8.9/0.4 see 0z+9
 877 51/50 18:55,57,59,53,57,55,52,56,89,68,52,65,57,56,56,52,65,54 AUTO0 FAR 1 ready:94 24613/0,19MB n/a running js 13.1/4.9/7.8/0.2 see 0z+12
 882 54/49 8:59,63,54,59,60,64,206,79 AUTO0 FAR 1 ready:94 24672/0,19MB n/a running js 5.5/1.5/3.7/0 see 0z+14
-SLOW FRAMES worst 10 of 351
+887 60/60 0 AUTO0 FAR 1 ready:94 24718/0,19MB n/a running js 1.9/0.6/1/0 see 0z+14
+888 52/52 0 AUTO0 FAR 1 ready:94 24718/0,19MB n/a running js 0.6/0/0.4/0 see 0z+14
+890 57/56 1:177 AUTO0 FAR 1 ready:94 24718/0,19MB n/a interrupted js 0.5/0/0.3/0 see 0z+14 HIDDEN
+891 0/0 0 AUTO0 FAR 1 ready:94 24718/0,19MB n/a interrupted js 0/0/0/0 see 0z+14 HIDDEN
+SLOW FRAMES worst 10 of 380
+34514.9 521ms CLOSE | js 379 = sim 0 war 0 civ 0 fx 0 ground 277 draw 83 [0 / 32 / 39] hud 0 up 17 gl 1 other 1 (trim 0; cut 0 resize 2; flush 0 pump 0; 5.6 MB / 3 [whole 4.13MB/1 8.0ms 1024x1056; made 1.35MB/1 5.0ms 1152x308; strip 0.09MB/1 3.0ms 768x32]; first drawn 2 5.5 MB, warmed 1) | out 142
 43.6 345ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 345
 879.3 206ms FAR | js 53 = sim 6 war 0 civ 2 fx 0 ground 8 draw 33 [0 / 3 / 1] hud 3 up 1 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 153
 43.7 177ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 177
+887.7 177ms FAR | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 176
 770.9 157ms FAR | js 53 = sim 39 war 0 civ 6 fx 1 ground 1 draw 2 [0 / 1 / 1] hud 2 up 1 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 104
 196.1 154ms CLOSEIN | js 137 = sim 2 war 0 civ 1 fx 0 ground 10 draw 106 [26 / 14 / 73] hud 1 up 2 gl 1 other 14 (trim 0; cut 0 resize 14; flush 0 pump 1 [scan 0 send 0 tex 0 crop 0 dec 1 wk]; 1 MB / 1 [hold:linear 1.05MB/1 2.0ms 288x952]; first drawn 1 1 MB, warmed 0) | out 17
 74.4 142ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 142
 753.4 134ms VCLOSE/IN | js 5 = sim 2 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 129
 718 131ms VCLOSE/IN | js 119 = sim 10 war 1 civ 0 fx 2 ground 5 draw 74 [0 / 1 / 68] hud 2 up 24 gl 0 other 1 (trim 0; cut 62 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 1 MB / 6 [strip 0.69MB/1 3.0ms 1024x176; whole 0.21MB/1 1.0ms 768x72; atlas 0.11MB/4 20.0ms 204x80]; first drawn 3 0.3 MB, warmed 1) | out 12
-286.3 121ms FAR | js 26 = sim 12 war 0 civ 1 fx 1 ground 5 draw 7 [0 / 2 / 3] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 95
-695.3 121ms FAR | js 14 = sim 4 war 0 civ 1 fx 1 ground 2 draw 5 [0 / 2 / 2] hud 0 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 107
-EVENTS 400
-299.8 tap screen: stick
-299.9 tap HUD: button B (x2)
-300.3 tap screen: stick
-300.3 tap HUD: button B (x2)
-300.7 tap screen: stick (x2)
-301.6 tap HUD: button B
-301.9 tap HUD: button A
-302.1 tap screen: stick (x3)
-305.4 tap HUD: button B (x4)
-306.2 tap HUD: button C
-307.1 tap screen: stick
-307.4 tap HUD: button C
-307.9 tap screen: stick (x2)
-308.7 tap HUD: button C
-309.6 tap HUD: button A
-310.4 tap HUD: button C
-311.8 tap screen: stick
-311.8 tap HUD: button A
-312.6 tap screen: stick (x7)
-318.3 tap HUD: button C (x10)
-320.7 tap screen: stick
-322.6 tap HUD: button C
-323 tap screen: stick (x4)
-326.9 tap HUD: button B
-327.4 tap screen: stick (x2)
-328.6 tap HUD: button B (x3)
-329.1 tap screen: stick
+EVENTS 395
 329.2 tap HUD: button B (x4)
 330 tap screen: stick
 330.1 tap HUD: button B (x4)
@@ -598,4 +570,26 @@ EVENTS 400
 872.7 tap HUD: button A
 872.8 tap screen: stick (x5)
 879.3 sound ui ui_open played
+882.3 tap button #camp-close "?"
+882.4 sound ui ui_close played
+882.8 tap HUD: menu
+882.8 sound ui ui_open played
+883.7 tap button #m-brief "BRIEFING"
+883.8 sound ui tap played
+884.7 tap button #menu-close "?"
+884.8 sound ui ui_close played
+885.8 tap HUD: menu
+885.8 sound ui ui_open played
+886.4 tap button #m-opts "OPTIONS"
+886.5 sound ui tap played
+887.4 tap button #o-diagcopy "COPY REPORT"
+888.8 tap div #menu
+889.9 audio state running -> interrupted (page visible)
+889.9 audio running -> interrupted
+889.9 audio hidden: muted, not suspended (the system interrupts it)
+889.9 page hidden
+890.6 page closed
+890.6 audio hidden: muted, not suspended (the system interrupts it)
+890.6 page hidden
+34511.1 page reload #2, previous page closed normally at 891 s
 END
