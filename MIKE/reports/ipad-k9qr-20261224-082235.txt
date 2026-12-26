@@ -1,23 +1,13 @@
-STRIKE PLAY REPORT 1 | build 391c0c06da (v1.36) | game began 2026-12-24 08:22 UTC | to 2026-12-24 08:25 UTC | 2m38s | page loads 1
-DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
+JOINT FIRES PLAY REPORT 1 | build eb28436c7d (v1.50.06) | game began 2026-12-24 08:22 UTC | to 2026-12-24 08:26 UTC | 3m27s | page loads 3
+DEVICE iPad | screen 1024x1366 @2x | window 1366x867 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.2
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 58.8 min 10 | spikes>50ms 10 (worst 1194ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 29 | orientation changes 2
-AUTO level 1 | this page started at 3 (saved on this device) | last check 60 fps, work 4.8 ms, zoomed out | a better level after 2 more good checks
-ORDERS ATTACK | FOLLOW on | 0 on ATTACK, 0 on DEFEND, 8 on FOLLOW
-WAR size tablet x1.8 | caps foot 54 veh 11 | most units 93 in view 52 (full 28, cheap 49) | gone death 109, enlist 5, enlist:seen 5, promote 62, death:seen 1, stuck 1, demote 14
-NESTS 3 standing of 5 | mode mixed | enemy bases standing 1 | front fighting the army, 65 of ours on the field (11 vehicles), reserves 598/1000, war size tablet x1.8 | your units 8 (2 rocket, 5 inf, 1 sniper): orders ATTACK, FOLLOW on | 0 on ATTACK, 0 on DEFEND, 8 on FOLLOW
-NEST 0 at 197,65 (open) hp 728/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 100 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 8 on FOLLOW); front still fighting the army (1 bases stand)
-NEST 1 at 125,223 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
-NEST 2 at 137,49 (open) DESTROYED | hits: you 0, bought 0, front 0, other 0
-NEST 3 at 154,178 (fallen base 1) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 13 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 8 on FOLLOW); front still fighting the army (1 bases stand)
-NEST 4 at 97,64 (fallen base 2) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 5 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 0 on DEFEND, 8 on FOLLOW); front still fighting the army (1 bases stand)
-SOUND TAKEN AWAY 3 times in view, last 3 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after
+SUMMARY fps avg 57.3 min 1 | spikes>50ms 18 (worst 2737ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 32 | orientation changes 2
+SOUND TAKEN AWAY 3 times in view, last 3 | audio session ambient (was auto) | output ?: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
 11.4 24848 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 1 ms, next frame 14361 ms | our calls: decode 60 ms before (9 in 2 s) | focus yes, blur 636 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 39.8 1165 ms, seen by click | tap button "TOWER GUN 250" (touch at 1096,528 of 1366x1024, held 57 ms, 500 ms after the one before): running at pointerdown, pointerup, touchend, gone at click 99 ms after the press | next task 1135 ms, next frame 1138 ms | our calls: source 561 ms before; decode 146 ms before (8 in 2 s) | focus yes, blur none, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
 72.1 30281 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 0 ms, next frame 19860 ms | our calls: source 49 ms before (12 in 2 s); decode 287 ms before (7 in 2 s) | focus yes, blur 811 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: strip cpu busy 197, 75.1, 3.2, 18, 34 | atlas canvas busy 472, 7.7, 1, 12, 1 | strip cpu new cold 26, 9.9, 3.3, 16, 4 | whole canvas new 35, 16.1, 2.5, 10, 0 | strip cpu idle 7, 2.6, 5.7, 15, 2 | strip raw busy 679, 209.9, 0, 1, 0 | atlas cpu busy 31, 3.9, 0.6, 5, 0 | whole img new 15, 5, 1.3, 6, 0 | atlas raw busy 640, 6.2, 0, 2, 0 | strip cpu new 7, 2.7, 1.3, 7, 0 | piece cpu new cold 10, 2.3, 0.9, 4, 0 | strip raw new 249, 96.2, 0, 1, 0 | redraw canvas idle 198, 7, 0, 1, 0 | piece cpu new 4, 0.9, 1.3, 2, 0
-ROWS every 5 s, 33: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 41: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 59/56 2:74,51 AUTO3 FARTHEST 1 ready:94 259/0,28MB n/a running js 5.5/2.3/2.6/0.4 see 0z+0
 10 59/58 0 AUTO3 FARTHEST 1 ready:94 294/0,28MB n/a running js 4.4/1.5/2.6/0.1 see 0z+0
 12 41/60 0 AUTO3 FARTHEST 1 ready:94 294/0,28MB n/a interrupted js 2.3/0/2.1/0 see 0z+0 HIDDEN
@@ -51,15 +41,26 @@ ROWS every 5 s, 33: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(s
 152 60/60 0 AUTO1 FAR 1 ready:94 1888/0,70MB n/a running js 5/1.9/2.7/0.2 see 0z+4
 157 59/60 0 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 4.7/2/2.5/0.1 see 0z+5
 158 0/0 0 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 0/0/0/0 see 0z+5 HIDDEN
-SLOW FRAMES worst 7 of 7
+162 0/0 0 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 0/0/0/0 see 0z+5 HIDDEN
+168 0/0 0 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 0/0/0/0 see 0z+5 HIDDEN
+180 0/0 0 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 0/0/0/0 see 0z+5 HIDDEN
+184 56/52 2:91,52 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 4.3/1.2/2.9/0.1 see 0z+5
+185 56/56 1:181 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 2.4/0/2.4/0 see 0z+5
+188 40/57 1:63 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 2.6/0/2.6/0 see 0z+5 HIDDEN
+205 0/0 0 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 0/0/0/0 see 0z+5 HIDDEN
+207 43/52 1:91 AUTO1 FAR 1 ready:94 1894/0,70MB n/a interrupted js 3.7/0/3.5/0.1 see 0z+5 HIDDEN
+SLOW FRAMES worst 10 of 12
 40.9 1194ms FARTHEST | js 2 = sim 0 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1192
+172840.5 223ms CLOSE | js 85 = sim 0 war 0 civ 0 fx 0 ground 102 draw 0 [1 / 15 / 75] hud 14 up 31 gl 0 other 2 (trim 0; cut 28 resize 3; flush 0 pump 0; 18.4 MB / 40 [piece 10.72MB/4 17.0ms 1024x1024; whole 7.05MB/18 23.0ms 256x680; strip 0.39MB/1 1.0ms 2560x40; atlas 0.20MB/16 14.0ms 116x66]; first drawn 7 10.9 MB, warmed 2) | out 138
+184.2 181ms FAR | js 3 = sim 0 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 1 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 178
 36 150ms FARTHEST | js 2 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 148
 102.2 142ms FAR | js 5 = sim 2 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 137
+172841.2 140ms CLOSE | js 81 = sim 0 war 0 civ 0 fx 0 ground 67 draw 2 [0 / 1 / 1] hud 0 up 12 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 3.8 MB / 16 [whole 3.67MB/3 11.0ms 880x754; atlas 0.14MB/13 1.0ms 104x58]; first drawn 5 3.8 MB, warmed 2) | out 59
 36.1 79ms FARTHEST | js 46 = sim 0 war 0 civ 0 fx 0 ground 1 draw 42 [0 / 30 / 11] hud 0 up 3 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2 [atlas 0.13MB/2 3.0ms 148x238]; first drawn 1 0.1 MB, warmed 0) | out 33
+185.1 63ms FAR | js 3 = sim 0 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 60
 92.9 56ms FAR | js 11 = sim 2 war 0 civ 0 fx 0 ground 1 draw 6 [3 / 0 / 1] hud 1 up 0 gl 1 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.4 MB / 6 [strip 0.39MB/1 0.0ms 0x0; atlas 0.05MB/5 0.0ms 0x0]; first drawn 0 0 MB, warmed 2) | out 45
 43 52ms FARTHEST | js 46 = sim 28 war 0 civ 0 fx 1 ground 0 draw 13 [0 / 10 / 2] hud 1 up 1 gl 1 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 2; first drawn 2 0 MB, warmed 0) | out 6
-1.8 51ms FAR | js 43 = sim 2 war 0 civ 0 fx 0 ground 27 draw 6 [3 / 3 / 0] hud 1 up 7 gl 0 other 0 (trim 0; cut 26 resize 0; flush 0 pump 0; 0.4 MB / 1 [hold:strip 0.39MB/1 7.0ms 2560x40]; first drawn 0 0 MB, warmed 1) | out 8
-EVENTS 82
+EVENTS 102
 0 page recording started
 0 tap button #t-continue "CONTINUEMAP 2 |"
 0 page game started, map 2 carried on
@@ -142,4 +143,24 @@ EVENTS 82
 156.9 audio running -> interrupted
 157.6 audio hidden: muted, not suspended (the system interrupts it)
 157.6 page hidden
+180.1 page shown
+180.9 audio interrupted 24.0 s, page visible, on keydown: left to the system, nothing asked in the tap
+181.9 tap HUD: menu
+183.1 tap button #m-opts "OPTIONS"
+183.9 tap button #o-diagcopy "COPY REPORT"
+184.7 tap div #menu
+188.1 audio hidden: muted, not suspended (the system interrupts it)
+188.1 page hidden
+204.6 page shown
+205.3 tap div #menu
+206.8 audio hidden: muted, not suspended (the system interrupts it)
+206.8 page hidden
+172838.7 page reload #2, previous page ENDED WITHOUT CLOSING (killed or crashed?) at 207 s
+172841.3 page update eb28436c7d: fetching
+172841.3 page hidden
+172842.5 page update eb28436c7d: ready (1 s)
+172842.5 page update reload to eb28436c7d
+172842.6 page closed
+172842.6 page hidden
+172843 page reload #3, previous page closed normally at 172843 s
 END
