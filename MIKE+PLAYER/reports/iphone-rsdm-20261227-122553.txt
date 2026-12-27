@@ -1,16 +1,16 @@
-JOINT FIRES PLAY REPORT 1 | build a2f9b3a57e (v1.50.20) | game began 2026-12-27 12:25 UTC | to 2026-12-27 12:37 UTC | 12m1s | page loads 1
+JOINT FIRES PLAY REPORT 1 | build a2f9b3a57e (v1.50.20) | game began 2026-12-27 12:25 UTC | to 2026-12-27 12:40 UTC | 14m26s | page loads 1
 DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.2 | home screen app
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 59.3 min 28 | spikes>50ms 67 (worst 834ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 50 | audio changes 6 | orientation changes 0
-AUTO level 0 | this page started at 4 (saved on this device) | last check 56 fps, work 10.4 ms, zoomed out, 49% of frames even | full detail
-ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 16 on DEFEND, 6 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 33 in view 44 (full 12, cheap 44) | gone death 135, promote 461, enlist 3, enlist:seen 3, death:seen 38
-PICTURE PAGES since the page loaded: rows taken 137 (4085 pictures), pages thrown out 0 (0 copied), 45 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 2053, 35.1, 0.3, 28, 1 | redraw raw busy 10565, 347, 0, 1, 0 | linear raw busy 11234, 368.8, 0, 1, 0 | atlas cpu busy 2341, 33.2, 0.1, 3, 0 | strip cpu busy 103, 50.2, 1, 4, 0 | strip cpu new cold 64, 36.9, 1.1, 3, 0 | piece cpu new cold 112, 27.3, 0.7, 4, 0 | atlasup cpu busy 106, 10.6, 0.7, 2, 0 | redraw cpu busy 68, 21.1, 1, 5, 0 | whole canvas new 42, 11.2, 1.5, 22, 1 | whole img new 38, 12, 1.4, 8, 0 | piece cpu new 60, 11.4, 0.5, 1, 0 | redraw raw idle 673, 21.9, 0, 2, 0 | strip cpu new 24, 12.6, 0.7, 2, 0
+SUMMARY fps avg 59.4 min 28 | spikes>50ms 71 (worst 834ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 91 | audio changes 6 | orientation changes 0
+AUTO level 0 | this page started at 4 (saved on this device) | last check 60 fps, work 4.0 ms, zoomed out, 95% of frames even | full detail
+ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 24 on DEFEND, 6 on FOLLOW
+WAR size phone x1 | caps foot 12 veh 3 | most units 33 in view 44 (full 12, cheap 44) | gone death 141, promote 531, enlist 3, enlist:seen 3, death:seen 42
+PICTURE PAGES since the page loaded: rows taken 180 (5241 pictures), pages thrown out 0 (0 copied), 54 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 2723, 46.7, 0.3, 28, 1 | redraw raw busy 11948, 395.7, 0, 1, 0 | linear raw busy 12742, 421.8, 0, 1, 0 | atlas cpu busy 2641, 37.3, 0.1, 3, 0 | atlasup cpu busy 160, 14.7, 0.7, 2, 0 | strip cpu busy 111, 54.2, 1, 4, 0 | redraw cpu busy 93, 30.2, 1, 5, 0 | piece cpu new cold 130, 31.5, 0.6, 4, 0 | strip cpu new cold 70, 40.1, 1.1, 3, 0 | whole canvas new 57, 15.4, 1.2, 22, 1 | whole img new 41, 12.3, 1.3, 8, 0 | piece cpu new 75, 14, 0.5, 1, 0 | redraw raw idle 809, 26.7, 0, 2, 0 | strip cpu new 24, 12.6, 0.7, 2, 0
 SOUND TAKEN AWAY 1 times in view, last 1 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
 705.2 723 ms, seen by its own change or a frame | no tap in the 1.5 s before | next task 645 ms, next frame 707 ms | our calls: source 743 ms before (17 in 2 s) | focus yes, blur none, focus back none | output 48000 Hz, delay 3+13 ms -> 48000 Hz, delay 3+13 ms | sound made 721 s before, new 1 times | graphics kept
-ROWS every 5 s, 144: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 173: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 60/59 1:124 AUTO4 FAR 1 ready:92 259/0,10MB n/a running tables 9.9MB js 0.9/0/0.8/0 see 0z+4 alive 154 dead 0 shots 0
 10 60/60 0 AUTO4 FAR 1 ready:92 300/0,10MB n/a running tables 9.9MB js 0.3/0/0.2/0 see 0z+4 alive 154 dead 0 shots 0
 15 59/54 1:85 AUTO4 FAR 1 ready:92 340/0,10MB n/a running tables 11.1MB js 2.5/1/1.3/0.1 see 0z+4 alive 154 dead 0 shots 0 slow 85 js 78 sim43,war9,fx2,ground2,draw8,hud4,up2 out 7 sky rain46,wet2
@@ -155,7 +155,36 @@ ROWS every 5 s, 144: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(
 711 54/45 4:834,157,61,75 AUTO0 FAR 1 ready:95 17444/0,20MB n/a running tables 12.1MB js 10.6/3.2/6.9/0.2 see 0z+6 alive 107 dead 89 shots 0 slow 157 js 39 sim19,fx2,ground4,draw10,hud4 out 118 every 769ms/43f with paint 1 sky dark7 wrecks 22 painted w1
 716 51/45 6:193,120,69,220,63,57 AUTO0 FAR 1 ready:95 17507/0,21MB n/a running tables 11.7MB js 4.2/1.1/2.8/0.1 see 0z+7 alive 108 dead 43 shots 0 slow 120 js 13 sim2,ground4,draw4,hud2,up1,fog1 out 107 every 186ms/7f sky dark9
 721 60/58 0 AUTO0 FAR 1 ready:95 17511/0,21MB n/a running tables 11.8MB js 1.3/0.3/0.9/0 see 0z+13 alive 118 dead 43 shots 0 sky dark10
-SLOW FRAMES worst 10 of 66
+726 60/60 0 AUTO0 FAR 1 ready:95 17512/0,21MB n/a running tables 11.8MB js 0.7/0/0.5/0 see 0z+27 alive 132 dead 43 shots 0 sky dark10
+731 60/60 0 AUTO0 FAR 1 ready:95 17605/0,21MB n/a running tables 13MB js 4/1.2/2.7/0 see 0z+20 alive 127 dead 43 shots 0 sky dark14
+736 60/60 0 AUTO0 FAR 1 ready:95 17726/0,21MB n/a running tables 14.4MB js 4/1.2/2.7/0 see 0z+18 alive 127 dead 43 shots 0 sky dark19
+741 60/60 0 AUTO0 FAR 1 ready:95 17726/0,21MB n/a running tables 15MB js 3.2/0.3/2.8/0 see 0z+18 alive 128 dead 43 shots 0 sky dark20
+746 60/60 0 AUTO0 FAR 1 ready:95 17726/0,21MB n/a running tables 15MB js 3.2/0/3/0 see 0z+18 alive 128 dead 43 shots 0 sky dark20
+751 60/60 0 AUTO0 FAR 1 ready:95 17726/0,20MB n/a running tables 15MB js 3.3/0/3.2/0 see 0z+18 alive 128 dead 43 shots 0 sky dark20
+756 60/58 0 AUTO0 FAR 1 ready:95 17726/0,12MB n/a running tables 15MB js 3.1/0/3/0 see 0z+18 alive 128 dead 43 shots 0 sky dark20
+761 60/60 0 AUTO0 FAR 1 ready:95 17726/0,11MB n/a running tables 15MB js 3.3/0/3.2/0 see 0z+18 alive 128 dead 43 shots 0 sky dark20
+766 60/60 0 AUTO0 FAR 1 ready:95 17727/0,11MB n/a running tables 15MB js 3.3/0/3.2/0 see 0z+18 alive 128 dead 43 shots 0 sky dark20
+771 60/59 1:53 AUTO0 FAR 1 ready:95 17814/0,11MB n/a running tables 14.8MB js 3.7/0.6/3/0 see 0z+17 alive 128 dead 43 shots 0 slow 53 js 4 sim1,ground1,draw2 out 49 sky dark22
+776 60/60 0 AUTO0 FAR 1 ready:95 18034/0,12MB n/a running tables 15.4MB js 4.2/1.4/2.7/0.1 see 0z+19 alive 135 dead 43 shots 0 sky dark28
+781 60/59 0 AUTO0 FAR 1 ready:95 18075/0,12MB n/a running tables 15.7MB js 3.1/0.3/2.7/0 see 0z+14 alive 135 dead 43 shots 0 sky dark29
+786 60/60 0 AUTO0 FAR 1 ready:95 18300/0,14MB n/a running tables 12.8MB js 4.2/1.1/2.8/0.1 see 0z+10 alive 129 dead 49 shots 4 sky dark33 wrecks 2
+791 60/60 0 AUTO0 FAR 1 ready:95 18493/0,14MB n/a running tables 12MB js 4.6/1.6/2.8/0.1 see 0z+6 alive 124 dead 55 shots 3 sky dark39 wrecks 3 painted w1
+796 60/60 0 AUTO0 FAR 1 ready:95 18552/0,15MB n/a running tables 12.2MB js 4.4/1.5/2.7/0.1 see 0z+16 alive 133 dead 59 shots 1 sky dark46 wrecks 3 painted b3
+801 60/60 0 AUTO0 FAR 1 ready:95 18577/0,15MB n/a running tables 12.2MB js 4.5/1.5/2.8/0.1 see 0z+13 alive 127 dead 61 shots 3 sky dark52 wrecks 3 painted b3
+806 60/60 0 AUTO0 FAR 1 ready:95 18691/0,15MB n/a running tables 12.4MB js 4.7/1.6/2.9/0.1 see 0z+12 alive 122 dead 67 shots 4 sky dark58 wrecks 4 painted w1,b10
+811 60/60 0 AUTO0 FAR 1 ready:95 18842/0,15MB n/a running tables 12MB js 4.7/1.6/2.8/0.1 see 0z+7 alive 117 dead 70 shots 4 sky dark64 wrecks 5 painted w1,b11
+816 60/60 0 AUTO0 FAR 1 ready:95 18879/0,13MB n/a running tables 12.2MB js 4.7/1.6/3/0 see 0z+13 alive 119 dead 70 shots 0 sky dark70 wrecks 6 painted w1,b3
+821 60/60 0 AUTO0 FAR 1 ready:95 19034/0,14MB n/a running tables 13.1MB js 4.7/1.5/3/0.1 see 0z+8 alive 112 dead 69 shots 0 sky dark76 wrecks 7 painted w1,b1
+826 59/55 1:105 AUTO0 FAR 1 ready:95 19214/0,14MB n/a running tables 13MB js 4.6/1.5/2.8/0.1 see 0z+10 alive 111 dead 70 shots 2 slow 105 js 8 sim2,ground1,draw2,hud2 out 97 sky dark81 wrecks 7 painted b4
+831 60/60 0 AUTO0 FAR 1 ready:95 19302/0,14MB n/a running tables 12MB js 4.5/1.4/3/0 see 0z+10 alive 109 dead 72 shots 1 sky dark86 wrecks 7 painted b2
+836 60/60 0 AUTO0 FAR 1 ready:95 19403/0,14MB n/a running tables 11.9MB js 4.6/1.4/3/0.1 see 0z+12 alive 111 dead 73 shots 1 sky dark90 wrecks 8 painted b1
+841 60/59 0 AUTO0 FAR 1 ready:95 19555/0,14MB n/a running tables 12.2MB js 5.1/1.6/3.5/0 see 0z+12 alive 109 dead 67 shots 2 sky dark94 wrecks 1 painted w1,b4
+846 60/60 0 AUTO0 FAR 1 ready:95 19726/0,17MB n/a running tables 12.3MB js 5.6/1.8/3.5/0.2 see 0z+10 alive 92 dead 89 shots 2 sky dark97 wrecks 2 painted w1,b18
+851 60/60 0 AUTO0 FAR 1 ready:95 19898/0,17MB n/a running tables 11.9MB js 4.5/1.5/2.8/0.1 see 0z+6 alive 90 dead 88 shots 0 sky dark99 painted w1,b19
+856 60/59 0 AUTO0 FAR 1 ready:95 20068/0,17MB n/a running tables 12.5MB js 4.3/1.5/2.7/0 see 0z+2 alive 89 dead 93 shots 5 sky dark100 wrecks 1 painted b6
+861 60/60 0 AUTO0 FAR 1 ready:95 20277/0,17MB n/a running tables 12.7MB js 4/1.3/2.4/0.2 see 0z+6 alive 40 dead 90 shots 1 sky dark100 wrecks 1 painted b9
+866 59/54 2:91,52 AUTO0 FAR 1 ready:95 20359/0,17MB n/a running tables 13MB js 2.2/0.4/1.6/0 see 0z+14 alive 40 dead 90 shots 0 slow 91 js 4 sim1,ground1,draw2 out 87 every 659ms/37f sky dark100 wrecks 11 painted w1
+SLOW FRAMES worst 10 of 70
 705.9 834ms FAR | js 18 = sim 7 war 1 civ 0 fx 0 ground 1 draw 7 [0 / 1 / 4] hud 1 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 816
 68.4 358ms FAR | js 13 = sim 2 war 1 civ 0 fx 0 ground 1 draw 8 [0 / 0 / 3] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 2; first drawn 1 0 MB, warmed 1) | out 345
 704.8 258ms FAR | js 8 = sim 2 war 0 civ 0 fx 0 ground 2 draw 4 [0 / 2 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 250
@@ -167,136 +196,6 @@ SLOW FRAMES worst 10 of 66
 685 130ms FAR | js 8 = sim 3 war 1 civ 0 fx 0 ground 1 draw 2 [0 / 1 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 122
 68.9 125ms FAR | js 11 = sim 1 war 1 civ 0 fx 0 ground 1 draw 6 [0 / 0 / 1] hud 1 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 114
 EVENTS 400
-504.5 tap screen: stick (x5)
-508.7 tap HUD: button B (x4)
-509.3 tap screen: stick
-509.5 tap HUD: button B (x4)
-510.3 tap HUD: button C
-510.9 tap screen: stick
-511.4 tap HUD: button C (x2)
-512.1 tap screen: stick (x3)
-513.4 tap HUD: button C
-514.2 tap screen: stick (x5)
-516.6 tap HUD: button B
-516.7 tap screen: stick
-517 tap HUD: button B (x2)
-517.5 tap screen: stick
-518.5 tap HUD: button B (x3)
-519.2 tap screen: stick (x4)
-523.9 tap HUD: action BUILD BASE HERE
-524.7 tap HUD: base
-524.8 sound ui ui_open played
-525.5 tap button "CONCRETE WALLS 600"
-525.6 sound ui buy played
-527.4 tap button "ALL"
-527.5 sound ui tap played
-528.1 tap button "REINFORCE 3000"
-528.1 ui tower reinforce: ok (x10)
-528.2 ui tower all reinf: 10 of 10
-528.2 sound ui buy played
-528.2 ui save 0 ms, 31 KB
-531.1 tap button "ROCKETS 1200"
-531.2 ui tower all rocket: 1 of 10
-531.2 sound ui buy played
-531.2 ui save 2 ms, 32 KB
-532.1 tap div #menu-body
-532.1 sound ui tap played
-532.8 tap button #menu-close "?"
-532.9 sound ui ui_close played
-533.1 tap screen: stick (x5)
-540.9 tap HUD: map
-540.9 sound ui ui_open played
-541.9 tap screen: map (x7)
-544.4 sound ui ui_close played
-544.8 tap screen: stick (x2)
-548.9 tap HUD: base
-548.9 sound ui ui_open played
-549.7 tap button "SUPPORT"
-549.8 sound ui tap played
-550.2 tap button "DEFENSES"
-550.3 sound ui tap played
-551.5 tap button "ALL"
-551.6 sound ui tap played
-551.9 tap button #menu-close "?"
-552 sound ui ui_close played
-552.6 tap screen: stick
-553.3 tap HUD: base
-553.4 sound ui ui_open played
-554.2 tap button "SNIPERS 800"
-554.3 ui tower all sniper: 1 of 10
-554.4 sound ui buy played
-554.4 ui save 1 ms, 31 KB
-555 tap button #menu-close "?"
-555 sound ui ui_close played
-555.3 tap screen: stick (x3)
-559.6 tap HUD: button A
-560.1 tap screen: stick
-561.5 tap HUD: button B (x4)
-562.2 tap screen: stick
-562.3 tap HUD: button B (x3)
-562.7 tap screen: stick
-562.9 tap HUD: button B (x2)
-563.2 tap screen: stick
-563.3 tap HUD: button B (x14)
-566 tap screen: stick
-566.2 tap HUD: button B (x3)
-566.7 tap screen: stick
-566.9 tap HUD: button B (x4)
-567.7 tap screen: stick
-567.8 tap HUD: button B (x2)
-568.2 tap screen: stick
-568.2 tap HUD: button B (x3)
-568.8 tap screen: stick
-568.9 tap HUD: button B (x3)
-569.4 tap screen: stick
-569.5 tap HUD: button B (x3)
-570.2 tap screen: ground (x2)
-570.6 tap HUD: button B (x5)
-571.5 tap screen: stick
-571.6 tap HUD: button B (x3)
-572.3 tap screen: stick
-572.3 tap HUD: button B (x3)
-572.8 tap screen: stick
-573 tap HUD: button B (x7)
-574.6 tap screen: stick
-574.6 tap HUD: button B (x5)
-575.6 tap screen: stick
-575.7 tap HUD: button B (x3)
-576.4 tap screen: stick
-576.5 tap HUD: button B (x2)
-576.9 tap screen: stick
-577 tap HUD: button B (x3)
-577.7 tap screen: stick
-577.7 tap HUD: button B (x2)
-578 tap screen: stick
-578.1 tap HUD: button B (x3)
-578.6 tap screen: stick
-578.9 tap HUD: button B
-579 tap screen: stick
-579.1 tap HUD: button B (x2)
-579.4 tap screen: stick
-579.5 tap HUD: button B (x4)
-580.3 tap screen: stick
-580.5 hd ready 94 -> ready 95
-580.5 tap HUD: button B (x3)
-581.4 tap screen: stick (x10)
-600.3 tap HUD: button A
-600.7 tap screen: stick (x15)
-618.6 tap HUD: base
-618.6 sound ui ui_open played
-625.6 tap div #menu-body
-626.3 tap button "?"
-626.4 sound ui tap played
-627.8 tap button "+"
-627.9 sound ui tap played
-628.8 tap button "PATRIOT 1000"
-628.9 base place patriot
-628.9 sound ui buy played
-629.9 tap div #menu
-630 sound ui tap played
-632.7 tap button "NASAMS 700"
-632.8 base place nasams
-632.8 sound ui buy played
 633.2 tap div #menu (x2)
 634 sound ui tap played
 634.7 tap button "?"
@@ -567,4 +466,134 @@ EVENTS 400
 719.5 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
 719.5 ui save 1 ms, 41 KB
 720.9 tap button "GUNS 1000"
+721 ui tower mount sentry1: ok (x4)
+721 ui tower all gun: 4 of 4
+721 sound ui buy played
+721 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+721 ui save 1 ms, 42 KB
+724.4 tap button "ROCKETS 1200"
+724.5 ui tower all rocket: 10 of 10
+724.5 sound ui buy played
+724.5 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+724.5 ui save 2 ms, 42 KB
+725.1 tap button "+"
+725.2 sound ui tap played
+725.2 error load failed: img ighter.github.io/strike/hd/icons/def_nasams.png[code]
+725.2 error load failed: img ghter.github.io/strike/hd/icons/def_patriot.png[code]
+725.2 error load failed: img ghter.github.io/strike/hd/icons/def_avenger.png[code]
+725.2 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+725.2 error load failed: img hfighter.github.io/strike/hd/icons/def_cram.png[code]
+725.9 tap button #menu-close "?"
+726 sound ui ui_close played
+726.2 tap screen: stick (x8)
+736.1 tap screen: ground
+736.6 tap HUD: base
+736.6 sound ui ui_open played
+736.6 error load failed: img uatchfighter.github.io/strike/hd/icons/tank.png[code]
+736.6 error load failed: img uatchfighter.github.io/strike/hd/icons/m270.png[code]
+736.6 error load failed: img chfighter.github.io/strike/hd/icons/paladin.png[code]
+736.6 error load failed: img uatchfighter.github.io/strike/hd/icons/bike.png[code]
+736.6 error load failed: img quatchfighter.github.io/strike/hd/icons/tow.png[code]
+736.6 error load failed: img atchfighter.github.io/strike/hd/icons/buggy.png[code]
+736.6 error load failed: img quatchfighter.github.io/strike/hd/icons/apc.png[code]
+736.6 error load failed: img uatchfighter.github.io/strike/hd/icons/jeep.png[code]
+736.6 error load failed: img atchfighter.github.io/strike/hd/icons/scout.png[code]
+736.6 error load failed: img atchfighter.github.io/strike/hd/icons/heavy.png[code]
+736.6 error load failed: img tchfighter.github.io/strike/hd/icons/apache.png[code]
+736.6 error load failed: img chfighter.github.io/strike/hd/icons/chinook.png[code]
+736.6 error load failed: img ighter.github.io/strike/hd/icons/def_nasams.png[code]
+736.6 error load failed: img ghter.github.io/strike/hd/icons/def_patriot.png[code]
+736.6 error load failed: img ghter.github.io/strike/hd/icons/def_avenger.png[code]
+736.6 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+736.6 error load failed: img hfighter.github.io/strike/hd/icons/def_cram.png[code]
+737.3 tap button #menu-close "?"
+737.3 sound ui ui_close played
+737.8 tap HUD: map
+737.8 sound ui ui_open played
+738.8 tap screen: map (x44)
+769 sound ui ui_close played
+769.5 tap screen: stick (x6)
+776.6 tap HUD: base
+776.6 sound ui ui_open played
+776.6 error load failed: img uatchfighter.github.io/strike/hd/icons/tank.png[code]
+776.6 error load failed: img uatchfighter.github.io/strike/hd/icons/m270.png[code]
+776.6 error load failed: img chfighter.github.io/strike/hd/icons/paladin.png[code]
+776.6 error load failed: img uatchfighter.github.io/strike/hd/icons/bike.png[code]
+776.6 error load failed: img quatchfighter.github.io/strike/hd/icons/tow.png[code]
+776.6 error load failed: img atchfighter.github.io/strike/hd/icons/buggy.png[code]
+776.6 error load failed: img quatchfighter.github.io/strike/hd/icons/apc.png[code]
+776.6 error load failed: img uatchfighter.github.io/strike/hd/icons/jeep.png[code]
+776.6 error load failed: img atchfighter.github.io/strike/hd/icons/scout.png[code]
+776.6 error load failed: img atchfighter.github.io/strike/hd/icons/heavy.png[code]
+776.6 error load failed: img tchfighter.github.io/strike/hd/icons/apache.png[code]
+776.6 error load failed: img chfighter.github.io/strike/hd/icons/chinook.png[code]
+776.6 error load failed: img ighter.github.io/strike/hd/icons/def_nasams.png[code]
+776.6 error load failed: img ghter.github.io/strike/hd/icons/def_patriot.png[code]
+776.6 error load failed: img ghter.github.io/strike/hd/icons/def_avenger.png[code]
+776.6 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+776.6 error load failed: img hfighter.github.io/strike/hd/icons/def_cram.png[code]
+777.4 tap button #menu-close "?"
+777.4 sound ui ui_close played
+777.8 tap HUD: map
+777.8 sound ui ui_open played
+778.6 tap screen: map (x5)
+782 sound ui ui_close played
+782.4 tap screen: stick (x3)
+785.3 tap HUD: button A
+785.6 tap screen: stick (x6)
+791.2 tap HUD: button B (x5)
+792.2 tap screen: stick
+792.3 tap HUD: button B (x4)
+793.1 tap screen: stick
+793.2 tap HUD: button B (x3)
+793.9 tap screen: stick
+794 tap HUD: button B (x2)
+794.5 tap screen: stick
+794.6 tap HUD: button B (x7)
+796.5 tap screen: stick (x2)
+797.2 tap HUD: button B (x2)
+797.5 tap screen: stick
+797.7 tap HUD: button B (x7)
+799.3 tap screen: stick
+799.5 tap HUD: button A
+800 tap screen: stick (x12)
+814 tap HUD: button C
+815.3 tap screen: stick (x2)
+816.7 tap HUD: button B (x2)
+816.9 tap screen: stick
+817 tap HUD: button B (x13)
+819.4 tap screen: stick
+819.9 tap HUD: button B
+820.2 tap screen: stick
+821.6 tap HUD: button B (x7)
+822.9 tap screen: stick
+823.1 tap HUD: button B (x3)
+823.6 tap screen: stick
+823.8 tap HUD: button B (x4)
+824.5 tap screen: stick
+824.6 tap HUD: button B (x3)
+825.2 tap screen: stick
+825.3 tap HUD: button B (x2)
+825.7 tap screen: stick
+825.8 tap HUD: button B (x5)
+826.7 tap screen: stick
+826.9 tap HUD: button B (x6)
+828.1 tap screen: stick
+828.5 tap HUD: button C
+829.2 tap screen: stick
+829.5 tap HUD: button C (x2)
+831.3 tap screen: stick
+831.6 tap HUD: button C
+832 tap screen: stick
+832.5 tap HUD: button C (x3)
+833.9 tap screen: stick
+834.5 tap HUD: button C
+835.3 tap screen: stick
+835.6 tap HUD: button C (x3)
+837.6 tap screen: stick
+839.5 tap HUD: button C
+840.4 tap screen: stick
+840.6 tap HUD: button A
+841.1 tap screen: stick (x15)
+863.4 sound ui ui_open played
 END
