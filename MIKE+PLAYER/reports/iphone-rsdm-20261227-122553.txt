@@ -1,15 +1,16 @@
-JOINT FIRES PLAY REPORT 1 | build a2f9b3a57e (v1.50.20) | game began 2026-12-27 12:25 UTC | to 2026-12-27 12:36 UTC | 10m21s | page loads 1
+JOINT FIRES PLAY REPORT 1 | build a2f9b3a57e (v1.50.20) | game began 2026-12-27 12:25 UTC | to 2026-12-27 12:37 UTC | 12m1s | page loads 1
 DEVICE iPhone iOS 18.7 | screen 390x844 @3x | window 844x390 | touch 5 | cores 4 | mem ? | mobile
 BROWSER Safari 27.2 | home screen app
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 59.5 min 38 | spikes>50ms 43 (worst 358ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 1 | orientation changes 0
-AUTO level 0 | this page started at 4 (saved on this device) | last check 60 fps, work 4.3 ms, zoomed out, 95% of frames even | full detail
+SUMMARY fps avg 59.3 min 28 | spikes>50ms 67 (worst 834ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 50 | audio changes 6 | orientation changes 0
+AUTO level 0 | this page started at 4 (saved on this device) | last check 56 fps, work 10.4 ms, zoomed out, 49% of frames even | full detail
 ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 16 on DEFEND, 6 on FOLLOW
-WAR size phone x1 | caps foot 12 veh 3 | most units 33 in view 44 (full 12, cheap 44) | gone death 128, promote 399, enlist 3, enlist:seen 3, death:seen 34
-PICTURE PAGES since the page loaded: rows taken 110 (3367 pictures), pages thrown out 0 (0 copied), 34 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 1789, 30.4, 0.3, 28, 1 | redraw raw busy 9146, 297.1, 0, 1, 0 | linear raw busy 9690, 314.5, 0, 1, 0 | atlas cpu busy 2091, 28.1, 0.1, 3, 0 | strip cpu busy 92, 44, 1, 4, 0 | strip cpu new cold 60, 34.6, 1.1, 3, 0 | atlasup cpu busy 95, 9.5, 0.7, 2, 0 | piece cpu new cold 96, 23.9, 0.6, 2, 0 | whole canvas new 40, 11.2, 1.5, 22, 1 | whole img new 36, 11.8, 1.4, 8, 0 | redraw cpu busy 55, 16.9, 0.9, 2, 0 | piece cpu new 53, 10, 0.5, 1, 0 | redraw raw idle 548, 17.5, 0, 2, 0 | strip cpu new 23, 11.9, 0.7, 2, 0
-SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
-ROWS every 5 s, 124: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+WAR size phone x1 | caps foot 12 veh 3 | most units 33 in view 44 (full 12, cheap 44) | gone death 135, promote 461, enlist 3, enlist:seen 3, death:seen 38
+PICTURE PAGES since the page loaded: rows taken 137 (4085 pictures), pages thrown out 0 (0 copied), 45 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 2053, 35.1, 0.3, 28, 1 | redraw raw busy 10565, 347, 0, 1, 0 | linear raw busy 11234, 368.8, 0, 1, 0 | atlas cpu busy 2341, 33.2, 0.1, 3, 0 | strip cpu busy 103, 50.2, 1, 4, 0 | strip cpu new cold 64, 36.9, 1.1, 3, 0 | piece cpu new cold 112, 27.3, 0.7, 4, 0 | atlasup cpu busy 106, 10.6, 0.7, 2, 0 | redraw cpu busy 68, 21.1, 1, 5, 0 | whole canvas new 42, 11.2, 1.5, 22, 1 | whole img new 38, 12, 1.4, 8, 0 | piece cpu new 60, 11.4, 0.5, 1, 0 | redraw raw idle 673, 21.9, 0, 2, 0 | strip cpu new 24, 12.6, 0.7, 2, 0
+SOUND TAKEN AWAY 1 times in view, last 1 | audio session ambient (was auto) | output 48000 Hz, delay 3+13 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
+705.2 723 ms, seen by its own change or a frame | no tap in the 1.5 s before | next task 645 ms, next frame 707 ms | our calls: source 743 ms before (17 in 2 s) | focus yes, blur none, focus back none | output 48000 Hz, delay 3+13 ms -> 48000 Hz, delay 3+13 ms | sound made 721 s before, new 1 times | graphics kept
+ROWS every 5 s, 144: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 60/59 1:124 AUTO4 FAR 1 ready:92 259/0,10MB n/a running tables 9.9MB js 0.9/0/0.8/0 see 0z+4 alive 154 dead 0 shots 0
 10 60/60 0 AUTO4 FAR 1 ready:92 300/0,10MB n/a running tables 9.9MB js 0.3/0/0.2/0 see 0z+4 alive 154 dead 0 shots 0
 15 59/54 1:85 AUTO4 FAR 1 ready:92 340/0,10MB n/a running tables 11.1MB js 2.5/1/1.3/0.1 see 0z+4 alive 154 dead 0 shots 0 slow 85 js 78 sim43,war9,fx2,ground2,draw8,hud4,up2 out 7 sky rain46,wet2
@@ -134,301 +135,38 @@ ROWS every 5 s, 124: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(
 611 60/60 0 AUTO0 FAR 1 ready:95 15106/0,15MB n/a running tables 12.8MB js 4.2/1.3/2.7/0.1 see 0z+19 alive 150 dead 69 shots 3 wrecks 5 painted b5
 616 60/60 0 AUTO0 FAR 1 ready:95 15217/0,13MB n/a running tables 13MB js 4.4/1.4/2.7/0.1 see 0z+24 alive 152 dead 69 shots 3 wrecks 5 painted b17
 621 59/56 2:102,60 AUTO0 FAR 1 ready:95 15233/0,13MB n/a running tables 12.2MB js 2.8/0.8/1.8/0 see 0z+28 alive 155 dead 68 shots 0 slow 102 js 4 draw2,hud1 out 98 every 2621ms/156f wrecks 6 painted b2
-SLOW FRAMES worst 10 of 42
+626 60/60 0 AUTO0 FAR 1 ready:95 15233/0,13MB n/a running tables 12.2MB js 0.7/0/0.5/0 see 0z+28 alive 155 dead 68 shots 0 wrecks 6
+631 59/58 1:65 AUTO0 FAR 1 ready:95 15233/0,13MB n/a running tables 12.2MB js 0.6/0/0.5/0 see 0z+28 alive 156 dead 68 shots 0 slow 65 js 1  out 64 wrecks 6
+636 59/59 0 AUTO0 FAR 1 ready:95 15233/0,13MB n/a running tables 12.2MB js 0.6/0/0.4/0 see 0z+28 alive 157 dead 68 shots 0 wrecks 6
+641 60/60 0 AUTO0 FAR 1 ready:95 15355/0,15MB n/a running tables 13.2MB js 4.4/1.5/2.8/0.1 see 0z+21 alive 147 dead 70 shots 1 wrecks 7 painted w1,b1
+646 60/60 0 AUTO0 FAR 1 ready:95 15413/0,15MB n/a running tables 12.9MB js 4.4/1.4/2.9/0 see 0z+15 alive 138 dead 71 shots 4 wrecks 8 painted b2
+651 60/60 0 AUTO0 FAR 1 ready:95 15502/0,14MB n/a running tables 11.7MB js 4.4/1.3/2.8/0.1 see 0z+11 alive 135 dead 69 shots 1 wrecks 9 painted b3
+656 60/60 0 AUTO0 FAR 1 ready:95 15684/0,15MB n/a running tables 12.8MB js 4.5/1.4/3/0.1 see 0z+12 alive 134 dead 66 shots 1 wrecks 9 painted b1
+661 60/60 0 AUTO0 FAR 1 ready:95 15823/0,16MB n/a running tables 11.9MB js 4.6/1.3/3/0.1 see 0z+13 alive 126 dead 63 shots 2 wrecks 10 painted w1
+666 60/60 0 AUTO0 FAR 1 ready:95 16042/0,16MB n/a running tables 12.4MB js 4.6/1.3/3.1/0.1 see 0z+11 alive 122 dead 69 shots 4 wrecks 12 painted w1,b3
+671 60/60 0 AUTO0 FAR 1 ready:95 16263/0,15MB n/a running tables 12.6MB js 4.6/1.3/3.1/0.1 see 0z+10 alive 119 dead 66 shots 3 wrecks 13 painted w1,b5
+676 60/60 0 AUTO0 FAR 1 ready:95 16506/0,15MB n/a running tables 14.6MB js 4.6/1.3/3.1/0.1 see 0z+7 alive 116 dead 75 shots 0 wrecks 15 painted w1,b1
+681 60/60 0 AUTO0 FAR 1 ready:95 16699/0,16MB n/a running tables 12.7MB js 4.4/1.2/2.9/0.1 see 0z+7 alive 117 dead 82 shots 2 wrecks 16 painted b8
+686 56/54 3:110,77,130 AUTO0 FAR 1 ready:95 16818/0,23MB n/a running tables 12.2MB js 4.8/1.3/3.2/0.1 see 0z+9 alive 110 dead 89 shots 1 slow 110 js 5 sim2,draw2,hud1 out 105 every 294ms/14f wrecks 16 painted b2,h2
+691 60/60 0 AUTO0 FAR 1 ready:95 16869/0,23MB n/a running tables 11.7MB js 4.4/1.3/3/0 see 0z+8 alive 111 dead 91 shots 2 wrecks 19 painted w3
+696 60/60 0 AUTO0 FAR 1 ready:95 16980/0,22MB n/a running tables 13MB js 4.4/1.3/2.9/0 see 0z+9 alive 111 dead 89 shots 0 sky dark1 wrecks 19
+701 60/60 0 AUTO0 FAR 1 ready:95 17208/0,20MB n/a running tables 14.6MB js 4.5/1.3/3.1/0.1 see 0z+8 alive 109 dead 87 shots 3 sky dark2 wrecks 21 painted w1,b1
+706 38/28 10:106,52,56,110,54,59,258,87,73,60 AUTO0 FAR 1 ready:95 17305/0,20MB n/a interrupted tables 11.8MB js 7.3/2.3/4.6/0.2 see 0z+7 alive 108 dead 88 shots 0 slow 73 js 11 sim2,fx1,ground2,draw3,hud1,gl1 out 50 every 102ms/2f sky dark4 wrecks 21 painted w1,b3
+711 54/45 4:834,157,61,75 AUTO0 FAR 1 ready:95 17444/0,20MB n/a running tables 12.1MB js 10.6/3.2/6.9/0.2 see 0z+6 alive 107 dead 89 shots 0 slow 157 js 39 sim19,fx2,ground4,draw10,hud4 out 118 every 769ms/43f with paint 1 sky dark7 wrecks 22 painted w1
+716 51/45 6:193,120,69,220,63,57 AUTO0 FAR 1 ready:95 17507/0,21MB n/a running tables 11.7MB js 4.2/1.1/2.8/0.1 see 0z+7 alive 108 dead 43 shots 0 slow 120 js 13 sim2,ground4,draw4,hud2,up1,fog1 out 107 every 186ms/7f sky dark9
+721 60/58 0 AUTO0 FAR 1 ready:95 17511/0,21MB n/a running tables 11.8MB js 1.3/0.3/0.9/0 see 0z+13 alive 118 dead 43 shots 0 sky dark10
+SLOW FRAMES worst 10 of 66
+705.9 834ms FAR | js 18 = sim 7 war 1 civ 0 fx 0 ground 1 draw 7 [0 / 1 / 4] hud 1 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 816
 68.4 358ms FAR | js 13 = sim 2 war 1 civ 0 fx 0 ground 1 draw 8 [0 / 0 / 3] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 2; first drawn 1 0 MB, warmed 1) | out 345
+704.8 258ms FAR | js 8 = sim 2 war 0 civ 0 fx 0 ground 2 draw 4 [0 / 2 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 250
+713.6 220ms FAR | js 4 = sim 0 war 0 civ 1 fx 0 ground 1 draw 2 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 216
+712 193ms FAR | js 9 = sim 3 war 0 civ 0 fx 0 ground 2 draw 3 [0 / 1 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 184
 112.3 167ms CLOSEIN | js 153 = sim 1 war 0 civ 0 fx 0 ground 13 draw 105 [23 / 5 / 88] hud 1 up 9 gl 2 other 22 (trim 0; cut 0 resize 21; flush 0 pump 2 [scan 0 send 0 tex 0 crop 1 dec 0 wk]; 0.3 MB / 10 [hold:whole 0.21MB/1 9.0ms 768x72; old:atlas 0.05MB/7 0.0ms 76x48; old:redraw 0.04MB/1 0.0ms 0x0; old:linear 0.04MB/1 0.0ms 0x0]; first drawn 5 0.3 MB, warmed 1) | out 14
+706 157ms FAR | js 39 = sim 19 war 0 civ 0 fx 2 ground 4 draw 10 [0 / 2 / 4] hud 4 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 118
 524.9 145ms FAR | js 4 = sim 1 war 0 civ 0 fx 0 ground 1 draw 2 [0 / 1 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 141
+685 130ms FAR | js 8 = sim 3 war 1 civ 0 fx 0 ground 1 draw 2 [0 / 1 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 2; first drawn 1 0 MB, warmed 1) | out 122
 68.9 125ms FAR | js 11 = sim 1 war 1 civ 0 fx 0 ground 1 draw 6 [0 / 0 / 1] hud 1 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 114
-15.2 118ms FAR | js 5 = sim 1 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 1 / 0] hud 1 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 2; first drawn 1 0 MB, warmed 1) | out 113
-172.4 118ms FAR | js 3 = sim 1 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 115
-66.4 116ms FAR | js 7 = sim 3 war 0 civ 0 fx 0 ground 1 draw 2 [0 / 0 / 2] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 109
-16.6 113ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 113
-137.3 112ms FAR | js 8 = sim 2 war 0 civ 0 fx 0 ground 2 draw 4 [0 / 1 / 2] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 104
-274.1 110ms FAR | js 0 = sim 0 war 0 civ 0 fx 0 ground 0 draw 0 [0 / 0 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 110
 EVENTS 400
-154.3 tap screen: stick (x2)
-155 tap HUD: button B (x3)
-155.4 tap screen: stick
-155.6 tap HUD: button B (x2)
-155.9 tap screen: stick
-156.1 tap HUD: button B (x6)
-157.2 tap screen: stick
-157.3 tap HUD: button B (x7)
-158.6 tap screen: stick
-158.8 tap HUD: button B (x5)
-159.8 tap screen: stick
-159.9 tap HUD: button B (x3)
-160.4 tap screen: stick
-160.6 tap HUD: button B (x10)
-162.7 tap screen: stick
-162.9 tap HUD: button A
-164.1 tap HUD: button B (x4)
-164.8 tap HUD: button C
-165.1 tap HUD: button A
-167.8 tap screen: stick
-172.3 tap HUD: base
-172.4 sound ui ui_open played
-174.1 tap button "CONCRETE WALLS 600"
-174.2 sound ui buy played
-174.8 tap button "OUTER WIRE 300"
-174.9 sound ui buy played
-175.9 tap button "INFANTRY"
-176 sound ui tap played
-176.6 tap button "DEFENSES"
-176.7 sound ui tap played
-177.2 tap button "BUNKERS 450"
-177.3 sound ui buy played
-178 tap div #menu
-178.1 sound ui ui_close played
-178.3 tap screen: stick (x6)
-188.1 tap HUD: base
-188.1 sound ui ui_open played
-191.8 tap button "INFANTRY"
-191.9 sound ui tap played
-192.2 tap button "VEHICLES"
-192.3 sound ui tap played
-196.4 tap button "TAKES 5M1 ABRAMS400"
-196.5 sound ui buy played
-196.8 tap button "HAVE 1TAKES 5M1"
-197.9 tap button #menu-close "?"
-198 sound ui ui_close played
-198.9 tap HUD: base
-198.9 sound ui ui_open played
-199.8 tap button #menu-close "?"
-199.9 sound ui ui_close played
-200.4 tap HUD: map
-200.4 sound ui ui_open played
-201.4 tap screen: map (x7)
-205.5 sound ui ui_close played
-206 tap HUD: base
-206.1 sound ui ui_open played
-206.7 tap button "INFANTRY"
-206.8 sound ui tap played
-207.8 tap button #menu-close "?"
-207.9 sound ui ui_close played
-208.3 tap screen: stick (x9)
-215.2 hd ready 93 -> ready 94
-215.7 tap screen: stick (x8)
-226.2 tap HUD: button A
-226.8 tap screen: stick
-227.4 tap HUD: button B (x2)
-227.7 tap screen: stick
-227.8 tap HUD: button B (x4)
-228.5 tap screen: stick
-228.6 tap HUD: button B (x3)
-229.1 tap screen: stick
-229.2 tap HUD: button B (x2)
-229.7 tap HUD: button C (x2)
-230.8 tap screen: stick
-231.2 tap HUD: button C
-231.6 tap screen: stick
-231.9 tap HUD: button C (x2)
-232.3 tap screen: stick (x2)
-233.7 tap HUD: button C
-234.6 tap screen: stick
-234.6 tap HUD: button A
-235.4 tap HUD: button B (x5)
-236.8 tap screen: stick (x2)
-239.7 tap HUD: button C
-241.5 tap screen: stick (x3)
-243.6 tap HUD: button C
-245.2 tap screen: stick (x2)
-247.8 tap HUD: button A
-248.4 tap screen: stick
-248.8 tap HUD: button B (x2)
-249.2 tap screen: stick
-251.5 tap HUD: button C
-252.1 tap screen: stick
-252.2 tap HUD: button C (x2)
-252.5 tap screen: stick
-252.8 tap HUD: button A
-253.2 tap HUD: button B
-253.4 tap HUD: button C (x2)
-253.7 tap screen: stick
-253.8 tap HUD: button C (x8)
-257.8 tap HUD: menu
-257.8 sound ui ui_open played
-292.6 tap button #m-resume "RESUME"
-292.7 sound ui ui_close played
-293.2 tap screen: stick
-293.4 tap HUD: button A
-293.6 tap screen: stick (x4)
-295.6 tap HUD: button B (x2)
-295.9 tap screen: stick
-296.1 tap HUD: button B (x2)
-296.3 tap screen: stick
-296.4 tap HUD: button B (x2)
-296.7 tap screen: stick
-296.9 tap HUD: button B (x2)
-297.2 tap screen: stick
-297.4 tap HUD: button B (x3)
-298 tap screen: stick
-298 tap HUD: button B (x2)
-298.5 tap screen: stick
-298.9 tap HUD: button B
-299.7 tap screen: stick
-299.7 tap HUD: button B (x3)
-300.2 tap screen: stick
-300.3 tap HUD: button B (x3)
-300.8 tap screen: stick
-300.9 tap HUD: button B (x2)
-301.2 tap screen: stick
-301.3 tap HUD: button B (x2)
-301.6 tap screen: stick
-301.8 tap HUD: button B (x2)
-302 tap screen: stick
-302.2 tap HUD: button B (x2)
-302.5 tap screen: stick
-302.7 tap HUD: button B (x16)
-307.1 tap screen: stick
-307.1 tap HUD: button B
-308.1 tap screen: stick (x19)
-332.6 tap HUD: base
-332.6 sound ui ui_open played
-334.8 tap button "DEFENSES"
-335 sound ui tap played
-337.2 tap button "ALL"
-337.3 sound ui tap played
-340.5 tap button "ALL"
-340.6 sound ui tap played
-340.9 tap button "+"
-341 sound ui tap played
-341.6 tap button "VEHICLES"
-341.7 sound ui tap played
-343.5 tap button "HAVE 1TAKES 5M1"
-343.6 sound ui buy played
-343.7 tap button "HAVE 2TAKES 5M1"
-343.8 sound ui buy played
-343.9 tap button "HAVE 3TAKES 5M1"
-344 sound ui buy played
-344.1 tap button "HAVE 4TAKES 5M1"
-344.2 sound ui buy played
-344.2 tap button "HAVE 5TAKES 5M1" (x3)
-344.8 sound ui buy played
-344.9 tap button "HAVE 6TAKES 5M1"
-348.6 tap button "INFANTRY"
-348.7 sound ui tap played
-356.5 tap button "HAVE 3?4TAKES 4RIFLE"
-356.6 sound ui buy played
-356.7 tap button "HAVE 7?4TAKES 4RIFLE"
-356.8 sound ui buy played
-359.8 tap button #menu-close "?"
-359.8 sound ui ui_close played
-360.2 tap screen: stick
-361.2 tap HUD: base
-361.2 sound ui ui_open played
-361.8 tap button #menu-close "?"
-361.9 sound ui ui_close played
-362.3 tap HUD: map
-362.3 sound ui ui_open played
-362.9 tap screen: map (x7)
-366 sound ui ui_close played
-366.9 tap screen: stick (x2)
-367.7 tap HUD: base
-367.8 sound ui ui_open played
-369.4 tap button #menu-close "?"
-369.5 sound ui ui_close played
-369.9 tap screen: stick (x3)
-373.3 tap HUD: button A
-373.5 tap screen: stick (x2)
-374.3 tap HUD: button A
-374.6 tap screen: stick
-375.1 tap HUD: base
-375.1 sound ui ui_open played
-376 tap button #menu-close "?"
-376.1 sound ui ui_close played
-376.4 tap screen: stick (x2)
-380.3 tap HUD: button A
-380.4 tap screen: stick (x15)
-387.2 tap HUD: button B (x4)
-387.9 tap screen: stick
-387.9 tap HUD: button B (x2)
-388.3 tap screen: stick
-388.4 tap HUD: button B (x2)
-388.7 tap screen: stick
-388.8 tap HUD: button B (x2)
-389.2 tap screen: stick
-389.2 tap HUD: button B (x3)
-389.7 tap screen: stick
-389.9 tap HUD: button B (x2)
-390.2 tap screen: stick
-390.3 tap HUD: button B (x2)
-390.7 tap screen: stick
-390.8 tap HUD: button B (x4)
-391.7 tap HUD: button C
-392.2 tap screen: stick
-392.9 tap HUD: button C
-393.4 tap screen: stick (x2)
-394.8 tap HUD: button C (x11)
-398.2 tap screen: stick
-398.4 tap HUD: button C (x4)
-413.2 tap screen: stick (x2)
-414.5 tap HUD: base
-414.5 sound ui ui_open played
-415.6 tap button "HAVE 11?4TAKES 4RIFLE"
-415.7 sound ui buy played
-415.8 tap button "HAVE 15?4TAKES 4RIFLE" (x2)
-417 tap button "TAKES 1COMMANDO300"
-417.1 sound ui buy played
-417.2 tap button "HAVE 1TAKES 1COMMANDONO" (x2)
-418.1 tap button #menu-close "?"
-418.1 sound ui ui_close played
-418.8 tap HUD: base
-418.8 sound ui ui_open played
-419.3 tap button #menu-close "?"
-419.4 sound ui ui_close played
-419.8 tap HUD: map
-419.9 sound ui ui_open played
-420.4 tap screen: map (x13)
-428 sound ui ui_close played
-428.5 tap screen: stick (x4)
-433.2 tap HUD: base
-433.2 sound ui ui_open played
-433.7 tap button #menu-close "?"
-433.8 sound ui ui_close played
-434.2 tap HUD: map
-434.2 sound ui ui_open played
-434.9 tap screen: map (x8)
-440.5 sound ui ui_close played
-441 tap screen: stick (x3)
-444.4 tap HUD: base
-444.4 sound ui ui_open played
-445.2 tap button "DEFENSES"
-445.3 sound ui tap played
-446.1 tap button "VEHICLES"
-446.1 sound ui tap played
-446.9 tap button "DEFENSES"
-447.1 sound ui tap played
-449.3 tap button "NASAMS 700"
-449.3 base place nasams
-449.3 sound ui buy played
-450.8 tap div #menu-body
-450.9 sound ui tap played
-452.4 tap button "R"
-452.5 sound ui tap played
-453.2 tap button "ALL"
-453.3 sound ui tap played
-454 tap button #menu-close "?"
-454.1 sound ui ui_close played
-454.4 tap screen: stick (x6)
-462.6 tap screen: ground
-463 tap screen: stick
-463 tap HUD: button A
-466.1 tap screen: stick
-466.5 tap HUD: button A
-466.7 tap screen: stick (x2)
-467.3 tap HUD: button A
-467.6 tap screen: stick (x26)
-484.8 tap screen: ground
-485.4 tap screen: stick
-485.6 tap HUD: button A
-485.9 tap screen: stick (x2)
-487.1 tap HUD: button B (x2)
-488.8 tap HUD: button A
-489 tap screen: stick (x11)
-501.7 tap HUD: button B
-502.2 tap screen: stick (x3)
-504.3 tap HUD: button A
 504.5 tap screen: stick (x5)
 508.7 tap HUD: button B (x4)
 509.3 tap screen: stick
@@ -546,4 +284,287 @@ EVENTS 400
 600.7 tap screen: stick (x15)
 618.6 tap HUD: base
 618.6 sound ui ui_open played
+625.6 tap div #menu-body
+626.3 tap button "?"
+626.4 sound ui tap played
+627.8 tap button "+"
+627.9 sound ui tap played
+628.8 tap button "PATRIOT 1000"
+628.9 base place patriot
+628.9 sound ui buy played
+629.9 tap div #menu
+630 sound ui tap played
+632.7 tap button "NASAMS 700"
+632.8 base place nasams
+632.8 sound ui buy played
+633.2 tap div #menu (x2)
+634 sound ui tap played
+634.7 tap button "?"
+634.8 sound ui tap played
+635.6 tap button #menu-close "?"
+635.6 sound ui ui_close played
+636.5 tap screen: stick
+636.7 tap HUD: button A
+637.3 tap screen: stick (x4)
+640.5 tap HUD: button B (x2)
+641 tap screen: stick
+641.2 tap HUD: button B (x2)
+641.6 tap screen: stick
+641.7 tap HUD: button B (x4)
+642.5 tap screen: stick
+642.5 tap HUD: button B (x4)
+643.3 tap screen: stick
+643.4 tap HUD: button B (x5)
+644.3 tap screen: stick
+644.6 tap HUD: button B (x20)
+648.5 tap screen: stick
+648.7 tap HUD: button B (x2)
+648.9 tap screen: stick
+649.1 tap HUD: button B (x2)
+649.4 tap screen: stick
+649.5 tap HUD: button B (x2)
+650 tap screen: stick
+650 tap HUD: button B (x5)
+650.9 tap screen: stick
+651.1 tap HUD: button B (x2)
+651.4 tap screen: stick
+651.6 tap HUD: button B (x2)
+651.9 tap screen: stick
+652 tap HUD: button B (x2)
+652.4 tap screen: stick
+652.5 tap HUD: button B (x2)
+652.9 tap screen: stick
+653 tap HUD: button B (x2)
+653.4 tap screen: stick
+653.4 tap HUD: button B (x2)
+653.7 tap screen: stick
+653.9 tap HUD: button B
+654.2 tap screen: stick
+654.5 tap HUD: button C
+655.2 tap screen: stick (x2)
+655.8 tap HUD: button C
+656.9 tap screen: stick
+656.9 tap HUD: button C
+657.6 tap HUD: button B
+657.7 tap screen: stick
+657.8 tap HUD: button B (x2)
+658.2 tap screen: stick
+658.2 tap HUD: button B (x4)
+658.9 tap screen: stick
+659.1 tap HUD: button B
+659.3 tap screen: stick
+659.4 tap HUD: button B (x5)
+660.3 tap screen: stick
+660.5 tap HUD: button B
+660.7 tap screen: stick
+660.8 tap HUD: button B
+661.1 tap HUD: button C
+661.8 tap screen: stick
+663.7 tap HUD: button A
+665.1 tap screen: stick (x2)
+666.5 tap HUD: button C
+667.1 tap screen: stick (x2)
+668.2 tap HUD: button C
+668.8 tap screen: stick
+669 tap HUD: button B
+669.3 tap screen: stick
+669.6 tap HUD: button A
+669.9 tap screen: stick (x3)
+674.3 tap HUD: button C (x3)
+676 tap screen: stick (x4)
+678.4 tap HUD: button B (x2)
+678.7 tap HUD: button C
+678.9 tap HUD: button B
+678.9 tap screen: stick
+679 tap HUD: button C
+679.2 tap HUD: button B
+679.4 tap HUD: button C
+679.5 tap screen: stick
+679.5 tap HUD: button B
+679.7 tap HUD: button C
+679.9 tap HUD: button B
+679.9 tap screen: stick
+680 tap HUD: button C (x2)
+680.4 tap HUD: button B
+680.5 tap HUD: button C
+680.7 tap HUD: button B
+680.9 tap screen: ground
+681 tap HUD: button B (x4)
+681.9 tap HUD: button C
+682.1 tap HUD: button B
+682.2 tap HUD: button C
+682.3 tap HUD: button B
+682.4 tap HUD: button C
+682.4 tap HUD: button B
+682.6 tap HUD: button C
+682.7 tap HUD: button B
+682.7 tap screen: ground
+682.8 tap HUD: button B
+682.9 tap screen: ground
+683 tap HUD: button B
+683.1 tap HUD: button C
+683.2 tap HUD: button B
+683.3 tap HUD: button C
+683.4 tap HUD: button B
+683.5 tap HUD: button C
+683.6 tap HUD: button B
+683.7 tap HUD: button C
+683.8 tap HUD: button B
+683.8 tap HUD: button C
+683.9 tap HUD: button B
+684.1 tap HUD: button C
+684.1 tap HUD: button B
+684.3 tap HUD: button A
+684.8 tap HUD: button B
+685 tap HUD: button A (x2)
+686.1 tap HUD: button B
+686.3 tap screen: ground
+686.3 tap HUD: button B (x2)
+686.8 tap screen: ground
+686.8 tap HUD: button B (x2)
+687.1 tap screen: ground
+687.5 tap HUD: button B
+687.7 tap screen: ground
+687.7 tap HUD: button B
+687.9 tap screen: ground
+688 tap HUD: button B
+688.2 tap HUD: button C (x4)
+688.8 tap HUD: button B
+689 tap HUD: button C (x3)
+690.2 tap HUD: button B
+690.2 tap HUD: button C
+690.3 tap HUD: button B
+690.4 tap HUD: button C
+690.5 tap HUD: button B
+690.6 tap HUD: button C
+690.7 tap HUD: button B
+690.8 tap HUD: button C
+690.9 tap HUD: button B
+691 tap HUD: button C
+691.1 tap HUD: button B
+691.2 tap HUD: button C
+691.3 tap HUD: button B
+691.4 tap HUD: button C
+691.5 tap HUD: button B
+691.6 tap HUD: button C
+691.7 tap HUD: button B
+691.7 tap HUD: button C
+691.8 tap HUD: button B
+691.9 tap HUD: button C
+692 tap HUD: button B
+692.1 tap HUD: button C
+692.2 tap HUD: button B (x2)
+692.9 tap HUD: button A (x3)
+693.7 tap screen: stick
+693.7 tap HUD: button A
+695 tap screen: stick (x2)
+695.7 tap HUD: button B (x3)
+696.1 tap screen: stick
+696.3 tap HUD: button B (x2)
+696.6 tap screen: stick
+696.7 tap HUD: button B (x2)
+697.1 tap screen: stick
+697.2 tap HUD: button B (x3)
+697.6 tap screen: stick
+697.8 tap HUD: button B
+698 tap screen: stick
+698 tap HUD: button B (x2)
+698.4 tap screen: stick
+698.5 tap HUD: button B (x2)
+698.8 tap screen: stick
+698.9 tap HUD: button B (x2)
+699.2 tap screen: stick
+699.4 tap HUD: button B (x4)
+700 tap screen: stick
+700.2 tap HUD: button B (x6)
+701.4 tap screen: stick
+701.5 tap HUD: button B (x2)
+701.9 tap screen: stick
+701.9 tap HUD: button B (x2)
+702.3 tap screen: stick
+702.4 tap HUD: button B
+702.6 tap HUD: button A
+703 tap screen: ground
+705.1 audio state running -> interrupted (page visible)
+705.2 audio running -> interrupted
+705.8 audio interrupted 0.6 s, page visible, on pointerdown: left to the system, nothing asked in the tap
+705.8 tap screen: stick
+705.9 audio state interrupted -> running after 0.7 s (page visible)
+705.9 audio interrupted -> running
+706.2 tap screen: stick
+707 tap screen: ground
+707.4 tap screen: stick
+707.6 tap HUD: button A
+707.9 tap screen: stick
+708.6 tap HUD: button A
+710 tap screen: stick (x3)
+712.3 tap HUD: action BUILD BASE HERE
+713.4 tap HUD: base
+713.6 sound ui ui_open played
+713.6 error load failed: img uatchfighter.github.io/strike/hd/icons/tank.png[code]
+713.6 error load failed: img uatchfighter.github.io/strike/hd/icons/m270.png[code]
+713.6 error load failed: img chfighter.github.io/strike/hd/icons/paladin.png[code]
+713.6 error load failed: img uatchfighter.github.io/strike/hd/icons/bike.png[code]
+713.6 error load failed: img quatchfighter.github.io/strike/hd/icons/tow.png[code]
+713.6 error load failed: img atchfighter.github.io/strike/hd/icons/buggy.png[code]
+713.6 error load failed: img quatchfighter.github.io/strike/hd/icons/apc.png[code]
+713.6 error load failed: img uatchfighter.github.io/strike/hd/icons/jeep.png[code]
+713.6 error load failed: img atchfighter.github.io/strike/hd/icons/scout.png[code]
+713.6 error load failed: img atchfighter.github.io/strike/hd/icons/heavy.png[code]
+713.6 error load failed: img tchfighter.github.io/strike/hd/icons/apache.png[code]
+713.6 error load failed: img chfighter.github.io/strike/hd/icons/chinook.png[code]
+713.6 error load failed: img ighter.github.io/strike/hd/icons/def_nasams.png[code]
+713.6 error load failed: img ghter.github.io/strike/hd/icons/def_patriot.png[code]
+713.6 error load failed: img ghter.github.io/strike/hd/icons/def_avenger.png[code]
+713.6 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+713.6 error load failed: img hfighter.github.io/strike/hd/icons/def_cram.png[code]
+714.3 tap button "CONCRETE WALLS 600"
+714.3 sound ui buy played
+714.4 error load failed: img uatchfighter.github.io/strike/hd/icons/tank.png[code]
+714.4 error load failed: img uatchfighter.github.io/strike/hd/icons/m270.png[code]
+714.4 error load failed: img chfighter.github.io/strike/hd/icons/paladin.png[code]
+714.4 error load failed: img uatchfighter.github.io/strike/hd/icons/bike.png[code]
+714.4 error load failed: img quatchfighter.github.io/strike/hd/icons/tow.png[code]
+714.4 error load failed: img atchfighter.github.io/strike/hd/icons/buggy.png[code]
+714.4 error load failed: img quatchfighter.github.io/strike/hd/icons/apc.png[code]
+714.4 error load failed: img uatchfighter.github.io/strike/hd/icons/jeep.png[code]
+714.4 error load failed: img atchfighter.github.io/strike/hd/icons/scout.png[code]
+714.4 error load failed: img atchfighter.github.io/strike/hd/icons/heavy.png[code]
+714.4 error load failed: img tchfighter.github.io/strike/hd/icons/apache.png[code]
+714.4 error load failed: img chfighter.github.io/strike/hd/icons/chinook.png[code]
+714.4 error load failed: img ighter.github.io/strike/hd/icons/def_nasams.png[code]
+714.4 error load failed: img ghter.github.io/strike/hd/icons/def_patriot.png[code]
+714.4 error load failed: img ghter.github.io/strike/hd/icons/def_avenger.png[code]
+714.4 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+714.4 error load failed: img hfighter.github.io/strike/hd/icons/def_cram.png[code]
+715.5 tap button "ALL"
+715.6 sound ui tap played
+715.6 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+716.6 tap button "ALL"
+716.7 sound ui tap played
+716.7 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+717.2 tap button #menu-close "?"
+717.3 sound ui ui_close played
+718.4 tap HUD: base
+718.4 sound ui ui_open played
+718.4 error load failed: img uatchfighter.github.io/strike/hd/icons/tank.png[code]
+718.4 error load failed: img uatchfighter.github.io/strike/hd/icons/m270.png[code]
+718.4 error load failed: img chfighter.github.io/strike/hd/icons/paladin.png[code]
+718.4 error load failed: img uatchfighter.github.io/strike/hd/icons/bike.png[code]
+718.4 error load failed: img quatchfighter.github.io/strike/hd/icons/tow.png[code]
+718.4 error load failed: img atchfighter.github.io/strike/hd/icons/buggy.png[code]
+718.4 error load failed: img quatchfighter.github.io/strike/hd/icons/apc.png[code]
+718.4 error load failed: img uatchfighter.github.io/strike/hd/icons/jeep.png[code]
+718.4 error load failed: img atchfighter.github.io/strike/hd/icons/scout.png[code]
+718.4 error load failed: img atchfighter.github.io/strike/hd/icons/heavy.png[code]
+718.4 error load failed: img tchfighter.github.io/strike/hd/icons/apache.png[code]
+718.4 error load failed: img chfighter.github.io/strike/hd/icons/chinook.png[code]
+718.4 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+719.4 tap button "REINFORCE 3000"
+719.5 ui tower reinforce: ok (x10)
+719.5 ui tower all reinf: 10 of 10
+719.5 sound ui buy played
+719.5 error load failed: img ghter.github.io/strike/hd/icons/def_sentry1.png[code]
+719.5 ui save 1 ms, 41 KB
+720.9 tap button "GUNS 1000"
 END
