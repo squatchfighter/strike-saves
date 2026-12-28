@@ -1,29 +1,31 @@
-JOINT FIRES PLAY REPORT 1 | build e5e8eeb136 (v1.53.00) | game began 2026-12-28 08:45 UTC | to 2026-12-28 08:45 UTC | 20s | page loads 1
+JOINT FIRES PLAY REPORT 1 | build e5e8eeb136 (v1.53.00) | game began 2026-12-28 08:45 UTC | to 2026-12-28 18:39 UTC | 9h54m32s | page loads 1
 DEVICE iPad | screen 1024x1366 @2x | window 1366x924 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.3.1
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 56.7 min 24 | spikes>50ms 3 (worst 399ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 7 | orientation changes 2
+SUMMARY fps avg 56.7 min 24 | spikes>50ms 3 (worst 399ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 8 | orientation changes 2
 AUTO level 0 | this page started at 0 | no 5 s check yet
 ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
 WAR size tablet x1.8 | caps foot 54 veh 11 | most units 64 in view 0 (full 0, cheap 0) | gone death 4
 NESTS 3 standing of 3 | mode mixed | enemy bases standing 3 | front fighting the army, 30 of ours on the field (4 vehicles), reserves 1000/1000, war size tablet x1.8 | your units 4 (4 inf): platoons ALPHA 4 no order | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
 NEST 0 at 148,127 (town) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 0 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
 NEST 1 at 115,193 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 0 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
-NEST 2 at 74,132 (open) hp 815/900 | hits: you 0, bought 0, front 0, other 24 (85 hp) | last minute -85 hp, last hit 0s ago | zombies near 0 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
+NEST 2 at 74,132 (open) hp 806/900 | hits: you 0, bought 0, front 0, other 27 (94 hp) | last minute -94 hp, last hit 0s ago | zombies near 0 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
 PICTURE PAGES since the page loaded: rows taken 0 (0 pictures), pages thrown out 0 (0 copied), 0 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: strip cpu new cold 8, 3.1, 2.5, 5, 0 | whole canvas new 16, 4.6, 1.3, 4, 0 | redraw canvas busy 12, 6, 0.3, 1, 0 | strip cpu busy 9, 2.4, 0.3, 2, 0 | atlas canvas busy 2, 0.1, 1, 1, 0 | strip raw new 6, 2.3, 0.2, 1, 0 | strip raw busy 25, 8.6, 0, 1, 0 | redraw raw idle 3, 0, 0, 0, 0 | linear raw busy 3, 0, 0, 0, 0
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: whole canvas new 17, 4.7, 1.6, 7, 0 | strip cpu new cold 8, 3.1, 2.5, 5, 0 | redraw canvas busy 13, 6.5, 0.4, 1, 0 | strip cpu busy 9, 2.4, 0.3, 2, 0 | atlas canvas busy 2, 0.1, 1, 1, 0 | strip raw new 6, 2.3, 0.2, 1, 0 | strip raw busy 25, 8.6, 0, 1, 0 | redraw raw idle 4, 0.1, 0.3, 1, 0 | linear raw busy 5, 0.1, 0, 0, 0 | linear canvas new 1, 0.1, 0, 0, 0 | atlas raw busy 5, 0.1, 0, 0, 0 | redraw raw busy 1, 0, 0, 0, 0
 SOUND TAKEN AWAY 1 times in view, last 1 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
 1 8536 ms, seen by its own change or a frame | tap button #t-new "TAP AGAIN" (touch at 904,549 of 1366x924, held 39 ms, 725 ms after the one before): running at none, gone at pointerdown 0 ms after the press | next task 1 ms, next frame 13 ms | our calls: source 1746 ms before; resume 1746 ms before | focus yes, blur none, focus back none | output ? -> 48000 Hz, delay 3+6 ms | sound made -8 s before, new 0 times | graphics kept
-ROWS every 5 s, 5: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+ROWS every 5 s, 7: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 53/29 1:54 AUTO0 FAR 1 ready:95 320/0,54MB n/a interrupted tables 11.2MB js 3.1/0.5/2.4/0.2 see 0z+4 alive 154 dead 0 shots 0 sky rain15,wet1
 10 60/60 0 AUTO0 FAR 1 ready:95 321/0,54MB n/a running tables 11.2MB js 1.6/0.1/1.5/0 see 0z+4 alive 154 dead 0 shots 1 sky rain16,wet1
 14 50/24 2:399,317 AUTO0 FAR 1 ready:95 338/0~1,55MB n/a interrupted tables 11.4MB js 3.6/1.3/2/0.1 see 0z+4 alive 154 dead 0 shots 2 slow 399 js 13 sim1,fx1,draw10,hud1 out 386 every 325ms/1f sky rain32,wet4 HIDDEN
 15 0/0 0 AUTO0 FAR 1 ready:95 338/0,55MB n/a interrupted tables 11.4MB js 0/0/0/0 see 0z+4 alive 154 dead 0 shots 2 sky rain32,wet4 HIDDEN
 20 0/0 0 AUTO0 FAR 1 ready:95 338/0,55MB n/a interrupted tables 11.4MB js 0/0/0/0 see 0z+4 alive 154 dead 0 shots 2 sky rain32,wet4 HIDDEN
+25 0/0 0 AUTO0 FAR 1 ready:95 338/0,55MB n/a interrupted tables 11.4MB js 0/0/0/0 see 0z+4 alive 154 dead 0 shots 2 sky rain32,wet4 HIDDEN
+35672 0/0 0 AUTO0 FAR 1 ready:95 338/0,55MB n/a interrupted tables 11.4MB js 0/0/0/0 see 0z+4 alive 154 dead 0 shots 2 sky rain32,wet4
 SLOW FRAMES worst 2 of 2
 13.9 399ms FAR | js 13 = sim 1 war 0 civ 0 fx 1 ground 0 draw 10 [1 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.5 MB / 1 [redraw 0.50MB/1 0.0ms 512x256]; first drawn 1 0.5 MB, warmed 0) | out 386
 14.2 317ms FAR | js 8 = sim 3 war 1 civ 0 fx 0 ground 0 draw 4 [0 / 1 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.5 MB / 1 [redraw 0.50MB/1 0.0ms 512x256]; first drawn 1 0.5 MB, warmed 0) | out 309
-EVENTS 29
+EVENTS 33
 0 page recording started
 0 tap button #t-new "TAP AGAIN"
 0 page game started, map 1
@@ -53,4 +55,8 @@ EVENTS 29
 14.2 audio hidden: muted, not suspended (the system interrupts it)
 14.2 page hidden
 14.4 size laid out for 1366x924 once it stood still
+35672.1 page shown
+35672.1 audio interrupted -> none
+35672.2 audio context rebuilt
+35672.2 audio none -> suspended
 END
