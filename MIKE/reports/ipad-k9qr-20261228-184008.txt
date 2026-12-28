@@ -1,19 +1,20 @@
-JOINT FIRES PLAY REPORT 1 | build 48315b9c28 (v1.56.00) | game began 2026-12-28 18:40 UTC | to 2026-12-28 18:40 UTC | 35s | page loads 1
+JOINT FIRES PLAY REPORT 1 | build 48315b9c28 (v1.56.00) | game began 2026-12-28 18:40 UTC | to 2026-12-28 18:44 UTC | 4m37s | page loads 1
 DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
 BROWSER Safari 27.3.1
 GPU WebGL2 on | Apple GPU
-SUMMARY fps avg 58.4 min 34 | spikes>50ms 3 (worst 604ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 3 | orientation changes 1
-AUTO level 0 | this page started at 0 | last check 60 fps, work 4.3 ms, 95% of frames even | full detail
+SUMMARY fps avg 59.3 min 34 | spikes>50ms 13 (worst 604ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 9 | orientation changes 2
+AUTO level 0 | this page started at 0 | last check 59 fps, work 8.1 ms, zoomed out, 70% of frames even | full detail
 ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
-WAR size tablet x1.8 | caps foot 54 veh 11 | most units 75 in view 40 (full 40, cheap 18) | gone promote 27, death 16
-NESTS 3 standing of 3 | mode mixed | enemy bases standing 4 | front fighting the army, 54 of ours on the field (7 vehicles), reserves 980/1000, war size tablet x1.8 | your units 4 (4 inf): platoons YOUR GROUP 4 no order | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
-NEST 0 at 51,94 (town) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 8 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (4 bases stand)
-NEST 1 at 104,74 (town, on a building) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 6 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (4 bases stand)
-NEST 2 at 154,103 (open) hp 810/900 | hits: you 0, bought 23 (90 hp), front 0, other 0 | last minute -90 hp, last hit 1s ago | zombies near 3 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (4 bases stand)
-PICTURE PAGES since the page loaded: rows taken 0 (0 pictures), pages thrown out 0 (0 copied), 1 ms
-UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: strip cpu new cold 39, 15.5, 2.8, 19, 3 | strip cpu busy 156, 60.7, 0.4, 2, 0 | whole canvas new 32, 13.5, 1.8, 11, 0 | atlas canvas busy 23, 1, 1, 3, 0 | atlas cpu busy 8, 0.3, 1, 3, 0 | strip cpu new 4, 1, 1.5, 5, 0 | strip raw busy 132, 51, 0, 1, 0 | piece cpu new cold 5, 1.6, 0.8, 1, 0 | redraw raw busy 109, 2.1, 0, 1, 0 | atlas raw busy 117, 1.7, 0, 1, 0 | pump raw new 97, 9.3, 0, 1, 0 | piece cpu new 3, 0.6, 0.7, 1, 0 | whole img new 2, 0.3, 0.5, 1, 0 | strip cpu idle 2, 0.4, 0.5, 1, 0
-SOUND TAKEN AWAY 0 times in view, last 0 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
-ROWS every 5 s, 7: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+WAR size tablet x1.8 | caps foot 54 veh 11 | most units 137 in view 105 (full 40, cheap 101) | gone promote 387, death 295, death:seen 15, demote 271, far 16, stuck 5
+NESTS 3 standing of 3 | mode mixed | enemy bases standing 4 | front fighting the army, 68 of ours on the field (10 vehicles), reserves 891/1000, war size tablet x1.8 | your units 4 (4 inf): platoons YOUR GROUP 4 go | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
+NEST 0 at 51,94 (town) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 33 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (4 bases stand)
+NEST 1 at 104,74 (town, on a building) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 33 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (4 bases stand)
+NEST 2 at 154,103 (open) hp 498/900 | hits: you 0, bought 101 (402 hp), front 0, other 0 | last minute -56 hp, last hit 26s ago | zombies near 16 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (4 bases stand)
+PICTURE PAGES since the page loaded: rows taken 0 (0 pictures), pages thrown out 0 (0 copied), 10 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: atlas canvas busy 2178, 25.2, 0.2, 29, 1 | strip cpu busy 600, 212.7, 0.5, 9, 0 | strip cpu new cold 132, 50.8, 1.9, 33, 8 | redraw raw busy 5080, 176.9, 0, 1, 0 | atlas cpu busy 485, 8.7, 0.3, 9, 0 | linear raw busy 5120, 178.1, 0, 1, 0 | whole canvas new 85, 31.3, 1.1, 11, 0 | strip raw busy 2672, 899.7, 0, 1, 0 | atlasup cpu busy 90, 8.5, 0.5, 3, 0 | whole img new 31, 11.6, 1.3, 4, 0 | atlas raw busy 1571, 15.9, 0, 1, 0 | piece cpu new cold 22, 5.8, 0.7, 1, 0 | whole cpu new 15, 9.1, 1.1, 5, 0 | strip raw new 644, 249.9, 0, 1, 0
+SOUND TAKEN AWAY 1 times in view, last 1 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
+34.1 65156 ms, seen by its own change or a frame, page hidden meanwhile | no tap in the 1.5 s before | next task 0 ms, next frame 62984 ms | our calls: source 79 ms before (21 in 2 s); decode 55 ms before (9 in 2 s) | focus yes, blur 709 ms, focus back none | output 48000 Hz, delay 3+6 ms -> 48000 Hz, delay 3+6 ms | sound made -63 s before, new 1 times | graphics kept
+ROWS every 5 s, 46: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
 5 59/55 1:57 AUTO0 FAR 1 ready:95 230/0,54MB n/a running tables 11.9MB js 3.4/0.5/2.4/0.3 see 0z+4 alive 156 dead 0 shots 1 slow 57 js 5 sim1,draw3,hud1 out 52 sky rain26,wet1
 10 60/60 0 AUTO0 FAR 1 ready:95 231/0,54MB n/a running tables 12.1MB js 2/0.1/1.7/0 see 0z+4 alive 156 dead 0 shots 5 sky rain37,wet1
 15 53/34 1:604 AUTO0 FAR 1 ready:95 296/0,67MB n/a running tables 10.6MB js 4.1/1.1/2.2/0.6 see 0z+4 alive 269 dead 0 shots 0 slow 604 js 1 draw1 out 603
@@ -21,11 +22,57 @@ ROWS every 5 s, 7: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(sc
 25 59/59 1:93 AUTO0 VERYCLOSE 2 ready:95 617/0~5,58MB n/a running tables 11.9MB js 5.7/2.1/2.9/0.4 see 0z+0 alive 301 dead 2 shots 1 slow 93 js 87 sim1,war1,ground1,draw79,up4,gl1 out 6
 30 60/60 0 AUTO0 VERYCLOSE 2 ready:95 688/0,73MB n/a running tables 29.9MB js 4.4/1.9/2.2/0.1 see 0z+0 alive 303 dead 3 shots 0
 35 51/60 0 AUTO0 VERYCLOSE 2 ready:95 699/0,73MB n/a interrupted tables 29.5MB js 4.2/2/1.9/0.1 see 0z+3 alive 303 dead 7 shots 0 HIDDEN
-SLOW FRAMES worst 3 of 3
+35 0/0 0 AUTO0 VERYCLOSE 2 ready:95 699/0,73MB n/a interrupted tables 29.5MB js 0/0/0/0 see 0z+3 alive 303 dead 7 shots 0 HIDDEN
+41 0/0 0 AUTO0 VERYCLOSE 2 ready:95 699/0,73MB n/a interrupted tables 29.5MB js 0/0/0/0 see 0z+3 alive 303 dead 7 shots 0 HIDDEN
+97 0/0 0 AUTO0 VERYCLOSE 2 ready:95 699/0,73MB n/a interrupted tables 29.5MB js 0/0/0/0 see 0z+3 alive 303 dead 7 shots 0 HIDDEN
+102 59/56 1:74 AUTO0 VERYCLOSE 2 ready:95 749/0,75MB n/a running tables 30.2MB js 4.9/2.1/2.4/0.2 see 0z+3 alive 297 dead 18 shots 1
+107 60/60 0 AUTO0 FAR 1 ready:95 809/0,78MB n/a running tables 30.6MB js 5.1/1.9/2.7/0.3 see 0z+4 alive 291 dead 23 shots 1
+112 60/60 0 AUTO0 FAR 1 ready:95 868/0,82MB n/a running tables 30.9MB js 4.8/2/2.5/0.1 see 0z+4 alive 290 dead 24 shots 1
+117 60/59 0 AUTO0 FAR 1 ready:95 1269/0,51MB n/a running tables 31.1MB js 6.1/2.3/3.2/0.4 see 0z+2 alive 309 dead 17 shots 1 painted w1
+122 60/60 0 AUTO0 FAR 1 ready:95 1639/0,54MB n/a running tables 29.7MB js 5.7/2.5/2.7/0.3 see 0z+1 alive 297 dead 14 shots 1 painted b1
+127 60/60 0 AUTO0 FAR 1 ready:95 1792/0,54MB n/a running tables 30.1MB js 4/2.1/1.6/0.1 see 0z+0 alive 295 dead 14 shots 1
+132 60/60 0 AUTO0 FAR 1 ready:95 1942/0,54MB n/a running tables 29.9MB js 3.7/1.9/1.5/0 see 0z+0 alive 300 dead 12 shots 1
+137 60/60 0 AUTO0 FAR 1 ready:95 2094/0,56MB n/a running tables 29.6MB js 3.6/1.8/1.6/0.1 see 0z+10 alive 312 dead 14 shots 2
+142 60/60 0 AUTO0 FAR 1 ready:95 2251/0,57MB n/a running tables 30.8MB js 3.8/2/1.6/0.1 see 0z+0 alive 301 dead 16 shots 3
+147 60/60 0 AUTO0 FAR 1 ready:95 2409/0,57MB n/a running tables 30.3MB js 3.4/1.8/1.4/0.1 see 0z+0 alive 302 dead 15 shots 0
+152 60/60 0 AUTO0 FAR 1 ready:95 2565/0,53MB n/a running tables 30.3MB js 3.5/1.9/1.3/0.1 see 0z+0 alive 305 dead 13 shots 2
+157 60/60 0 AUTO0 FAR 1 ready:95 2865/0~2,63MB n/a running tables 31.8MB js 4.7/2.3/1.8/0.5 see 0z+22 alive 366 dead 14 shots 0 wrecks 2 painted w3
+162 59/59 1:54 AUTO0 FAR 1 ready:95 3350/0~2,56MB n/a running tables 31.9MB js 7.6/3.1/3.6/0.7 see 0z+6 alive 352 dead 16 shots 0 slow 54 js 51 sim2,fx1,ground1,draw2,hud1,up44,fog1 out 3 painted w4,b1
+167 60/59 0 AUTO0 FAR 1 ready:95 3613/0,64MB n/a running tables 29.9MB js 5.8/2.7/2.6/0.3 see 0z+0 alive 326 dead 19 shots 2 painted b22
+172 60/60 0 AUTO0 FAR 1 ready:95 3764/0,64MB n/a running tables 30.7MB js 4.1/2.3/1.5/0.1 see 0z+0 alive 318 dead 28 shots 1
+177 60/60 0 AUTO0 FAR 1 ready:95 4511/0,65MB n/a running tables 32.5MB js 5.3/2.2/2.5/0.3 see 0z+5 alive 321 dead 25 shots 1 painted b1
+182 59/57 2:66,52 AUTO0 FAR 1 ready:95 4715/0,71MB n/a running tables 31.1MB js 6.8/2.9/3.3/0.3 see 0z+19 alive 368 dead 28 shots 1 slow 66 js 4 sim1,ground1,draw1,gl1 out 62 every 3801ms/224f wrecks 4 painted w6
+187 60/60 0 AUTO0 FAR 1 ready:95 4985/0~3,41MB n/a running tables 30.6MB js 6.7/3.2/3.1/0.3 see 0z+27 alive 377 dead 22 shots 12 painted w1,b5
+192 59/57 0 AUTO0 FAR 1 ready:95 5245/0~3,81MB n/a running tables 31.6MB js 6.9/3.2/3.2/0.2 see 21z+3 alive 319 dead 27 shots 8 painted b26
+197 59/58 0 AUTO0 FAR 1 ready:95 5418/0,66MB n/a running tables 32.5MB js 5.2/2.6/2.2/0.1 see 0z+0 alive 320 dead 33 shots 3 painted b2
+202 60/60 0 AUTO0 FAR 1 ready:95 5577/0,77MB n/a running tables 32.5MB js 4.5/2.4/1.9/0.1 see 3z+0 alive 322 dead 31 shots 4
+207 60/60 0 AUTO0 FARTHEST 1 ready:95 5780/0,53MB n/a running tables 30.3MB js 5.7/2.5/2.7/0.3 see 0z+5 alive 326 dead 32 shots 1
+212 60/60 0 AUTO0 FARTHEST 1 ready:95 6113/0~3,41MB n/a running tables 31.5MB js 7.5/2.9/4.1/0.3 see 0z+25 alive 355 dead 49 shots 10 wrecks 4 painted w2
+217 60/60 0 AUTO0 FARTHEST 1 ready:95 6380/0,78MB n/a running tables 31.7MB js 6.8/2.9/3.5/0.2 see 4z+7 alive 348 dead 49 shots 9 painted b2
+222 58/58 1:60 AUTO0 FARTHEST 1 ready:95 7077/0~3,86MB n/a running tables 30.9MB js 7.5/2.9/3.9/0.4 see 6z+11 alive 330 dead 52 shots 6 slow 60 js 53 sim1,ground2,draw39,hud1,up2 out 7 with paint 1 painted b11
+227 58/55 0 AUTO0 FARTHEST 1 ready:95 7517/0~4,53MB n/a running tables 30.2MB js 7.6/3/4/0.3 see 3z+14 alive 330 dead 51 shots 5 painted b14
+232 60/59 0 AUTO0 FARTHEST 1 ready:95 7742/0~3,59MB n/a running tables 30.6MB js 8.2/3.2/4.4/0.3 see 0z+55 alive 377 dead 32 shots 11 wrecks 3 painted w1,b6
+237 60/60 0 AUTO0 FARTHEST 1 ready:95 8001/0,40MB n/a running tables 31.2MB js 7.1/3/3.7/0.2 see 0z+8 alive 342 dead 33 shots 3 painted b5
+242 60/60 0 AUTO0 FARTHEST 1 ready:95 8160/0,40MB n/a running tables 31.4MB js 5.2/2.7/2.3/0.1 see 0z+0 alive 346 dead 32 shots 4
+247 60/60 0 AUTO0 FARTHEST 1 ready:95 8319/0,40MB n/a running tables 30.7MB js 4.9/2.8/2/0.1 see 0z+0 alive 350 dead 33 shots 4
+252 60/60 0 AUTO0 FARTHEST 1 ready:95 8529/0~3,84MB n/a running tables 30.2MB js 7/3/3.7/0.1 see 0z+33 alive 406 dead 28 shots 3 wrecks 11 painted w1
+257 60/60 0 AUTO0 FARTHEST 1 ready:95 8763/0~3,23MB n/a running tables 30.4MB js 8.7/3.4/4.8/0.2 see 33z+29 alive 414 dead 34 shots 12 wrecks 1 painted w1,b7
+262 58/55 0 AUTO0 FARTHEST 1 ready:95 9398/0,77MB n/a running tables 30.3MB js 8.2/3.6/4/0.4 see 2z+12 alive 374 dead 39 shots 7 painted b13
+267 59/56 1:51 AUTO0 FARTHEST 1 ready:95 9941/0~2,73MB n/a running tables 30.2MB js 8/3.1/4.4/0.4 see 27z+11 alive 359 dead 42 shots 4 slow 51 js 9 sim3,ground1,draw4,hud1 out 42 with paint 1 wrecks 1 painted w1,b27
+272 56/41 4:59,51,198,54 AUTO0 FARTHEST 1 ready:95 10542/0,79MB n/a running tables 31MB js 6.5/1.7/4.4/0.3 see 0z+8 alive 367 dead 40 shots 3 slow 59 js 26 draw2,hud23 out 49 every 84ms/3f painted b7
+277 59/55 0 AUTO0 FARTHEST 1 ready:95 10732/0~3,56MB n/a running tables 32.4MB js 6/2.4/3.2/0.1 see 0z+1 alive 370 dead 37 shots 5 painted b1
+SLOW FRAMES worst 10 of 12
 11.4 604ms FAR | js 1 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 1] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 603
+270.1 198ms FARTHEST | js 6 = sim 0 war 0 civ 0 fx 0 ground 1 draw 2 [0 / 1 / 0] hud 2 up 0 gl 1 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.4 MB / 1 [strip 0.39MB/1 0.0ms 0x0]; first drawn 0 0 MB, warmed 1) | out 192
 25 93ms VERYCLOSE | js 87 = sim 1 war 1 civ 0 fx 0 ground 1 draw 79 [0 / 0 / 79] hud 0 up 4 gl 1 other 0 (trim 0; cut 0 resize 0; flush 0 pump 1 [scan 1 send 0 tex 0 crop 0 dec 0 wk]; 4.7 MB / 1 [whole 4.70MB/1 4.0ms 1024x1204]; first drawn 1 4.7 MB, warmed 0) | out 6
+177.3 66ms FAR | js 4 = sim 1 war 0 civ 0 fx 0 ground 1 draw 1 [0 / 0 / 1] hud 0 up 0 gl 1 other 0 (trim 0; cut 0 resize 0; flush 0 pump 1 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 62
+218.6 60ms FAR | js 53 = sim 1 war 0 civ 1 fx 0 ground 2 draw 39 [3 / 1 / 38] hud 1 up 2 gl 0 other 7 (trim 0; cut 0 resize 6; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.3 MB / 6 [hold:whole 0.24MB/2 1.0ms 768x72; old:atlas 0.04MB/4 1.0ms 64x38]; first drawn 3 0.3 MB, warmed 0) | out 7
+269.8 59ms FARTHEST | js 26 = sim 0 war 0 civ 0 fx 0 ground 0 draw 2 [0 / 1 / 1] hud 23 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.4 MB / 1 [strip 0.39MB/1 0.0ms 0x0]; first drawn 0 0 MB, warmed 1) | out 33
 2.7 57ms FAR | js 5 = sim 1 war 0 civ 0 fx 0 ground 0 draw 3 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 52
-EVENTS 38
+161.3 54ms FAR | js 51 = sim 2 war 0 civ 0 fx 1 ground 1 draw 2 [0 / 0 / 2] hud 1 up 44 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.5 MB / 10 [strip 0.39MB/1 14.0ms 1536x66; atlas 0.09MB/9 30.0ms 64x42]; first drawn 1 0.1 MB, warmed 1) | out 3
+270.1 54ms FARTHEST | js 5 = sim 0 war 0 civ 0 fx 0 ground 0 draw 2 [0 / 1 / 1] hud 3 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.4 MB / 1 [strip 0.39MB/1 0.0ms 0x0]; first drawn 0 0 MB, warmed 1) | out 49
+181.1 52ms FAR | js 41 = sim 4 war 0 civ 0 fx 0 ground 1 draw 2 [0 / 1 / 1] hud 1 up 33 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.5 MB / 3 [strip 0.39MB/1 33.0ms 3072x33; redraw 0.04MB/1 0.0ms 0x0; linear 0.04MB/1 0.0ms 0x0]; first drawn 1 0 MB, warmed 2) | out 11
+EVENTS 56
 0 page recording started
 0 tap button #t-continue "CONTINUEMAP 1 |"
 0 page game started, map 1 carried on
@@ -64,4 +111,22 @@ EVENTS 38
 34.6 orient landscape -> portrait 1366x1024 (screen portrait-primary)
 34.8 audio hidden: muted, not suspended (the system interrupts it)
 34.8 page hidden
+97.1 page shown
+97.1 orient portrait -> landscape 1366x1024 (screen portrait-primary)
+97.2 audio context rebuilt
+97.2 audio interrupted -> suspended
+97.7 audio rebuilt (interrupted and not given back; context was interrupted 63.0 s, page visible): new 1 ms off any tap, mix 5 ms, music 1 ms, close 0 ms, each in its own frame; now suspended
+99.3 audio state suspended -> running (page visible)
+99.3 audio suspended -> running
+100 v4 apc32_f 0.5 s
+100.4 tap HUD: button C
+107 zoom VERYCLOSE -> FAR
+109.6 tap HUD: button C
+127.1 back back #1: 60 fps from 0 s; 56 fps js 6.5 up 0.2 | 60 fps js 4.5 up 0.4 | 58 fps js 5.6 up 11.4 | 60 fps js 4.3 up 0.5; remade 0, GL lost 0, AUTO 0->0
+206.3 sound ui toggle played
+207.1 zoom FAR -> FARTHEST
+217.4 sound ui toggle played (x6)
+250.3 audio music kept offline: 10 fetched, 5 already there
+269.7 sound ui ui_open played
+273.2 sound ui ui_close played
 END
