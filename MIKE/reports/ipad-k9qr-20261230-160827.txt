@@ -1,0 +1,130 @@
+JOINT FIRES PLAY REPORT 1 | build aa3b5c7aeb (v1.62.01) | game began 2026-12-30 16:08 UTC | to 2026-12-30 16:12 UTC | 3m44s | page loads 1
+DEVICE iPad | screen 1024x1366 @2x | window 1366x1024 | touch 5 | cores 8 | mem ? | mobile
+BROWSER Safari 27.3.1
+GPU WebGL2 on | Apple GPU
+SUMMARY fps avg 59.4 min 2 | spikes>50ms 7 (worst 1165ms) | gl lost 0 restored 0 | text fallbacks 0 | errors 0 | audio changes 8 | orientation changes 1
+AUTO level 0 | this page started at 0 | last check 60 fps, work 3.4 ms, zoomed out, 99% of frames even | full detail
+ORDERS DEFEND | FOLLOW on | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
+WAR size tablet x1.8 | caps foot 54 veh 11 | most units 131 in view 55 (full 22, cheap 33) | gone death 552, promote 245, demote 218, death:seen 5, far 8
+NESTS 3 standing of 3 | mode mixed | enemy bases standing 3 | front fighting the army, 71 of ours on the field (12 vehicles), reserves 821/1000, war size tablet x1.8 | your units 4 (4 inf): platoons YOUR GROUP 4 go | 0 on ATTACK, 4 on DEFEND, 0 on FOLLOW
+NEST 0 at 259,130 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 42 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
+NEST 1 at 239,178 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 24 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
+NEST 2 at 487,132 (open) hp 900/900 | hits: you 0, bought 0, front 0, other 0 | last minute -0 hp, never hit | zombies near 23 | aiming at it now: bought 0, front 0 | WHY NOT: none of your units is on ATTACK (0 on ATTACK, 4 on DEFEND, 0 on FOLLOW); front still fighting the army (3 bases stand)
+PICTURE PAGES since the page loaded: rows taken 0 (0 pictures), pages thrown out 0 (0 copied), 3 ms
+UPLOAD TIMES this game, since the page loaded (sender, source, texture; calls, MB, mean ms, longest, 12 ms or more) | cut in memory: whole cpu new 754, 68.7, 1.6, 9, 0 | strip cpu busy 564, 216.9, 0.5, 6, 0 | atlas canvas busy 286, 5.8, 0.8, 6, 0 | strip cpu new cold 98, 40.4, 1.7, 33, 4 | redraw raw busy 4533, 159.4, 0, 1, 0 | atlas cpu busy 289, 6.7, 0.4, 15, 2 | linear raw busy 4562, 160.3, 0, 1, 0 | whole canvas new 42, 10.8, 1.3, 13, 1 | atlas raw busy 3694, 41.8, 0, 1, 0 | whole img new 12, 6.2, 1.9, 9, 0 | strip raw busy 722, 239.5, 0, 1, 0 | strip raw new 201, 78.9, 0.1, 2, 0 | strip cpu new 11, 3.4, 1, 6, 0 | piece cpu new cold 12, 3.5, 0.6, 1, 0
+SOUND TAKEN AWAY 1 times in view, last 1 | audio session ambient (was auto) | output 48000 Hz, delay 3+6 ms: t length, seen by | tap | page | our calls | focus | output before -> after | sound made | graphics
+0.4 9748 ms, seen by its own change or a frame | tap button #t-continue "CONTINUEMAP 1 |" (touch at 940,475 of 1366x867, held 10 ms, ? after the one before): running at none, gone at pointerup 10 ms after the press | next task 1 ms, next frame 12 ms | our calls: source 475 ms before; resume 475 ms before | focus yes, blur none, focus back none | output ? -> 48000 Hz, delay 3+6 ms | sound made -10 s before, new 0 times | graphics kept
+ROWS every 5 s, 45: t fps/min spikes(ms) detail zoom res hd gl heapMB audio js(script/step/draw/webgl) see(zombies+others)
+5 60/59 0 AUTO0 FARTHEST 1 ready:95 317/0,54MB n/a interrupted tables 6.6MB js 3.7/0.5/2.7/0.5 see 0z+4 alive 156 dead 0 shots 2 sky rain18,wet1
+10 40/2 2:1165,538 AUTO0 FARTHEST 1 ready:95 333/0,54MB n/a suspended tables 22.6MB js 5.4/0.4/7.9/0.1 see 0z+4 alive 98 dead 0 shots 0 slow 1165 js 2 draw1,hud1 out 1163 every 803ms/15f
+15 57/51 5:55,53,52,51,126 AUTO0 CLOSE 2 ready:95 405/0~29,65MB n/a running tables 24.6MB js 4.4/1.3/2.5/0.3 see 0z+4 alive 98 dead 0 shots 0 slow 53 js 6 sim2,ground1,draw2,fog1 out 47 every 146ms/5f
+20 60/60 0 AUTO0 FAR 1 ready:95 541/0,74MB n/a running tables 24.6MB js 4/1.1/2.4/0.2 see 0z+4 alive 104 dead 0 shots 0
+25 60/58 0 AUTO0 FAR 1 ready:95 776/0~2,88MB n/a running tables 24.6MB js 4.1/1.2/2.4/0.3 see 0z+2 alive 110 dead 0 shots 0
+30 60/60 0 AUTO0 FAR 1 ready:95 954/0~1,57MB n/a running tables 24.6MB js 3.3/1/1.9/0.2 see 0z+2 alive 116 dead 0 shots 0
+35 60/60 0 AUTO0 VERYCLOSE 2 ready:95 1067/0,58MB n/a running tables 24.5MB js 3.5/1.1/1.9/0.3 see 0z+1 alive 118 dead 0 shots 0
+40 60/60 0 AUTO0 VERYCLOSE 2 ready:95 1100/0~1,62MB n/a running tables 24.5MB js 2.9/1/1.6/0.1 see 0z+0 alive 123 dead 0 shots 0
+45 60/60 0 AUTO0 VERYCLOSE 2 ready:95 1104/0,69MB n/a running tables 24.5MB js 2.9/1/1.7/0 see 0z+1 alive 128 dead 0 shots 0
+50 60/60 0 AUTO0 VERYCLOSE 2 ready:95 1149/0,62MB n/a running tables 24.5MB js 3/1.3/1.3/0.2 see 0z+1 F35 parked 0kt 0 alive 134 dead 0 shots 0
+55 60/60 0 AUTO0 VERYCLOSE 2 ready:95 1156/0,62MB n/a running tables 24.6MB js 2.6/1.1/1.4/0 see 0z+1 F35 parked 0kt 0 alive 138 dead 0 shots 0
+60 60/60 0 AUTO0 VERYCLOSE 2 ready:95 1156/0,62MB n/a running tables 24.6MB js 2.5/1.1/1.3/0 see 0z+1 F35 hover 0kt 24 alive 142 dead 0 shots 0
+65 60/60 0 AUTO0 CLOSE 2 ready:95 1178/0,69MB n/a running tables 24.6MB js 2.7/1/1.5/0.1 see 0z+1 F35 hover 28kt 123 alive 146 dead 0 shots 0
+70 60/60 0 AUTO0 CLOSE 2 ready:95 1211/0~1,71MB n/a running tables 24.6MB js 2.8/1/1.5/0.1 see 0z+1 F35 hover 51kt 136 alive 152 dead 0 shots 0
+75 60/60 0 AUTO0 FAR 1 ready:95 1279/0~2,63MB n/a running tables 24.6MB js 3.3/1.1/1.8/0.1 see 0z+3 F35 hover 67kt 136 alive 158 dead 0 shots 0
+80 60/60 0 AUTO0 FARTHEST 1 ready:95 1335/0~3,77MB n/a running tables 24.6MB js 3.6/1.1/2.2/0.1 see 0z+6 F35 fly 111kt 197 alive 160 dead 0 shots 0
+85 60/60 0 AUTO0 FARTHEST 1 ready:95 1638/0,72MB n/a running tables 24.6MB js 4.1/1.3/2.4/0.2 see 0z+12 F35 fly 140kt 210 alive 179 dead 0 shots 0
+90 60/60 0 AUTO0 FARTHEST 1 ready:95 2756/0,70MB n/a running tables 26MB js 5.8/1.5/3.3/0.8 see 0z+0 F35 fly 141kt 281 alive 189 dead 0 shots 0
+95 60/60 0 AUTO0 FARTHEST 1 ready:95 3050/0~1,74MB n/a running tables 27.2MB js 4.4/1.6/2.5/0.2 see 0z+14 F35 fly 138kt 280 alive 190 dead 1 shots 1
+100 60/60 0 AUTO0 FARTHEST 1 ready:95 3534/0,77MB n/a running tables 27.2MB js 4.7/1.5/2.6/0.4 see 0z+0 F35 fly 156kt 278 alive 199 dead 2 shots 0
+105 60/60 0 AUTO0 FARTHEST 1 ready:95 3958/0,77MB n/a running tables 27.2MB js 4/1.3/2.2/0.3 see 0z+0 F35 fly 138kt 280 alive 199 dead 2 shots 0
+110 60/60 0 AUTO0 FARTHEST 1 ready:95 4178/0,82MB n/a running tables 27.2MB js 4.1/1.4/2.3/0.3 see 0z+7 F35 fly 159kt 187 alive 216 dead 3 shots 2 painted b2
+115 60/60 0 AUTO0 FARTHEST 1 ready:95 4511/0,15MB n/a running tables 27.2MB js 6.6/1.8/3.2/1.4 see 0z+5 F35 fly 138kt 206 alive 242 dead 13 shots 0 painted w1
+120 60/60 0 AUTO0 FARTHEST 1 ready:95 4737/0,28MB n/a running tables 27.2MB js 4.3/1.4/2.5/0.3 see 0z+0 F35 fly 130kt 199 alive 224 dead 13 shots 0
+125 60/60 0 AUTO0 FARTHEST 1 ready:95 4922/0~1,63MB n/a running tables 27.2MB js 4.1/1.3/2.5/0.1 see 0z+4 F35 fly 167kt 79 alive 224 dead 13 shots 0 painted w1
+130 60/60 0 AUTO0 FARTHEST 1 ready:95 5091/0,65MB n/a running tables 27.3MB js 3.7/1.3/2.2/0.1 see 0z+1 F35 fly 138kt 94 alive 233 dead 13 shots 0
+135 60/59 0 AUTO0 CLOSE 2 ready:95 5392/0~12,69MB n/a running tables 34.5MB js 4.9/1.7/2.5/0.4 see 0z+0 F35 fly 161kt 120 alive 255 dead 13 shots 7 painted w1,b1
+140 60/59 0 AUTO0 FARTHEST 1 ready:95 5960/0,67MB n/a running tables 34.5MB js 6.1/1.5/2.9/1.4 see 0z+13 F35 fly 161kt 120 alive 265 dead 13 shots 1 painted b10
+145 60/59 0 AUTO0 FARTHEST 1 ready:95 6243/0,65MB n/a running tables 34.5MB js 5.7/1.8/2.8/0.9 see 0z+1 F35 fly 145kt 223 alive 329 dead 14 shots 0 painted w1,b1
+150 60/60 0 AUTO0 FARTHEST 1 ready:95 6472/0,65MB n/a running tables 34.6MB js 4.3/1.7/2.3/0.2 see 0z+0 F35 fly 161kt 223 alive 271 dead 17 shots 0 painted b1
+155 60/60 0 AUTO0 FARTHEST 1 ready:95 6485/0,65MB n/a running tables 38.8MB js 3/0.1/2.6/0.1 see 0z+0 F35 fly 161kt 223 alive 271 dead 17 shots 0
+160 60/60 0 AUTO0 FARTHEST 1 ready:95 6577/0,65MB n/a running tables 36.4MB js 2.6/0.7/1.7/0.1 see 0z+0 F35 fly 157kt 259 alive 280 dead 17 shots 0
+165 60/60 0 AUTO0 FARTHEST 1 ready:95 6743/0,65MB n/a running tables 36.4MB js 3/1.2/1.6/0.1 see 0z+0 F35 fly 139kt 280 alive 286 dead 16 shots 0
+170 60/60 0 AUTO0 FARTHEST 1 ready:95 6911/0,61MB n/a running tables 36.8MB js 3.2/1.3/1.7/0 see 0z+8 F35 fly 160kt 280 alive 302 dead 16 shots 0
+175 60/60 0 AUTO0 FARTHEST 1 ready:95 7361/0,61MB n/a running tables 36.8MB js 3.5/1.3/2/0.1 see 0z+8 F35 fly 191kt 45 alive 325 dead 16 shots 2
+180 60/60 0 AUTO0 FARTHEST 1 ready:95 8263/0,60MB n/a running tables 36.8MB js 4.2/1.3/2.7/0.1 see 0z+0 F35 fly 140kt 200 alive 335 dead 16 shots 0
+185 60/60 0 AUTO0 FARTHEST 1 ready:95 8567/0,60MB n/a running tables 36.8MB js 3.5/1.3/2/0.1 see 0z+0 F35 fly 149kt 280 alive 358 dead 16 shots 0
+190 60/60 0 AUTO0 FARTHEST 1 ready:95 8726/0,60MB n/a running tables 36.8MB js 3.3/1.4/1.8/0.1 see 0z+0 F35 fly 164kt 178 alive 359 dead 16 shots 0
+195 60/60 0 AUTO0 FARTHEST 1 ready:95 8907/0,67MB n/a running tables 36.8MB js 3.4/1.3/1.8/0.1 see 0z+5 F35 fly 138kt 280 alive 363 dead 16 shots 0
+200 60/60 0 AUTO0 FARTHEST 1 ready:95 9081/0,67MB n/a running tables 36.8MB js 3.7/1.4/2.1/0.1 see 0z+0 F35 fly 163kt 253 alive 363 dead 16 shots 0
+205 60/60 0 AUTO0 FARTHEST 1 ready:95 9324/0,67MB n/a running tables 36.9MB js 3.4/1.3/1.9/0.1 see 0z+4 F35 fly 161kt 278 alive 360 dead 16 shots 0
+210 60/60 0 AUTO0 FARTHEST 1 ready:95 9976/0,67MB n/a running tables 36.9MB js 3.8/1.3/2.2/0.1 see 0z+0 F35 fly 138kt 277 alive 360 dead 16 shots 0
+215 59/57 0 AUTO0 FARTHEST 1 ready:95 10197/0,67MB n/a running tables 36.9MB js 3.5/1.4/1.8/0.2 see 0z+0 F35 fly 161kt 280 alive 359 dead 17 shots 0
+220 60/60 0 AUTO0 FARTHEST 1 ready:95 10362/0,67MB n/a running tables 36.9MB js 3.3/1.4/1.8/0 see 0z+1 F35 fly 140kt 280 alive 359 dead 17 shots 0
+224 46/60 0 AUTO0 FARTHEST 1 ready:95 10519/0,67MB n/a interrupted tables 36.9MB js 3.6/1.5/1.8/0.1 see 0z+4 F35 fly 160kt 280 alive 360 dead 17 shots 0 HIDDEN
+SLOW FRAMES worst 7 of 7
+7.2 1165ms FARTHEST | js 2 = sim 0 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 1 / 0] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 1163
+8 538ms FARTHEST | js 536 = sim 0 war 0 civ 0 fx 0 ground 534 draw 1 [0 / 0 / 1] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 2
+13.8 126ms VERYCLOSE | js 113 = sim 1 war 0 civ 0 fx 0 ground 16 draw 74 [0 / 4 / 86] hud 0 up 1 gl 1 other 20 (trim 0; cut 0 resize 19; flush 0 pump 0 [scan 0 send 0 tex 0 crop 0 dec 0 wk]; 0.7 MB / 1 [old:whole 0.71MB/1 1.0ms 512x361]; first drawn 1 0.7 MB, warmed 0) | out 13
+10.6 55ms FARTHEST | js 3 = sim 1 war 0 civ 0 fx 0 ground 0 draw 2 [0 / 1 / 0] hud 0 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 52
+10.7 53ms FARTHEST | js 6 = sim 2 war 0 civ 0 fx 0 ground 1 draw 2 [0 / 1 / 1] hud 0 up 0 gl 0 other 1 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 47
+10.8 52ms FARTHEST | js 4 = sim 2 war 0 civ 0 fx 0 ground 0 draw 1 [0 / 0 / 1] hud 0 up 0 gl 1 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0 MB / 0; first drawn 0 0 MB, warmed 0) | out 48
+10.8 51ms FARTHEST | js 24 = sim 2 war 0 civ 0 fx 0 ground 2 draw 19 [17 / 0 / 2] hud 1 up 0 gl 0 other 0 (trim 0; cut 0 resize 0; flush 0 pump 0; 0.1 MB / 3; first drawn 1 0 MB, warmed 2) | out 27
+EVENTS 58
+0 page recording started
+0 tap button #t-continue "CONTINUEMAP 1 |"
+0 page game started, map 1 carried on
+2.4 tap button #menu-close "?"
+3.6 tap HUD: menu
+5 tap button #m-maps "CAMPAIGN MAPS"
+5 tables 6.6 MB: land 1.9, hills 1.8, ground 1.1, fog 0.6, ways 0.4, damage 0.3
+5.9 tap button "?NEW HARBOR TOWN?"
+9.2 tap button #b-go "GO"
+10 audio context rebuilt
+10 audio interrupted -> suspended
+10 tables 22.6 MB: land 12.1, fog 3.5, ground 2.6, damage 1.6, ways 1.3, snow 0.4
+10.2 audio state suspended -> running (page visible)
+10.2 audio suspended -> running
+10.5 audio rebuilt (interrupted and not given back; context was interrupted 10.0 s, page visible): new 1 ms off any tap, mix 4 ms, music 0 ms, close 0 ms, each in its own frame; now running
+12.2 music load city_calm.m4a (city)
+12.5 music decoded city_calm.m4a in 308 ms, 18.8 MB
+12.5 music load city_fight.m4a (city)
+13 music decoded city_fight.m4a in 485 ms, 18.6 MB
+13.1 music recorded city starts: 2 tracks, context running
+15 zoom FARTHEST -> CLOSE
+15.6 v4 heli 1.1 s
+20 zoom CLOSE -> FAR
+34.5 v4 scout 20 s
+35 zoom FAR -> VERYCLOSE
+46.3 f35 in
+58.8 f35 airborne
+65 zoom VERYCLOSE -> CLOSE
+68.7 v4 jeep 0.2 s
+69.8 v4 tank_turret_f 0.4 s
+69.9 v4 tank_hull32_f 0.5 s
+73.4 sound ui toggle played
+75.1 zoom CLOSE -> FAR
+76.3 tap HUD: button C
+78.7 sound ui toggle played
+80.1 zoom FAR -> FARTHEST
+94.9 f35 hit, armor 498
+109.5 f35 hit, armor 480
+132.8 sound ui toggle played
+134 f35 hit, armor 477
+134.5 sound ui toggle played
+134.9 v4 tank_turret 0.6 s
+135.1 zoom FARTHEST -> CLOSE
+136 sound ui toggle played (x2)
+140.1 zoom CLOSE -> FARTHEST
+150.5 sound ui ui_open played
+152.3 tap screen: map (x5)
+157.5 sound ui ui_close played
+169.9 f35 hit, armor 471
+175.4 f35 hit, armor 469
+196.4 f35 hit, armor 468
+203.5 f35 hit, armor 460
+222.8 audio state running -> interrupted (page visible)
+222.8 audio running -> interrupted
+223.2 orient landscape -> portrait 1366x1024 (screen portrait-primary)
+223.6 size laid out for 1024x1366 once it stood still
+223.6 audio hidden: muted, not suspended (the system interrupts it)
+223.6 page hidden
+END
